@@ -1,0 +1,2077 @@
+{
+  "code": "YBS405U",
+  "name": "İnternet ve Web Programlama",
+  "shortName": "İnternet ve Web",
+  "units": [
+    {
+      "id": 1,
+      "title": "Ünite 1: İnternet"
+    },
+    {
+      "id": 2,
+      "title": "Ünite 2: Web Mimarisi"
+    },
+    {
+      "id": 3,
+      "title": "Ünite 3: Hipermetin İşaretleme Dili"
+    },
+    {
+      "id": 4,
+      "title": "Ünite 4: Stil Şablonları"
+    }
+  ],
+  "noteHtml": "notlar/YBS405U_Vize_Ders_Notu_ve_Tahmin_Ozeti.html",
+  "notePdf": "notlar/YBS405U_Vize_Ders_Notu_ve_Tahmin_Ozeti.pdf",
+  "cikmisSorular": [
+    {
+      "id": "YBS405U-C-1",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 1,
+      "stem": "Şifreli Hiper Metin Transfer protokolünü (HTTPS) temsil eden TCP port numarası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "21",
+        "B": "23",
+        "C": "80",
+        "D": "194",
+        "E": "443"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "TCP Port numaraları (HTTP=80, HTTPS=443) 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "HTTP = 80, HTTPS = 443, FTP = 20-21, SSH = 22, Telnet = 23, DNS = 53, SMTP = 587. Tuzak: 80 ile 443 ve 21/23 sıkça çeldirici olur.",
+      "mnemonic": "Düz HTTP = 80'le gez, şifreli HTTPS = 443'le koru!"
+    },
+    {
+      "id": "YBS405U-C-2",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 2,
+      "stem": "Etki alanı adları içerisinde yer alan bilgisayar ve diğer ağ aygıtlarının isimleri ile IP adresleri arasında dönüşüm gerçekleştiren sistem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "POP3",
+        "B": "SMTP",
+        "C": "HTTP",
+        "D": "DNS",
+        "E": "FTP"
+      },
+      "answer": "D",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "DNS tanımı 2024-25 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Alan adları ile IP adresleri arasında dönüşüm yapan hiyerarşik sistem DNS (Domain Name System)'tir.",
+      "mnemonic": "İsim ↔ IP çeviricisi = DNS (Telefon rehberi!)."
+    },
+    {
+      "id": "YBS405U-C-3",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 3,
+      "stem": "Bilgisayar ağında bulunan adreslenebilir bağlantı noktalarına ne ad verilir?",
+      "options": {
+        "A": "İnternet",
+        "B": "Düğüm noktası",
+        "C": "Yönlendirici",
+        "D": "Protokol",
+        "E": "Topoloji"
+      },
+      "answer": "B",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ağ temel kavramları (Düğüm noktası, Halka topolojisi, Devre anahtarlama, Protokol) tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "Adreslenebilir bağlantı noktası = Düğüm; Komşu iki düğüme bağlanan = Halka; Sürekli kaynak ayıran = Devre anahtarlama; Kurallar kümesi = Protokol.",
+      "mnemonic": "Düğüm = Nokta, Halka = Komşu iki düğüm + Jeton, Devre = Kesintisiz telefon hattı, Protokol = Kural."
+    },
+    {
+      "id": "YBS405U-C-4",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 4,
+      "stem": "Her düğüm noktası komşu iki düğüm ile bağlanarak oluşturulan ağ topolojisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yıldız",
+        "B": "Halka",
+        "C": "Komşu",
+        "D": "Daire",
+        "E": "Ortak yol"
+      },
+      "answer": "B",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ağ temel kavramları (Düğüm noktası, Halka topolojisi, Devre anahtarlama, Protokol) tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "Adreslenebilir bağlantı noktası = Düğüm; Komşu iki düğüme bağlanan = Halka; Sürekli kaynak ayıran = Devre anahtarlama; Kurallar kümesi = Protokol.",
+      "mnemonic": "Düğüm = Nokta, Halka = Komşu iki düğüm + Jeton, Devre = Kesintisiz telefon hattı, Protokol = Kural."
+    },
+    {
+      "id": "YBS405U-C-5",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 5,
+      "stem": "e-Postaların gönderilmesi için kullanılan protokol aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "FTP",
+        "B": "TCP",
+        "C": "SMTP",
+        "D": "UDP",
+        "E": "HTTP"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "E-posta protokolleri (SMTP / POP3) 2 dönemde (2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "SMTP (587) = E-posta gönderir. POP3 = İndirir ve sunucudan siler, aynı anda tek kullanıcıya izin verir. IMAP = Sunucuda tutar ve çoklu erişim sağlar.",
+      "mnemonic": "SMTP = Send (Gönder); POP3 = 3 harfli tek kullanıcı indirip patlatır (siler)."
+    },
+    {
+      "id": "YBS405U-C-6",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 6,
+      "stem": "Aşağıdakilerden hangisi web uygulama mimarisindeki katmanlardan biri değildir?",
+      "options": {
+        "A": "Program katmanı",
+        "B": "Web katmanı",
+        "C": "İstemci katmanı",
+        "D": "İş katmanı",
+        "E": "Veritabanı katmanı"
+      },
+      "answer": "A",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "4 katmanlı web uygulama mimarisi 2024-25 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Katmanlar: İstemci – Web – İş – Veritabanı katmanı. Tuzak: 'Program katmanı' diye bir katman yoktur.",
+      "mnemonic": "Web Katmanları = İ-W-İ-V (İstemci, Web, İş, Veritabanı)."
+    },
+    {
+      "id": "YBS405U-C-7",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 7,
+      "stem": "İstek-Cevap döngüsü içinde mevcut iletişim seçenekleri hakkında bilgi sahibi olmak için kullanılan yöntem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "OPTIONS",
+        "B": "TRANCE",
+        "C": "DELETE",
+        "D": "HEAD",
+        "E": "POST"
+      },
+      "answer": "A",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ünite 2'deki spesifik HTTP/Sunucu/Tarayıcı detayları tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "503 = Service Unavailable; OPTIONS = İletişim seçenekleri; Tim Berners-Lee = İlk web önerisi (1989 CERN); Blink = Chrome/Opera motoru; .htaccess = Klasör yapılandırma dosyası.",
+      "mnemonic": "503 = 5xx Sunucu meşgul (Service Unavailable); Chrome = Blink (göz kırp)!"
+    },
+    {
+      "id": "YBS405U-C-8",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 8,
+      "stem": "İstemci bilgisayarda kullanılan işletim sistemi ve web tarayıcısı hakkında bilgi içeren bir karakter dizisi olan istek başlık alanı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Content-Encoding",
+        "B": "Host",
+        "C": "Server",
+        "D": "Connection",
+        "E": "User-Agent"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "HTTP istek başlık alanı User-Agent 3 dönemde (2022-23, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "İstemcinin işletim sistemi ve tarayıcısı hakkında bilgi taşıyan istek başlığı User-Agent'tır. Tuzak: 'Server' sunucu yazılımını döndüren CEVAP başlığıdır; 'Host' ana makine adresidir.",
+      "mnemonic": "Kullanıcının (User) tarayıcı/OS ajanı = User-Agent!"
+    },
+    {
+      "id": "YBS405U-C-9",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 9,
+      "stem": "Web mimarisinin temeli olan ilk öneriyi yazan bilgisayar programcısı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bill Gates",
+        "B": "Elon Musk",
+        "C": "Steve Jobs",
+        "D": "Jeff Bezos",
+        "E": "Tim Berners-Lee"
+      },
+      "answer": "E",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ünite 2'deki spesifik HTTP/Sunucu/Tarayıcı detayları tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "503 = Service Unavailable; OPTIONS = İletişim seçenekleri; Tim Berners-Lee = İlk web önerisi (1989 CERN); Blink = Chrome/Opera motoru; .htaccess = Klasör yapılandırma dosyası.",
+      "mnemonic": "503 = 5xx Sunucu meşgul (Service Unavailable); Chrome = Blink (göz kırp)!"
+    },
+    {
+      "id": "YBS405U-C-10",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 10,
+      "stem": "Posta kutusuna erişim sağlanabilen URL örneği aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "http://www.anadolu.edu.tr/ogrenci/profil.html",
+        "B": "mailto:ybs-info@anadolu.edu.tr",
+        "C": "http://www.anadolu.edu.tr/ybs/ybs.html",
+        "D": "ftp://anadolu.edu.tr/kitap/ybs.pdf",
+        "E": "File:///C:/temp/hosts.txt"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "URL kısaltması ve bileşenleri 3 dönemde (2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "URL = Tekdüzen Kaynak Konumlayıcı. 'acikogretim.anadolu.edu.tr' adresinde 'acikogretim' Alt etki alan adıdır; e-posta erişim protokolü 'mailto:'dır.",
+      "mnemonic": "Protokol://AltEtki.EtkiAlani/Klasor/Dosya#Referans"
+    },
+    {
+      "id": "YBS405U-C-11",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 11,
+      "stem": "Web sayfalarının sunucu ve son kullanıcı bilgisayar arasında nasıl aktarılacağını düzenleyen ve kontrolü sağlayan sistem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "ISBN",
+        "B": "HTML",
+        "C": "ASP",
+        "D": "HTTP",
+        "E": "CSS"
+      },
+      "answer": "D",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "HTML5 <nav> ve HTTP tanımı tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "<nav> ana bloktaki gezinti linklerini tanımlar; HTTP sunucu-istemci aktarım protokolüdür.",
+      "mnemonic": "Nav = Navigasyon (gezinti menüsü)."
+    },
+    {
+      "id": "YBS405U-C-12",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 12,
+      "stem": "HTML form etiketlerinde yapılan bir hesaplamanın sonucunu gösteren etiket aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Solve etiketi",
+        "B": "Result etiketi",
+        "C": "Output etiketi",
+        "D": "Action etiketi",
+        "E": "Print etiketi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "HTML Form etiketleri 4 dönemin tamamında (2022-23 action, 2023-24 textarea, 2024-25 output, 2025-26 input type=text) soruldu!",
+      "trapAnalysis": "Tek satır = <input type='text'> | Çok satır = <textarea> | Hesap çıktısı = <output> | Gönderilecek adres = action | Otomatik tamamlama = <datalist>.",
+      "mnemonic": "Tek satır = text, Çok satır = area (alan), Çıktı = output, Hedef = action."
+    },
+    {
+      "id": "YBS405U-C-13",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 13,
+      "stem": "Table etiketlerinden \"rowspan\" değişkeninin kullanım amacı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Satır hücre birleştirmek",
+        "B": "Yeni bir satıra geçmek",
+        "C": "Ekranı iki kısma bölmek",
+        "D": "İfadeleri kalın yazmak",
+        "E": "Yazılan ifadeleri ortalamak"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "HTML gövde, div ve tablo etiketleri birden fazla dönemde sorulmuştur.",
+      "trapAnalysis": "<br> satır atlar (<hr> yatay çizgidir, <div> blok/alan oluşturur satır atlamaz). rowspan satır hücre birleştirir. bgcolor BODY değişkenidir.",
+      "mnemonic": "BR = Break (satır kır/atla); Row = Satır (rowspan = satır birleştir)."
+    },
+    {
+      "id": "YBS405U-C-14",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 14,
+      "stem": "Aşağıdakilerden hangisi BODY etiketi içerisinde kullanılan değişkenlerden biridir?",
+      "options": {
+        "A": "id",
+        "B": "style",
+        "C": "lang",
+        "D": "href",
+        "E": "bgcolor"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "HTML gövde, div ve tablo etiketleri birden fazla dönemde sorulmuştur.",
+      "trapAnalysis": "<br> satır atlar (<hr> yatay çizgidir, <div> blok/alan oluşturur satır atlamaz). rowspan satır hücre birleştirir. bgcolor BODY değişkenidir.",
+      "mnemonic": "BR = Break (satır kır/atla); Row = Satır (rowspan = satır birleştir)."
+    },
+    {
+      "id": "YBS405U-C-15",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 15,
+      "stem": "Dinamik bir resim ya da animasyon çizimi için kullanılan HTML5 işlevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "audio",
+        "B": "keygen",
+        "C": "video",
+        "D": "canvas",
+        "E": "embed"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Grafik etiketleri (SVG / Canvas) 3 dönemde (2022-23, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "SVG: Vektörel daire/poligon çizer, çözünürlükten bağımsızdır (metin biçimlendirme değildir!). Canvas: JS ile dinamik resim/animasyon çizen tuvaldir.",
+      "mnemonic": "SVG = Skale Vektörel Grafik (daire/poligon); Canvas = JS Tuval (dinamik çizim/oyun)."
+    },
+    {
+      "id": "YBS405U-C-16",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 16,
+      "stem": "Stil sınıflandırılırken, stil adının başına ilk karakter olarak koyulan işaret aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "!",
+        "B": ";",
+        "C": ".",
+        "D": "%",
+        "E": "/"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS Sınıf (.) ve Kimlik ID (#) seçicileri 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Sınıflama (Class): Birden fazla etikete aynı stili atar, başına nokta (.) konur. Kimlik (ID): Sayfada yalnızca 1 kez kullanılır, başına diyez (#) konur.",
+      "mnemonic": "Çoklu Sınıf = Nokta (.) | Tekil Kimlik ID = Diyez (#)."
+    },
+    {
+      "id": "YBS405U-C-17",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 17,
+      "stem": "Animasyonun belirli bir olayla durması ve başlamasını sağlayan CSS3'ün animasyon özelliği aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "animation-play-state",
+        "B": "animation-stoper",
+        "C": "animation-duration",
+        "D": "animation-delay",
+        "E": "animation-starter"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS3 Dönüşüm, Geçiş ve Animasyon özellikleri 4 dönemin tamamında soruldu!",
+      "trapAnalysis": "from-to = Başlangıç/bitiş karesi; steps = Kare atlama; animation-iteration-count = Tekrar sayısı; animation-play-state = Durdur/başlat; delay = Geçiş gecikmesi; Rotate = Döndürme.",
+      "mnemonic": "Rotate = Döndür | Delay = Gecikme | Steps = Adım atla | Play-state = Dur/Başla."
+    },
+    {
+      "id": "YBS405U-C-18",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 18,
+      "stem": "CSS3'te “delay” değerinin kullanım amacı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "2 boyutlu ya da 3 boyutlu dönüşümler yapmak",
+        "B": "Geçiş efektinin gecikmesini belirlemek",
+        "C": "Geçiş için süre belirlemek",
+        "D": "Nesneyi döndürmek",
+        "E": "Nesnenin şeffaflığını değiştirmek"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS3 Dönüşüm, Geçiş ve Animasyon özellikleri 4 dönemin tamamında soruldu!",
+      "trapAnalysis": "from-to = Başlangıç/bitiş karesi; steps = Kare atlama; animation-iteration-count = Tekrar sayısı; animation-play-state = Durdur/başlat; delay = Geçiş gecikmesi; Rotate = Döndürme.",
+      "mnemonic": "Rotate = Döndür | Delay = Gecikme | Steps = Adım atla | Play-state = Dur/Başla."
+    },
+    {
+      "id": "YBS405U-C-19",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 19,
+      "stem": "CSS yapısında { ve } işaretlerinin arasında kalan alana ne ad verilir?",
+      "options": {
+        "A": "Açıklama alanı",
+        "B": "Biçim alanı",
+        "C": "Bildirim alanı",
+        "D": "Gösterge alanı",
+        "E": "Font alanı"
+      },
+      "answer": "C",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "CSS temel sözdizimi ve gölge özelliği tekil dönemlerde soruldu.",
+      "trapAnalysis": "{ } arasına Bildirim alanı (scope) denir. text-shadow metne eklenen gölgenin konum ve rengini belirler (kutu için box-shadow kullanılır).",
+      "mnemonic": "{ } = Bildirim alanı (Scope); text-shadow = Metin gölgesi."
+    },
+    {
+      "id": "YBS405U-C-20",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 20,
+      "stem": "\":hover\" sözde sınıfıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": {
+        "A": "Bir link(köprü)'e tıklandığında meydana gelecek değişimi ifade eder.",
+        "B": "Belirtilen metnin ilk satırının özelliklerini belirlemek için kullanılır.",
+        "C": "Bir div içinde belirtilen formülü sağlayan nesnenin özelliklerini belirlemede kullanılır.",
+        "D": "Fare ile bir metin/resim/nesne üzerine gelindiğinde meydana gelecek değişikliği belirtir.",
+        "E": "Belirtilen metindeki ilk harfin özelliklerini belirlemede kullanılır."
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Sözde sınıflar (:hover / :focus) 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": ":hover = Fare ile nesne üzerine gelindiğinde (2 dönem). :focus = Üzerine gelindiğinde ve tıklandığında / form kutusuna odaklanıldığında (2 dönem).",
+      "mnemonic": "Sözde sıra: L-V-F-H-A. Hover = Üstünde gezinme, Focus = Odak/tıklama."
+    },
+    {
+      "id": "YBS405U-C-21",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 1,
+      "stem": "Hükümet ve hükümet bağlantılı resmî kurumların kullandığı etki alanı kodu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": ".com",
+        "B": ".gov",
+        "C": ".edu",
+        "D": ".mil",
+        "E": ".org"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Üst düzey etki alanı uzantıları (.gov, .mil) 2 dönemde (2022-23, 2023-24) soruldu.",
+      "trapAnalysis": ".gov = Hükümet/resmî kurumlar, .mil = Askeri siteler, .edu = Eğitim, .com = Ticari, .org = Kâr amacı gütmeyen.",
+      "mnemonic": "GOVernment = Hükümet (.gov), MILitary = Askeri (.mil)."
+    },
+    {
+      "id": "YBS405U-C-22",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 2,
+      "stem": "İnternetin çıkış noktası olan bilgisayar ağı projesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "ARPANet",
+        "B": "FTP",
+        "C": "Telnet",
+        "D": "LAN",
+        "E": "UCLANet"
+      },
+      "answer": "A",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "İnternetin başlangıç projesi ARPANet 2023-24 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "1969 yılında 4 üniversite arasında kurulan ARPANet internetin çıkış noktasıdır ve paket anahtarlamayı başlatmıştır.",
+      "mnemonic": "İnternetin atası = ARPANet (1969)."
+    },
+    {
+      "id": "YBS405U-C-23",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 3,
+      "stem": "Hiper Metin Transfer Protokolünün (HTTP) kullandığı port numarası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "21",
+        "B": "53",
+        "C": "80",
+        "D": "110",
+        "E": "587"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "TCP Port numaraları (HTTP=80, HTTPS=443) 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "HTTP = 80, HTTPS = 443, FTP = 20-21, SSH = 22, Telnet = 23, DNS = 53, SMTP = 587. Tuzak: 80 ile 443 ve 21/23 sıkça çeldirici olur.",
+      "mnemonic": "Düz HTTP = 80'le gez, şifreli HTTPS = 443'le koru!"
+    },
+    {
+      "id": "YBS405U-C-24",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 4,
+      "stem": "\"Altyapı olarak hizmet (IaaS) modeli\" aşağıdaki kavramlardan hangisinin bir alt modelidir?",
+      "options": {
+        "A": "Bulut bilişim",
+        "B": "Nesnelerin interneti",
+        "C": "Büyük veri",
+        "D": "Yapay zekâ",
+        "E": "Sanal gerçeklik"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Bulut bilişim tanımı ve modelleri 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Ağ üzerindeki yazılım ve bilişim hizmetlerinin internetten ortak kullanımı Bulut Bilişim'dir. Alt modelleri: IaaS (Altyapı), PaaS (Platform), SaaS (Yazılım).",
+      "mnemonic": "İnternet üzerinden ortak hizmet/kaynak = BULUT; 3 katı = IaaS, PaaS, SaaS."
+    },
+    {
+      "id": "YBS405U-C-25",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 5,
+      "stem": "Bulunduğu yerel alan ağı ile diğer ağlar arasında gerçekleşen tüm iletişimin idaresinden sorumlu olan düğüm noktası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "LAN",
+        "B": "Gateway",
+        "C": "WAN",
+        "D": "RFC",
+        "E": "Token"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Geçityolu (Gateway) tanımı 2 dönemde (2022-23, 2023-24) birebir soruldu.",
+      "trapAnalysis": "Bulunduğu yerel alan ağı (LAN) ile diğer ağlar arasındaki tüm iletişimin idaresinden sorumlu düğüm noktası Geçityolu (Gateway)'dur.",
+      "mnemonic": "Ağlar arası kapı = Geçityolu (Gateway)."
+    },
+    {
+      "id": "YBS405U-C-26",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 6,
+      "stem": "Tekdüzen Kaynak Konumlayıcı için kullanılan kısaltma aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "DNS",
+        "B": "HTTP",
+        "C": "URL",
+        "D": "FRP",
+        "E": "TRA"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "URL kısaltması ve bileşenleri 3 dönemde (2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "URL = Tekdüzen Kaynak Konumlayıcı. 'acikogretim.anadolu.edu.tr' adresinde 'acikogretim' Alt etki alan adıdır; e-posta erişim protokolü 'mailto:'dır.",
+      "mnemonic": "Protokol://AltEtki.EtkiAlani/Klasor/Dosya#Referans"
+    },
+    {
+      "id": "YBS405U-C-27",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 7,
+      "stem": "503 kod numarasını kullanan HTTP cevap kod adı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Service Unavailable",
+        "B": "Forbidden",
+        "C": "Not Found",
+        "D": "Accepted",
+        "E": "Internal Server Error"
+      },
+      "answer": "A",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ünite 2'deki spesifik HTTP/Sunucu/Tarayıcı detayları tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "503 = Service Unavailable; OPTIONS = İletişim seçenekleri; Tim Berners-Lee = İlk web önerisi (1989 CERN); Blink = Chrome/Opera motoru; .htaccess = Klasör yapılandırma dosyası.",
+      "mnemonic": "503 = 5xx Sunucu meşgul (Service Unavailable); Chrome = Blink (göz kırp)!"
+    },
+    {
+      "id": "YBS405U-C-28",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 8,
+      "stem": "Birbirleriyle ilişkili web sayfaları bir araya gelerek ------- meydana getirirler ve ------- saklanırlar. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerin hangileri sırasıyla doğru şekilde tamamlar?",
+      "options": {
+        "A": "e-postaları – posta kutusunda",
+        "B": "düğüm noktalarını – hiper metinlerde",
+        "C": "tarayıcıları – arama motorunda",
+        "D": "web sitelerini – web sunucularında",
+        "E": "interneti - tarayıcılarda"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web temel kavramları (Hiper metin, Web sayfası, Web sitesi) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Doğrusal olmayan metin = Hiper metin; Görsel/işitsel bileşenli elektronik belge = Web sayfası; İlişkili sayfaların birleşimi = Web sitesi (web sunucusunda saklanır).",
+      "mnemonic": "Hiper metin → Web sayfası → Web sitesi → Web sunucusu."
+    },
+    {
+      "id": "YBS405U-C-29",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 9,
+      "stem": "Aşağıdakilerden hangisi ön-yüz teknolojileri içinde yaygın kullanıma sahip uygulama çatısı teknolojilerinden biri değildir?",
+      "options": {
+        "A": "AJAX",
+        "B": "Node.js",
+        "C": "Java",
+        "D": "Bootstrap",
+        "E": "JQuery"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ön-yüz vs. Arka-yüz web teknolojileri 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Ön-yüz: HTML, CSS, JS ve çatıları (AJAX, Bootstrap, jQuery, Node.js). Arka-yüz: PHP, Java, Ruby, Python. Tuzak: Java ön-yüz değildir; CSS ise ön-yüzdür.",
+      "mnemonic": "Tarayıcıda görünen/çalışan = Ön-yüz (HTML-CSS-JS); Sunucu dilleri (PHP-Java-Ruby-Python) = Arka-yüz."
+    },
+    {
+      "id": "YBS405U-C-30",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 10,
+      "stem": "Google Chrome tarafından kullanılan Web sayfa düzeni motoru aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Trident",
+        "B": "WebKit",
+        "C": "Gecko",
+        "D": "EdgeHTML",
+        "E": "Blink"
+      },
+      "answer": "E",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ünite 2'deki spesifik HTTP/Sunucu/Tarayıcı detayları tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "503 = Service Unavailable; OPTIONS = İletişim seçenekleri; Tim Berners-Lee = İlk web önerisi (1989 CERN); Blink = Chrome/Opera motoru; .htaccess = Klasör yapılandırma dosyası.",
+      "mnemonic": "503 = 5xx Sunucu meşgul (Service Unavailable); Chrome = Blink (göz kırp)!"
+    },
+    {
+      "id": "YBS405U-C-31",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 11,
+      "stem": "Aşağıdakilerden hangisi HTML kodlarının \"<Head> ...... </Head>\" kodunun arasında kullanılan etiketlerden biri değildir?",
+      "options": {
+        "A": "<declare>",
+        "B": "<title>",
+        "C": "<link>",
+        "D": "<meta>",
+        "E": "<style>"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "HTML temel iskelet ve HEAD kuralları 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Belge iki kısımdır: Baş (HEAD) ve Gövde (BODY). HEAD içinde title, link (dış dosya yolu), style, base, meta, script bulunur ('declare' YOKTUR!). Kapatmada en son açılan etiket İLK kapatılır.",
+      "mnemonic": "HEAD içi = T-L-S-B-M-S. Kapatma = Ceket/gömlek (En son açılan İLK kapanır!)."
+    },
+    {
+      "id": "YBS405U-C-32",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 12,
+      "stem": "I. Farklı renk alanları oluşturmak için kullanılabilir. II. Div etiketi bir blok etiketidir. III. CSS kullanımı ile uyumludur. IV. Satır atlama işlevini görür. Div etiketiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "I, II ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "HTML gövde, div ve tablo etiketleri birden fazla dönemde sorulmuştur.",
+      "trapAnalysis": "<br> satır atlar (<hr> yatay çizgidir, <div> blok/alan oluşturur satır atlamaz). rowspan satır hücre birleştirir. bgcolor BODY değişkenidir.",
+      "mnemonic": "BR = Break (satır kır/atla); Row = Satır (rowspan = satır birleştir)."
+    },
+    {
+      "id": "YBS405U-C-33",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 13,
+      "stem": "Çok satırlı metin girişi yapılmasını sağlayan form etiketi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "<option>",
+        "B": "<legend>",
+        "C": "<button>",
+        "D": "<textarea>",
+        "E": "<select>"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "HTML Form etiketleri 4 dönemin tamamında (2022-23 action, 2023-24 textarea, 2024-25 output, 2025-26 input type=text) soruldu!",
+      "trapAnalysis": "Tek satır = <input type='text'> | Çok satır = <textarea> | Hesap çıktısı = <output> | Gönderilecek adres = action | Otomatik tamamlama = <datalist>.",
+      "mnemonic": "Tek satır = text, Çok satır = area (alan), Çıktı = output, Hedef = action."
+    },
+    {
+      "id": "YBS405U-C-34",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 14,
+      "stem": "Hazırlanan web sayfasının standardını tanımlayan HTML etiketi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "HEAD",
+        "B": "METATYPE",
+        "C": "BODY",
+        "D": "TITLE",
+        "E": "DOCTYPE"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web temel kavramları (Hiper metin, Web sayfası, Web sitesi) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Doğrusal olmayan metin = Hiper metin; Görsel/işitsel bileşenli elektronik belge = Web sayfası; İlişkili sayfaların birleşimi = Web sitesi (web sunucusunda saklanır).",
+      "mnemonic": "Hiper metin → Web sayfası → Web sitesi → Web sunucusu."
+    },
+    {
+      "id": "YBS405U-C-35",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 15,
+      "stem": "HTML5’de gezinti linklerinin bulunduğu bölümü tanımlayan ve sadece ana blokta bulunan bağlantılar için tasarlanan etiket aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Aside etiketi",
+        "B": "Audio etiketi",
+        "C": "Source etiketi",
+        "D": "Nav etiketi",
+        "E": "Article etiketi"
+      },
+      "answer": "D",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "HTML5 <nav> ve HTTP tanımı tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "<nav> ana bloktaki gezinti linklerini tanımlar; HTTP sunucu-istemci aktarım protokolüdür.",
+      "mnemonic": "Nav = Navigasyon (gezinti menüsü)."
+    },
+    {
+      "id": "YBS405U-C-36",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 16,
+      "stem": "Fare ile sayfadaki bir nesnenin üzerine gelindiğinde ve tıklandığında meydana gelecek değişikleri tanımlamak için kullanılan sözde sınıf aşağıdakilerden hangisidir?",
+      "options": {
+        "A": ":nth-of-type(n)",
+        "B": ":focus",
+        "C": ":active",
+        "D": ":hover",
+        "E": ":last-child"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Sözde sınıflar (:hover / :focus) 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": ":hover = Fare ile nesne üzerine gelindiğinde (2 dönem). :focus = Üzerine gelindiğinde ve tıklandığında / form kutusuna odaklanıldığında (2 dönem).",
+      "mnemonic": "Sözde sıra: L-V-F-H-A. Hover = Üstünde gezinme, Focus = Odak/tıklama."
+    },
+    {
+      "id": "YBS405U-C-37",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 17,
+      "stem": "Aşağıdakilerden hangisi CSS kullanımının uygulayıcılara sağladığı faydalardan biri değildir?",
+      "options": {
+        "A": "Kenar boşluklarının, nesne düzenlerinin tanımlanması ve denetiminin kolayca yapılabilmesi",
+        "B": "Veritabanlarının kolayca oluşturulabilmesi",
+        "C": "Daha iyi ve kolay sayfa kontrolü",
+        "D": "Metin, boyut, renk gibi özelliklerin kolay yönetilebilmesi ve değiştirilmesi",
+        "E": "Görsel konumlandırmalarda kolaylık sağlaması"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "CSS'nin görev alanı dışında kalanlar 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "CSS sayfa düzeni, renk, kutu, font, animasyon yapar. Tuzak: 'İmla taraması', 'Veritabanı oluşturma' ve 'Bağlanılacak protokolü belirleme' CSS işi DEĞİLDİR.",
+      "mnemonic": "CSS sadece GÖRÜNÜMdür; Protokol, Veritabanı ve İmla CSS'nin işi değildir!"
+    },
+    {
+      "id": "YBS405U-C-38",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 18,
+      "stem": "Stillerde, aynı sayfada birden fazla etiket için aynı CSS özelliği belirleyip atama işlemine ne ad verilir?",
+      "options": {
+        "A": "Kodlama",
+        "B": "Tasarımlama",
+        "C": "Biçimlendirme",
+        "D": "Stileme",
+        "E": "Sınıflama"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS Sınıf (.) ve Kimlik ID (#) seçicileri 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Sınıflama (Class): Birden fazla etikete aynı stili atar, başına nokta (.) konur. Kimlik (ID): Sayfada yalnızca 1 kez kullanılır, başına diyez (#) konur.",
+      "mnemonic": "Çoklu Sınıf = Nokta (.) | Tekil Kimlik ID = Diyez (#)."
+    },
+    {
+      "id": "YBS405U-C-39",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 19,
+      "stem": "Nesneleri döndürmek için kullanılan CSS3 stil dönüşüm etiketi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Skew",
+        "B": "Spin",
+        "C": "Pivot",
+        "D": "Space",
+        "E": "Rotate"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS3 Dönüşüm, Geçiş ve Animasyon özellikleri 4 dönemin tamamında soruldu!",
+      "trapAnalysis": "from-to = Başlangıç/bitiş karesi; steps = Kare atlama; animation-iteration-count = Tekrar sayısı; animation-play-state = Durdur/başlat; delay = Geçiş gecikmesi; Rotate = Döndürme.",
+      "mnemonic": "Rotate = Döndür | Delay = Gecikme | Steps = Adım atla | Play-state = Dur/Başla."
+    },
+    {
+      "id": "YBS405U-C-40",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 20,
+      "stem": "Bir animasyon için başlangıç ve bitiş karesini temsil eden komutlar aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?",
+      "options": {
+        "A": "if - else",
+        "B": "format - to",
+        "C": "where - to",
+        "D": "from - to",
+        "E": "start - finish"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS3 Dönüşüm, Geçiş ve Animasyon özellikleri 4 dönemin tamamında soruldu!",
+      "trapAnalysis": "from-to = Başlangıç/bitiş karesi; steps = Kare atlama; animation-iteration-count = Tekrar sayısı; animation-play-state = Durdur/başlat; delay = Geçiş gecikmesi; Rotate = Döndürme.",
+      "mnemonic": "Rotate = Döndür | Delay = Gecikme | Steps = Adım atla | Play-state = Dur/Başla."
+    },
+    {
+      "id": "YBS405U-C-41",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 1,
+      "stem": "-------, bulunduğu yerel alan ağı ile diğer ağlar arasında gerçekleşen tüm iletişimin idaresinden sorumludur. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerin hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Geçityolu (gateway)",
+        "B": "Ortak yol (BUS)",
+        "C": "Jeton (token)",
+        "D": "Yerel alan ağı (LAN)",
+        "E": "Geniş alan ağı (WAN)"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Geçityolu (Gateway) tanımı 2 dönemde (2022-23, 2023-24) birebir soruldu.",
+      "trapAnalysis": "Bulunduğu yerel alan ağı (LAN) ile diğer ağlar arasındaki tüm iletişimin idaresinden sorumlu düğüm noktası Geçityolu (Gateway)'dur.",
+      "mnemonic": "Ağlar arası kapı = Geçityolu (Gateway)."
+    },
+    {
+      "id": "YBS405U-C-42",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 2,
+      "stem": "Ağ üzerinde bulunan temel kaynaktaki yazılım ve bilgilerin paylaşımının sağlanması ve mevcut bilişim hizmetinin bilgisayarlar ve diğer ağ bağlantılı aygıtlar tarafından internet üzerinden kullanılmasıdır. Yukarıdaki cümlede tanımlanan yeni internet teknolojisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Artırılmış gerçeklik",
+        "B": "Sanal gerçeklik",
+        "C": "Büyük veri",
+        "D": "Bulut bilişim",
+        "E": "Nesnelerin interneti"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Bulut bilişim tanımı ve modelleri 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Ağ üzerindeki yazılım ve bilişim hizmetlerinin internetten ortak kullanımı Bulut Bilişim'dir. Alt modelleri: IaaS (Altyapı), PaaS (Platform), SaaS (Yazılım).",
+      "mnemonic": "İnternet üzerinden ortak hizmet/kaynak = BULUT; 3 katı = IaaS, PaaS, SaaS."
+    },
+    {
+      "id": "YBS405U-C-43",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 3,
+      "stem": "Askeri site bağlantılarının uzantısı olarak kullanılan basit düzey etki alanı kodu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": ".mil",
+        "B": ".arp",
+        "C": ".edu",
+        "D": ".net",
+        "E": ".org"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Üst düzey etki alanı uzantıları (.gov, .mil) 2 dönemde (2022-23, 2023-24) soruldu.",
+      "trapAnalysis": ".gov = Hükümet/resmî kurumlar, .mil = Askeri siteler, .edu = Eğitim, .com = Ticari, .org = Kâr amacı gütmeyen.",
+      "mnemonic": "GOVernment = Hükümet (.gov), MILitary = Askeri (.mil)."
+    },
+    {
+      "id": "YBS405U-C-44",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 4,
+      "stem": "80 numaralı TCP portunu kullanan uygulama katmanı hizmeti aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "FTP",
+        "B": "HTTP",
+        "C": "Telnet",
+        "D": "SMTP",
+        "E": "SSH"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "TCP Port numaraları (HTTP=80, HTTPS=443) 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "HTTP = 80, HTTPS = 443, FTP = 20-21, SSH = 22, Telnet = 23, DNS = 53, SMTP = 587. Tuzak: 80 ile 443 ve 21/23 sıkça çeldirici olur.",
+      "mnemonic": "Düz HTTP = 80'le gez, şifreli HTTPS = 443'le koru!"
+    },
+    {
+      "id": "YBS405U-C-45",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 5,
+      "stem": "OSI modelinde, TCP/UDP protokolleri aşağıdaki katmanlardan hangisinde yer alır?",
+      "options": {
+        "A": "Oturum",
+        "B": "Fiziksel",
+        "C": "Sunum",
+        "D": "Uygulama",
+        "E": "Taşıma"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "TCP/IP ve OSI katmanları 2 dönemde (2022-23 OSI, 2025-26 TCP/IP) soruldu.",
+      "trapAnalysis": "TCP/IP 4 katmandır: Ağ Arayüz, İnternet, Taşıma, Uygulama (Oturum ve Sunum katmanları YOKTUR!). OSI 7 katmandır; TCP/UDP Taşıma katmanındadır.",
+      "mnemonic": "TCP/IP = AİTU (Ağ Arayüz – İnternet – Taşıma – Uygulama). Oturum OSI'de!"
+    },
+    {
+      "id": "YBS405U-C-46",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 6,
+      "stem": "Doğrusal olmayan bir şekilde okunabilen ve farklı biçimlerde düzenlenebilen bilgisayar temelli metine ne ad verilir?",
+      "options": {
+        "A": "Web",
+        "B": "URL",
+        "C": "İnternet",
+        "D": "Hiper metin",
+        "E": "e-Posta"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web temel kavramları (Hiper metin, Web sayfası, Web sitesi) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Doğrusal olmayan metin = Hiper metin; Görsel/işitsel bileşenli elektronik belge = Web sayfası; İlişkili sayfaların birleşimi = Web sitesi (web sunucusunda saklanır).",
+      "mnemonic": "Hiper metin → Web sayfası → Web sitesi → Web sunucusu."
+    },
+    {
+      "id": "YBS405U-C-47",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 7,
+      "stem": "Web sunucu yazılımının yapılandırılmasından bağımsız olarak klasör ve dosya yönetimi yapılmasına izin veren, klasör seviyesindeki yapılandırma dosyası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "index.aspx",
+        "B": "wwwroot",
+        "C": ".htaccess",
+        "D": "index.html",
+        "E": "public_html"
+      },
+      "answer": "C",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ünite 2'deki spesifik HTTP/Sunucu/Tarayıcı detayları tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "503 = Service Unavailable; OPTIONS = İletişim seçenekleri; Tim Berners-Lee = İlk web önerisi (1989 CERN); Blink = Chrome/Opera motoru; .htaccess = Klasör yapılandırma dosyası.",
+      "mnemonic": "503 = 5xx Sunucu meşgul (Service Unavailable); Chrome = Blink (göz kırp)!"
+    },
+    {
+      "id": "YBS405U-C-48",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 8,
+      "stem": "Apache Tomcat, Oracle WebLogic, IBM Websphere ve Glassfish aşağıdaki sunuculardan hangisine örnektirler?",
+      "options": {
+        "A": "Veritabanı sunucusu",
+        "B": "Vekil sunucu",
+        "C": "Uygulama sunucusu",
+        "D": "Dosya sunucusu",
+        "E": "e-Posta sunucusu"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Uygulama sunucuları (Tomcat, WebLogic, WebSphere, Glassfish) 2 dönemde (2022-23, 2025-26) soruldu.",
+      "trapAnalysis": "Apache Tomcat, Oracle WebLogic, IBM WebSphere, Glassfish uygulama sunucusudur. Tuzak: 'MySQL' uygulama sunucusu değil veritabanı sunucusudur.",
+      "mnemonic": "TOG-W (Tomcat, Oracle WebLogic, Glassfish, WebSphere) — MySQL veritabanıdır!"
+    },
+    {
+      "id": "YBS405U-C-49",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 9,
+      "stem": "Arka plan düzenlemesinden yazı tipine kadar Web sitesinde yer alan tüm görsel ve işitsel sayfa bileşenlerinin nasıl görüntüleneceğini belirlemek amacıyla kullanılan ön-yüz Web teknolojisi türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CSS",
+        "B": "HTML",
+        "C": "AJAX",
+        "D": "JavaScript",
+        "E": "PHP"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ön-yüz vs. Arka-yüz web teknolojileri 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Ön-yüz: HTML, CSS, JS ve çatıları (AJAX, Bootstrap, jQuery, Node.js). Arka-yüz: PHP, Java, Ruby, Python. Tuzak: Java ön-yüz değildir; CSS ise ön-yüzdür.",
+      "mnemonic": "Tarayıcıda görünen/çalışan = Ön-yüz (HTML-CSS-JS); Sunucu dilleri (PHP-Java-Ruby-Python) = Arka-yüz."
+    },
+    {
+      "id": "YBS405U-C-50",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 10,
+      "stem": "İstemci bilgisayarda kullanılan işletim sistemi ve Web tarayıcısı hakkında bilgi içeren bir karakter dizisi olan istek başlık alanı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Content-Encoding",
+        "B": "Server",
+        "C": "User-Agent",
+        "D": "Host",
+        "E": "Connection"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "HTTP istek başlık alanı User-Agent 3 dönemde (2022-23, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "İstemcinin işletim sistemi ve tarayıcısı hakkında bilgi taşıyan istek başlığı User-Agent'tır. Tuzak: 'Server' sunucu yazılımını döndüren CEVAP başlığıdır; 'Host' ana makine adresidir.",
+      "mnemonic": "Kullanıcının (User) tarayıcı/OS ajanı = User-Agent!"
+    },
+    {
+      "id": "YBS405U-C-51",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 11,
+      "stem": "Aşağıdakilerden hangisi metin biçimlendirme etiketlerinden biri değildir?",
+      "options": {
+        "A": "Strong etiketi",
+        "B": "Font etiketi",
+        "C": "B etiketi",
+        "D": "I ve Em etiketleri",
+        "E": "SVG etiketi"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Grafik etiketleri (SVG / Canvas) 3 dönemde (2022-23, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "SVG: Vektörel daire/poligon çizer, çözünürlükten bağımsızdır (metin biçimlendirme değildir!). Canvas: JS ile dinamik resim/animasyon çizen tuvaldir.",
+      "mnemonic": "SVG = Skale Vektörel Grafik (daire/poligon); Canvas = JS Tuval (dinamik çizim/oyun)."
+    },
+    {
+      "id": "YBS405U-C-52",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 12,
+      "stem": "Sayfaya dışarıdan eklenecek özelliklere ait dosyaların yolunun belirtildiği html etiketi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "SCRİPT",
+        "B": "BASE",
+        "C": "STYLE",
+        "D": "LINK",
+        "E": "META"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "HTML temel iskelet ve HEAD kuralları 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Belge iki kısımdır: Baş (HEAD) ve Gövde (BODY). HEAD içinde title, link (dış dosya yolu), style, base, meta, script bulunur ('declare' YOKTUR!). Kapatmada en son açılan etiket İLK kapatılır.",
+      "mnemonic": "HEAD içi = T-L-S-B-M-S. Kapatma = Ceket/gömlek (En son açılan İLK kapanır!)."
+    },
+    {
+      "id": "YBS405U-C-53",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 13,
+      "stem": "Tarayıcıya sayfanın standardını yani HTML’nin hangi versiyonu kullanıldığını tanımlayan etiket aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "DOCTYPE",
+        "B": "BODY",
+        "C": "META",
+        "D": "TITLE",
+        "E": "HEAD"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "DOCTYPE bildirimi 2 dönemde (2022-23, 2023-24) birebir soruldu.",
+      "trapAnalysis": "Tarayıcıya sayfanın standardını ve HTML versiyonunu tanımlayan etiket <!DOCTYPE>'tır. Tuzak: HEAD/META ile karıştırma.",
+      "mnemonic": "Sayfa tarayıcıyla 'DOC-TYPE' (Belge Tipi) ile tanışır!"
+    },
+    {
+      "id": "YBS405U-C-54",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 14,
+      "stem": "HTML etiketleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Tasarımcının HTML dışında programlama dillerinden en az birinde çalışıyor olması dinamik Web sayfaları hazırlamasını sağlar.",
+        "B": "HTML sayfaları <HTML> etiketi ile başlar ve </HTML> etiketi ile biter.",
+        "C": "HTML komutları, küçük ve büyük “< …. >” işaretleri arasına yazılır.",
+        "D": "Kapatma işleminde en son açılan etiket en son kapatılır.",
+        "E": "Bir Web geliştiricisinin tasarım ve kodlama konularında bilgi sahibi olması gerekir."
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "HTML temel iskelet ve HEAD kuralları 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Belge iki kısımdır: Baş (HEAD) ve Gövde (BODY). HEAD içinde title, link (dış dosya yolu), style, base, meta, script bulunur ('declare' YOKTUR!). Kapatmada en son açılan etiket İLK kapatılır.",
+      "mnemonic": "HEAD içi = T-L-S-B-M-S. Kapatma = Ceket/gömlek (En son açılan İLK kapanır!)."
+    },
+    {
+      "id": "YBS405U-C-55",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 15,
+      "stem": "Web sayfasında kullanıcıların giriş yaptığı bilgi ve seçimlerinin başka bir sayfaya gönderilmesinde kullanılan etiket aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "<keygen>",
+        "B": "<action>",
+        "C": "<button>",
+        "D": "<output>",
+        "E": "<datalist>"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web temel kavramları (Hiper metin, Web sayfası, Web sitesi) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Doğrusal olmayan metin = Hiper metin; Görsel/işitsel bileşenli elektronik belge = Web sayfası; İlişkili sayfaların birleşimi = Web sitesi (web sunucusunda saklanır).",
+      "mnemonic": "Hiper metin → Web sayfası → Web sitesi → Web sunucusu."
+    },
+    {
+      "id": "YBS405U-C-56",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 16,
+      "stem": "Aşağıdakilerden hangisi metin gölgelendirmede kullanılan text-shadow özelliğiyle yapılan işlemlerden biridir?",
+      "options": {
+        "A": "Stile gölge eklemek",
+        "B": "Kutuya gölge eklemek",
+        "C": "Stile eklenen gölgenin boyutunu ve konumunu değiştirmek",
+        "D": "Kutuya eklenen gölgenin konumunu ve rengini değiştirmek",
+        "E": "Metne eklenen gölgenin konumunu ve rengini değiştirmek"
+      },
+      "answer": "E",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "CSS temel sözdizimi ve gölge özelliği tekil dönemlerde soruldu.",
+      "trapAnalysis": "{ } arasına Bildirim alanı (scope) denir. text-shadow metne eklenen gölgenin konum ve rengini belirler (kutu için box-shadow kullanılır).",
+      "mnemonic": "{ } = Bildirim alanı (Scope); text-shadow = Metin gölgesi."
+    },
+    {
+      "id": "YBS405U-C-57",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 17,
+      "stem": "Sayfada yalnızca bir kere kullanılabilen ID için stil adının başına eklenmesi gereken işaret aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "@",
+        "B": "%",
+        "C": "#",
+        "D": "&",
+        "E": "é"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS Sınıf (.) ve Kimlik ID (#) seçicileri 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Sınıflama (Class): Birden fazla etikete aynı stili atar, başına nokta (.) konur. Kimlik (ID): Sayfada yalnızca 1 kez kullanılır, başına diyez (#) konur.",
+      "mnemonic": "Çoklu Sınıf = Nokta (.) | Tekil Kimlik ID = Diyez (#)."
+    },
+    {
+      "id": "YBS405U-C-58",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 18,
+      "stem": "CSS3 ile animasyonun kaç kez tekrar edileceğini belirleyen animasyon özelliği aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "animation-play-state",
+        "B": "animation-iteration-count",
+        "C": "animation-duration",
+        "D": "animation-timing-function",
+        "E": "animation-direction"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS3 Dönüşüm, Geçiş ve Animasyon özellikleri 4 dönemin tamamında soruldu!",
+      "trapAnalysis": "from-to = Başlangıç/bitiş karesi; steps = Kare atlama; animation-iteration-count = Tekrar sayısı; animation-play-state = Durdur/başlat; delay = Geçiş gecikmesi; Rotate = Döndürme.",
+      "mnemonic": "Rotate = Döndür | Delay = Gecikme | Steps = Adım atla | Play-state = Dur/Başla."
+    },
+    {
+      "id": "YBS405U-C-59",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 19,
+      "stem": "Daha çok veri girişi için kullanılan form etiketlerinde, fare ile sayfadaki bir nesnenin üzerine gelindiğinde ve tıklandığında meydana gelecek değişikliği belirleyen sözde sınıf etiketi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": ":hover",
+        "B": ":focus",
+        "C": ":first-line",
+        "D": ":first-child",
+        "E": ":active"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "HTML Form etiketleri 4 dönemin tamamında (2022-23 action, 2023-24 textarea, 2024-25 output, 2025-26 input type=text) soruldu!",
+      "trapAnalysis": "Tek satır = <input type='text'> | Çok satır = <textarea> | Hesap çıktısı = <output> | Gönderilecek adres = action | Otomatik tamamlama = <datalist>.",
+      "mnemonic": "Tek satır = text, Çok satır = area (alan), Çıktı = output, Hedef = action."
+    },
+    {
+      "id": "YBS405U-C-60",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 20,
+      "stem": "Aşağıdakilerden hangisi CSS ile Web sayfalarında yapılabilecek düzenlemelerden biri değildir?",
+      "options": {
+        "A": "Sayfa düzenini belirleme",
+        "B": "Arkaplanı renklendirme, arkaplana resim ekleme",
+        "C": "Resimlere/Nesnelere kenarlık ekleme, renk ve boyutlarını düzenleme",
+        "D": "Metin fontlarını belirleme, renklendirme",
+        "E": "Sayfaya hangi protokol ile bağlanılacağını belirleme"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "CSS'nin görev alanı dışında kalanlar 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "CSS sayfa düzeni, renk, kutu, font, animasyon yapar. Tuzak: 'İmla taraması', 'Veritabanı oluşturma' ve 'Bağlanılacak protokolü belirleme' CSS işi DEĞİLDİR.",
+      "mnemonic": "CSS sadece GÖRÜNÜMdür; Protokol, Veritabanı ve İmla CSS'nin işi değildir!"
+    },
+    {
+      "id": "YBS405U-C-61",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 1,
+      "stem": "Ağ üzerinde bulunan temel kaynaktaki yazılım ve bilgilerin paylaşımının sağlanması ve mevcut bilişim hizmetinin bilgisayarlar ve diğer ağ bağlantılı aygıtlar tarafından internet üzerinden kullanılmasıdır. Yukarıdaki cümlede tanımlanan yeni internet teknolojisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bulut bilişim",
+        "B": "Sanal gerçeklik",
+        "C": "Büyük veri",
+        "D": "Artırılmış gerçeklik",
+        "E": "Nesnelerin interneti"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Bulut bilişim tanımı ve modelleri 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Ağ üzerindeki yazılım ve bilişim hizmetlerinin internetten ortak kullanımı Bulut Bilişim'dir. Alt modelleri: IaaS (Altyapı), PaaS (Platform), SaaS (Yazılım).",
+      "mnemonic": "İnternet üzerinden ortak hizmet/kaynak = BULUT; 3 katı = IaaS, PaaS, SaaS."
+    },
+    {
+      "id": "YBS405U-C-62",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 2,
+      "stem": "İletişimde bulunacak iki düğüm noktası arasında bir bağlantı hattının kurulduğu, bağlantı hattı üzerinde kaynak ayrıldığı ve veri aktarımı olsun ya da olmasın tüm veri iletimi süresince kurulu kaldığı anahtarlama yöntemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yıldız anahtarlama",
+        "B": "Halka anahtarlama",
+        "C": "Paket anahtarlama",
+        "D": "Hat anahtarlama",
+        "E": "Devre anahtarlama"
+      },
+      "answer": "E",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ağ temel kavramları (Düğüm noktası, Halka topolojisi, Devre anahtarlama, Protokol) tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "Adreslenebilir bağlantı noktası = Düğüm; Komşu iki düğüme bağlanan = Halka; Sürekli kaynak ayıran = Devre anahtarlama; Kurallar kümesi = Protokol.",
+      "mnemonic": "Düğüm = Nokta, Halka = Komşu iki düğüm + Jeton, Devre = Kesintisiz telefon hattı, Protokol = Kural."
+    },
+    {
+      "id": "YBS405U-C-63",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 3,
+      "stem": "Ağ üzerinde iletilen verinin biçimini ve nasıl işleneceğinin tanımlandığı kurallar kümesine ne ad verilir?",
+      "options": {
+        "A": "Topoloji",
+        "B": "Protokol",
+        "C": "İnternet",
+        "D": "Yönlendirici",
+        "E": "Düğüm noktası"
+      },
+      "answer": "B",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Ağ temel kavramları (Düğüm noktası, Halka topolojisi, Devre anahtarlama, Protokol) tekil dönemlerde sorulmuştur.",
+      "trapAnalysis": "Adreslenebilir bağlantı noktası = Düğüm; Komşu iki düğüme bağlanan = Halka; Sürekli kaynak ayıran = Devre anahtarlama; Kurallar kümesi = Protokol.",
+      "mnemonic": "Düğüm = Nokta, Halka = Komşu iki düğüm + Jeton, Devre = Kesintisiz telefon hattı, Protokol = Kural."
+    },
+    {
+      "id": "YBS405U-C-64",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 4,
+      "stem": "Posta kutularına erişimde basit indirme ve silme işlemlerini gerçekleştiren, mesajların tüm içeriğini istemci bilgisayara indiren ve aynı posta kutusunda aynı anda tek kullanıcıya erişim hakkı tanıyan e-posta iletişiminde kullanılan protokol aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "IMAP",
+        "B": "POP3",
+        "C": "FTP",
+        "D": "HTTP",
+        "E": "SMTP"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "E-posta protokolleri (SMTP / POP3) 2 dönemde (2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "SMTP (587) = E-posta gönderir. POP3 = İndirir ve sunucudan siler, aynı anda tek kullanıcıya izin verir. IMAP = Sunucuda tutar ve çoklu erişim sağlar.",
+      "mnemonic": "SMTP = Send (Gönder); POP3 = 3 harfli tek kullanıcı indirip patlatır (siler)."
+    },
+    {
+      "id": "YBS405U-C-65",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 5,
+      "stem": "Aşağıdakilerden hangisi TCP/IP protokolünün katmanlarından biri değildir?",
+      "options": {
+        "A": "Ağ Arayüz Katmanı",
+        "B": "Uygulama Katmanı",
+        "C": "Oturum Katmanı",
+        "D": "Taşıma Katmanı",
+        "E": "İnternet Katmanı"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "TCP/IP ve OSI katmanları 2 dönemde (2022-23 OSI, 2025-26 TCP/IP) soruldu.",
+      "trapAnalysis": "TCP/IP 4 katmandır: Ağ Arayüz, İnternet, Taşıma, Uygulama (Oturum ve Sunum katmanları YOKTUR!). OSI 7 katmandır; TCP/UDP Taşıma katmanındadır.",
+      "mnemonic": "TCP/IP = AİTU (Ağ Arayüz – İnternet – Taşıma – Uygulama). Oturum OSI'de!"
+    },
+    {
+      "id": "YBS405U-C-66",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 6,
+      "stem": "http://acikogretim.anadolu.edu.tr/yonetim-bili sim-sistemleri.html#dersler adresinde “acikogretim” ifadesine karşılık gelen URL bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Alt etki alan adı",
+        "B": "Etki alan adı",
+        "C": "Dosya adı",
+        "D": "Klasör adı",
+        "E": "Referans"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "URL kısaltması ve bileşenleri 3 dönemde (2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "URL = Tekdüzen Kaynak Konumlayıcı. 'acikogretim.anadolu.edu.tr' adresinde 'acikogretim' Alt etki alan adıdır; e-posta erişim protokolü 'mailto:'dır.",
+      "mnemonic": "Protokol://AltEtki.EtkiAlani/Klasor/Dosya#Referans"
+    },
+    {
+      "id": "YBS405U-C-67",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 7,
+      "stem": "Web üzerinde yer alan, metin, grafik, ses, video gibi görsel ve işitsel bileşenlere sahip olabilen ve hiper metin olarak düzenlenmiş elektronik belgelerin her birine ne ad verilir?",
+      "options": {
+        "A": "Web portalı",
+        "B": "Hiper bağlantı",
+        "C": "Web sunucusu",
+        "D": "Hiper metin",
+        "E": "Web sayfası"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web temel kavramları (Hiper metin, Web sayfası, Web sitesi) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Doğrusal olmayan metin = Hiper metin; Görsel/işitsel bileşenli elektronik belge = Web sayfası; İlişkili sayfaların birleşimi = Web sitesi (web sunucusunda saklanır).",
+      "mnemonic": "Hiper metin → Web sayfası → Web sitesi → Web sunucusu."
+    },
+    {
+      "id": "YBS405U-C-68",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 8,
+      "stem": "İstemci bilgisayarda kullanılan işletim sistemi ve web tarayıcısı hakkında bilgi içeren ve web sitesi ziyaretçileriyle ilgili istatistiksel veri kaydı tutmak için kullanılan HTTP istek başlık alanı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Content-Length",
+        "B": "User-Agent",
+        "C": "Accept",
+        "D": "Cache-Control",
+        "E": "Host"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "HTTP istek başlık alanı User-Agent 3 dönemde (2022-23, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "İstemcinin işletim sistemi ve tarayıcısı hakkında bilgi taşıyan istek başlığı User-Agent'tır. Tuzak: 'Server' sunucu yazılımını döndüren CEVAP başlığıdır; 'Host' ana makine adresidir.",
+      "mnemonic": "Kullanıcının (User) tarayıcı/OS ajanı = User-Agent!"
+    },
+    {
+      "id": "YBS405U-C-69",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 9,
+      "stem": "Aşağıdakilerden hangisi yaygın kullanıma sahip uygulama sunucularından biri değildir?",
+      "options": {
+        "A": "Oracle WebLogic",
+        "B": "IBM Websphere",
+        "C": "Glassfish",
+        "D": "Apache Tomcat",
+        "E": "MySQL"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Uygulama sunucuları (Tomcat, WebLogic, WebSphere, Glassfish) 2 dönemde (2022-23, 2025-26) soruldu.",
+      "trapAnalysis": "Apache Tomcat, Oracle WebLogic, IBM WebSphere, Glassfish uygulama sunucusudur. Tuzak: 'MySQL' uygulama sunucusu değil veritabanı sunucusudur.",
+      "mnemonic": "TOG-W (Tomcat, Oracle WebLogic, Glassfish, WebSphere) — MySQL veritabanıdır!"
+    },
+    {
+      "id": "YBS405U-C-70",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 10,
+      "stem": "Aşağıdakilerden hangisi ön-yüz web teknolojilerinden biridir?",
+      "options": {
+        "A": "Ruby",
+        "B": "PHP",
+        "C": "Java",
+        "D": "CSS",
+        "E": "Python"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ön-yüz vs. Arka-yüz web teknolojileri 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Ön-yüz: HTML, CSS, JS ve çatıları (AJAX, Bootstrap, jQuery, Node.js). Arka-yüz: PHP, Java, Ruby, Python. Tuzak: Java ön-yüz değildir; CSS ise ön-yüzdür.",
+      "mnemonic": "Tarayıcıda görünen/çalışan = Ön-yüz (HTML-CSS-JS); Sunucu dilleri (PHP-Java-Ruby-Python) = Arka-yüz."
+    },
+    {
+      "id": "YBS405U-C-71",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 11,
+      "stem": "HTML form etiketlerinde tek satırlık bir metin girişi alanı tanımlayan komut aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "<Input type = “radio”>",
+        "B": "<Input type = “text”>",
+        "C": "<Input type = “submit”>",
+        "D": "<textarea>",
+        "E": "<select>"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "HTML Form etiketleri 4 dönemin tamamında (2022-23 action, 2023-24 textarea, 2024-25 output, 2025-26 input type=text) soruldu!",
+      "trapAnalysis": "Tek satır = <input type='text'> | Çok satır = <textarea> | Hesap çıktısı = <output> | Gönderilecek adres = action | Otomatik tamamlama = <datalist>.",
+      "mnemonic": "Tek satır = text, Çok satır = area (alan), Çıktı = output, Hedef = action."
+    },
+    {
+      "id": "YBS405U-C-72",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 12,
+      "stem": "HTML kodlamada satır atlama işlevi gören etiket aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "<center>",
+        "B": "<p>",
+        "C": "<br>",
+        "D": "<hr>",
+        "E": "<div>"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "HTML gövde, div ve tablo etiketleri birden fazla dönemde sorulmuştur.",
+      "trapAnalysis": "<br> satır atlar (<hr> yatay çizgidir, <div> blok/alan oluşturur satır atlamaz). rowspan satır hücre birleştirir. bgcolor BODY değişkenidir.",
+      "mnemonic": "BR = Break (satır kır/atla); Row = Satır (rowspan = satır birleştir)."
+    },
+    {
+      "id": "YBS405U-C-73",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 13,
+      "stem": "Vektör temelli daire, poligon gibi grafikler çizilebilmek için kullanılan etiket aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "JPEG",
+        "B": "UL",
+        "C": "SVG",
+        "D": "WEBM",
+        "E": "TR"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Grafik etiketleri (SVG / Canvas) 3 dönemde (2022-23, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "SVG: Vektörel daire/poligon çizer, çözünürlükten bağımsızdır (metin biçimlendirme değildir!). Canvas: JS ile dinamik resim/animasyon çizen tuvaldir.",
+      "mnemonic": "SVG = Skale Vektörel Grafik (daire/poligon); Canvas = JS Tuval (dinamik çizim/oyun)."
+    },
+    {
+      "id": "YBS405U-C-74",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 14,
+      "stem": "RGB renk uzayında, her renk %0 oranında karıştırıldığında aşağıdaki hangi renk elde edilir?",
+      "options": {
+        "A": "Yeşil",
+        "B": "Kırmızı",
+        "C": "Beyaz",
+        "D": "Siyah",
+        "E": "Mavi"
+      },
+      "answer": "D",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "RGB renk uzayı 2025-26 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "RGB'de her renk %0 karıştırılırsa Siyah (ışık yok), %100 (tam) karıştırılırsa Beyaz elde edilir.",
+      "mnemonic": "0 ışık = Karanlık = SİYAH; %100 ışık = BEYAZ."
+    },
+    {
+      "id": "YBS405U-C-75",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 15,
+      "stem": "Bir HTML belgesi temel olarak iki kısımdan oluşmaktadır. Bu kısımlar, ------- ve ------- olarak isimlendirilirler. Yukarıdaki parçada boş bırakılan yerleri aşağıdakilerin hangileri doğru şekilde tamamlar?",
+      "options": {
+        "A": "baş - başlık",
+        "B": "fontlar - scriptler",
+        "C": "baş - scriptler",
+        "D": "baş - gövde",
+        "E": "başlık - stiller"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "HTML temel iskelet ve HEAD kuralları 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "Belge iki kısımdır: Baş (HEAD) ve Gövde (BODY). HEAD içinde title, link (dış dosya yolu), style, base, meta, script bulunur ('declare' YOKTUR!). Kapatmada en son açılan etiket İLK kapatılır.",
+      "mnemonic": "HEAD içi = T-L-S-B-M-S. Kapatma = Ceket/gömlek (En son açılan İLK kapanır!)."
+    },
+    {
+      "id": "YBS405U-C-76",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 16,
+      "stem": "Stil kullanarak nesneleri konumlandırmada, konumlamayı tarayıcıya göre mutlak olarak yapan değerler aşağıdakilerden hangisinde birlikte ve doğru olarak verilmiştir?",
+      "options": {
+        "A": "Fixed ve Absolute",
+        "B": "Static ve Relative",
+        "C": "Static ve Fixed",
+        "D": "Relative ve Absolute",
+        "E": "Relative ve Fixed"
+      },
+      "answer": "A",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "CSS position değerleri 2025-26 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Fixed ve Absolute tarayıcı penceresine göre mutlak konumlanır; Static ve Relative kapsayıcı div'e göre konumlanır.",
+      "mnemonic": "FA-T (Fixed-Absolute → Tarayıcı) | SR-D (Static-Relative → Div)."
+    },
+    {
+      "id": "YBS405U-C-77",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 17,
+      "stem": "Aşağıdakilerden hangisi CSS ile web sayfalarında yapılabilecek düzenlemelerden biri değildir?",
+      "options": {
+        "A": "İmla taraması yapılabilme",
+        "B": "Sayfa düzeni belirleme",
+        "C": "Animasyon yapabilme",
+        "D": "Kutu özelliklerini belirleme",
+        "E": "Metinleri renklendirebilme"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "CSS'nin görev alanı dışında kalanlar 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "CSS sayfa düzeni, renk, kutu, font, animasyon yapar. Tuzak: 'İmla taraması', 'Veritabanı oluşturma' ve 'Bağlanılacak protokolü belirleme' CSS işi DEĞİLDİR.",
+      "mnemonic": "CSS sadece GÖRÜNÜMdür; Protokol, Veritabanı ve İmla CSS'nin işi değildir!"
+    },
+    {
+      "id": "YBS405U-C-78",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 18,
+      "stem": "Fare ile bir metin/resim/nesne üzerine gelindiğinde meydana gelecek değişikliği belirten sözde sınıf aşağıdakilerden hangisidir?",
+      "options": {
+        "A": ":top",
+        "B": ":left",
+        "C": ":margin",
+        "D": ":link",
+        "E": ":hover"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Sözde sınıflar (:hover / :focus) 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": ":hover = Fare ile nesne üzerine gelindiğinde (2 dönem). :focus = Üzerine gelindiğinde ve tıklandığında / form kutusuna odaklanıldığında (2 dönem).",
+      "mnemonic": "Sözde sıra: L-V-F-H-A. Hover = Üstünde gezinme, Focus = Odak/tıklama."
+    },
+    {
+      "id": "YBS405U-C-79",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 19,
+      "stem": "Animasyonda başlangıç karesinden itibaren belirtilen kare miktarı kadar atlamayı sağlayan zamanlama fonksiyonu değeri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "linear",
+        "B": "infinite",
+        "C": "steps",
+        "D": "normal",
+        "E": "ease-in"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS3 Dönüşüm, Geçiş ve Animasyon özellikleri 4 dönemin tamamında soruldu!",
+      "trapAnalysis": "from-to = Başlangıç/bitiş karesi; steps = Kare atlama; animation-iteration-count = Tekrar sayısı; animation-play-state = Durdur/başlat; delay = Geçiş gecikmesi; Rotate = Döndürme.",
+      "mnemonic": "Rotate = Döndür | Delay = Gecikme | Steps = Adım atla | Play-state = Dur/Başla."
+    },
+    {
+      "id": "YBS405U-C-80",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 20,
+      "stem": "Sayfada yalnızca bir kere kullanılabilen ID için stil adının başına eklenmesi gereken işaret aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "@",
+        "B": "&",
+        "C": "%",
+        "D": "#",
+        "E": "é"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CSS Sınıf (.) ve Kimlik ID (#) seçicileri 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Sınıflama (Class): Birden fazla etikete aynı stili atar, başına nokta (.) konur. Kimlik (ID): Sayfada yalnızca 1 kez kullanılır, başına diyez (#) konur.",
+      "mnemonic": "Çoklu Sınıf = Nokta (.) | Tekil Kimlik ID = Diyez (#)."
+    }
+  ],
+  "kodlamaSorular": [
+    {
+      "id": "K405-1",
+      "unit": 1,
+      "stem": "'AİTU' kodlamasına göre TCP/IP protokolünün 4 katmanı arasında YER ALMAYIP 7 katmanlı OSI modelinde bulunan katman hangisidir?",
+      "options": {
+        "A": "Ağ Arayüz Katmanı",
+        "B": "İnternet Katmanı",
+        "C": "Taşıma Katmanı",
+        "D": "Uygulama Katmanı",
+        "E": "Oturum Katmanı"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 1 · 2022-23 ve 2025-26 sınavlarında test edildi.",
+      "trapAnalysis": "Oturum ve Sunum katmanları OSI'ye aittir; TCP/IP'de uygulama katmanı içinde eritilmiştir.",
+      "mnemonic": "TCP/IP = AİTU (Ağ Arayüz – İnternet – Taşıma – Uygulama). Oturum yok!"
+    },
+    {
+      "id": "K405-2",
+      "unit": 1,
+      "stem": "Standart TCP port numaraları eşleştirmelerinden hangisi YANLIŞ verilmiştir?",
+      "options": {
+        "A": "HTTP → 80",
+        "B": "HTTPS → 443",
+        "C": "SSH → 22 ve Telnet → 23",
+        "D": "DNS → 53 ve SMTP → 587",
+        "E": "FTP → 443 ve HTTP → 21"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 1 · HTTP (80) 2 kez, HTTPS (443) 1 kez soruldu.",
+      "trapAnalysis": "FTP 20-21 numaralı portları kullanır; 443 HTTPS'indir.",
+      "mnemonic": "80'le düz HTTP, 443'le şifreli HTTPS, 20-21 FTP!"
+    },
+    {
+      "id": "K405-3",
+      "unit": 1,
+      "stem": "E-posta protokollerinden POP3, IMAP ve SMTP arasındaki temel fark nedir?",
+      "options": {
+        "A": "SMTP gönderir; POP3 indirir/siler ve tek kullanıcı destekler; IMAP başlıkları çeker ve çoklu erişim sunar",
+        "B": "POP3 gönderir; SMTP sunucudan siler",
+        "C": "IMAP aynı anda sadece tek kullanıcıyı destekler",
+        "D": "SMTP sadece dosya transferi yapar",
+        "E": "POP3 şifreli web sayfalarını açar"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 1 · 2024-25 (SMTP) ve 2025-26 (POP3) sınavlarında soruldu.",
+      "trapAnalysis": "POP3 ve IMAP ikisi de alma protokolüdür ama POP3 indirip siler ve tek kullanıcıdır.",
+      "mnemonic": "SMTP = Send | POP3 = Tek kullanıcı indirir patlatır (siler) | IMAP = Sunucuda tutar."
+    },
+    {
+      "id": "K405-4",
+      "unit": 1,
+      "stem": "Yerel ağlar arasındaki tüm iletişimin idaresinden sorumlu düğüm noktası ve telefon şebekelerinin kullandığı anahtarlama yöntemi sırasıyla hangisidir?",
+      "options": {
+        "A": "Yönlendirici – Paket anahtarlama",
+        "B": "Geçityolu (Gateway) – Devre anahtarlama",
+        "C": "Halka – Yıldız anahtarlama",
+        "D": "Protokol – Hat anahtarlama",
+        "E": "Jeton – Paket anahtarlama"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · Gateway 2 kez, Devre anahtarlama 1 kez soruldu.",
+      "trapAnalysis": "ARPANet paket anahtarlama kullanır; klasik telefon şebekesi kaynak ayıran devre anahtarlama kullanır.",
+      "mnemonic": "Dış kapı = Geçityolu (Gateway) | Kesintisiz telefon hattı = Devre anahtarlama."
+    },
+    {
+      "id": "K405-5",
+      "unit": 1,
+      "stem": "Üst düzey etki alanı uzantılarından hükümet kurumları ve askeri siteler için kullanılanlar sırasıyla hangileridir?",
+      "options": {
+        "A": ".org ve .net",
+        "B": ".gov ve .mil",
+        "C": ".edu ve .com",
+        "D": ".mil ve .gov",
+        "E": ".gov ve .edu"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · .mil (2022-23) ve .gov (2023-24) sınavlarında soruldu.",
+      "trapAnalysis": "Sırasıyla sorulduğunda hükümet (.gov) ve askeri (.mil) yer değiştirilebilir.",
+      "mnemonic": "GOVernment = Hükümet (.gov) | MILitary = Askeri (.mil)."
+    },
+    {
+      "id": "K405-6",
+      "unit": 1,
+      "stem": "Bulut bilişimin 3 alt modeli arasında yer alan ve işletim sistemi ile veritabanı içeren yürütme ortamı sunan model hangisidir?",
+      "options": {
+        "A": "IaaS (Altyapı olarak hizmet)",
+        "B": "PaaS (Platform olarak hizmet)",
+        "C": "SaaS (Yazılım olarak hizmet)",
+        "D": "Sis bilişim (Fog Computing)",
+        "E": "Büyük veri (5V)"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · Bulut bilişim 3 dönemde soruldu.",
+      "trapAnalysis": "IaaS sanal/fiziksel sunucu kiralar; PaaS geliştiriciye OS+VT yürütme platformu sunar; SaaS son kullanıcı uygulamasıdır.",
+      "mnemonic": "Sunucu = IaaS | OS + VT ortamı = PaaS (Platform) | Hazır uygulama = SaaS."
+    },
+    {
+      "id": "K405-7",
+      "unit": 1,
+      "stem": "Verilerin merkezi bulut sunucusu yerine üretildiği yere en yakın yerel noktalarda işlenerek gecikmeyi ve bant genişliği tüketimini azaltan teknoloji hangisidir?",
+      "options": {
+        "A": "Sanal gerçeklik (VR)",
+        "B": "Artırılmış gerçeklik (AR)",
+        "C": "Sis bilişim (Fog Computing)",
+        "D": "Telnet",
+        "E": "Devre anahtarlama"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 1 · Ders notu yüksek ihtimalli tahmin sorusu.",
+      "trapAnalysis": "Bulut merkezidir, Sis (Fog) ise yerele/uca indirir.",
+      "mnemonic": "Bulut gökyüzünde (merkezde), SİS yere yakındır (yerel nokta!)."
+    },
+    {
+      "id": "K405-8",
+      "unit": 2,
+      "stem": "HTTP istek başlıklarından istemcinin işletim sistemi ve web tarayıcısı bilgisini taşıyan alan ile sunucu yazılımını döndüren cevap başlığı sırasıyla hangisidir?",
+      "options": {
+        "A": "Host – Accept",
+        "B": "User-Agent – Server",
+        "C": "Server – User-Agent",
+        "D": "Content-Length – Cache-Control",
+        "E": "Accept – Host"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 2 · User-Agent 3 dönemde birebir soruldu.",
+      "trapAnalysis": "User-Agent istek (request) başlığıdır; Server ise cevap (response) başlığıdır.",
+      "mnemonic": "Kullanıcının tarayıcısı = User-Agent; Sunucu cevabı = Server."
+    },
+    {
+      "id": "K405-9",
+      "unit": 2,
+      "stem": "'TOG-W' şifresine göre yaygın uygulama sunucularından OLMAYIP veritabanı sunucusu olan seçenek hangisidir?",
+      "options": {
+        "A": "Apache Tomcat",
+        "B": "Oracle WebLogic",
+        "C": "Glassfish",
+        "D": "IBM WebSphere",
+        "E": "MySQL"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 2 · 2022-23 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "MySQL bir veritabanı sunucusudur; LAMP paketindeki M harfidir.",
+      "mnemonic": "TOG-W (Tomcat, Oracle WebLogic, Glassfish, WebSphere) = Uygulama Sunucuları."
+    },
+    {
+      "id": "K405-10",
+      "unit": 2,
+      "stem": "Web teknolojileri ayrımına göre aşağıdakilerden hangisi 'Ön-Yüz' teknolojisi veya çatısı DEĞİLDİR?",
+      "options": {
+        "A": "CSS",
+        "B": "Bootstrap ve jQuery",
+        "C": "AJAX",
+        "D": "Java ve PHP",
+        "E": "Node.js (ön-yüz çatıları bağlamında)"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 2 · 3 dönemde de ön-yüz / arka-yüz ayrımı soruldu.",
+      "trapAnalysis": "Ünite 2'de Node.js ve AngularJS ön-yüz çatıları bölümünde sayılır; Java, PHP, Ruby ve Python arka-yüz dilleridir!",
+      "mnemonic": "Arka-Yüz = PHP, Java, Ruby, Python | Ön-Yüz = HTML, CSS, JS."
+    },
+    {
+      "id": "K405-11",
+      "unit": 2,
+      "stem": "4 katmanlı modern web uygulama mimarisini özetleyen 'İ-W-İ-V' şifresinde YER ALMAYAN uydurma katman hangisidir?",
+      "options": {
+        "A": "İstemci katmanı",
+        "B": "Web katmanı",
+        "C": "İş katmanı",
+        "D": "Veritabanı katmanı",
+        "E": "Program katmanı"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 2 · 2024-25 sınavında soruldu.",
+      "trapAnalysis": "İstemci kullanıcı cihazındadır; Web, İş ve Veritabanı sunucudadır. Program katmanı yoktur.",
+      "mnemonic": "İ-W-İ-V = İstemci – Web – İş – Veritabanı."
+    },
+    {
+      "id": "K405-12",
+      "unit": 2,
+      "stem": "'http://acikogretim.anadolu.edu.tr/ybs/ders.html#dersler' URL'sinde 'acikogretim' ve '#dersler' sırasıyla hangi bileşenlerdir?",
+      "options": {
+        "A": "Etki alan adı – Dosya adı",
+        "B": "Alt etki alan adı – Referans adı",
+        "C": "Protokol – Klasör adı",
+        "D": "Klasör adı – Alt etki alan adı",
+        "E": "Referans – Etki alan adı"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 2 · URL ve bileşenleri 3 dönemde soruldu.",
+      "trapAnalysis": "anadolu.edu.tr ana etki alanıdır, önündeki 'acikogretim' alt etki alanı, '#' sonrası ise referanstır.",
+      "mnemonic": "Öndeki = Alt etki alanı, # sonrası = Sayfa içi Referans."
+    },
+    {
+      "id": "K405-13",
+      "unit": 2,
+      "stem": "Tarayıcı sayfa düzeni motorları eşleştirmesinden hangisi DOĞRUDUR?",
+      "options": {
+        "A": "Google Chrome → Blink | Safari → WebKit | Firefox → Gecko",
+        "B": "Google Chrome → Gecko | Safari → Blink | Firefox → Trident",
+        "C": "Safari → Trident | Chrome → WebKit | Edge ilk sürüm → Gecko",
+        "D": "Firefox → Blink | Chrome → EdgeHTML | IE → WebKit",
+        "E": "Opera → Trident | Chrome → Gecko | Safari → Blink"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 2 · 2023-24 sınavında Chrome'un motoru Blink soruldu.",
+      "trapAnalysis": "Chrome ve Opera Blink kullanır; Safari WebKit; Firefox Gecko; IE Trident kullanır.",
+      "mnemonic": "Chrome = Göz kırp (Blink) | Firefox = Kertenkele (Gecko) | Safari = Apple WebKit."
+    },
+    {
+      "id": "K405-14",
+      "unit": 2,
+      "stem": "HTTP durum kodlarından 401, 403, 404 ve 503 sırasıyla hangi anlamlara gelir?",
+      "options": {
+        "A": "Doğrulama gerekli – Yasak (Forbidden) – Bulunamadı – Hizmet dışı (Service Unavailable)",
+        "B": "Başarılı – Yönlendirme – Yasak – Sunucu hatası",
+        "C": "Hizmet dışı – Bulunamadı – Doğrulama – Kabul edildi",
+        "D": "Yönlendirme – Bulunamadı – Sunucu arızası – Yasak",
+        "E": "Bilgi amaçlı – Oluşturuldu – Yasak – Kaldırıldı"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 2 · 2023-24 sınavında 503 Service Unavailable soruldu.",
+      "trapAnalysis": "500 Internal Server Error ile 503 Service Unavailable sık karıştırılır; 503 aşırı yük/bakım nedeniyledir.",
+      "mnemonic": "4XX = İstemci hatası (401 Yetki, 403 Yasak, 404 Yok) | 503 = Sunucu bakımda/meşgul."
+    },
+    {
+      "id": "K405-15",
+      "unit": 3,
+      "stem": "HEAD etiketi içinde kullanılan 'T-L-S-B-M-S' etiketleri arasında YER ALMAYAN uydurma etiket hangisidir?",
+      "options": {
+        "A": "<title> ve <meta>",
+        "B": "<link> ve <style>",
+        "C": "<base> ve <script>",
+        "D": "<declare>",
+        "E": "Tümü HEAD içinde yer alır"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 3 · 2023-24 sınavında birebir soruldu.",
+      "trapAnalysis": "<link> dış dosya yolu belirtir; <declare> diye bir HTML etiketi yoktur.",
+      "mnemonic": "HEAD = Title, Link, Style, Base, Meta, Script (T-L-S-B-M-S)."
+    },
+    {
+      "id": "K405-16",
+      "unit": 3,
+      "stem": "HTML etiketlerinin açma-kapatma kuralı ve belgenin iki ana bölümü için hangi ifade DOĞRUDUR?",
+      "options": {
+        "A": "İlk açılan ilk kapatılır; bölümler Title ve Meta'dır",
+        "B": "En son açılan etiket İLK kapatılır; bölümler Baş (HEAD) ve Gövde (BODY)'dir",
+        "C": "En son açılan etiket EN SON kapatılır; bölümler Font ve Script'tir",
+        "D": "Kapatma sırası önemli değildir; bölümler Baş ve Başlık'tır",
+        "E": "Sadece Body etiketi kapatılır"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · 2022-23 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "'En son açılan en son kapatılır' ifadesi 2022-23'te yanlış şık olarak sorulmuştur!",
+      "mnemonic": "Gömlek üstüne ceket giyersin, çıkarırken önce ceketi (EN SON giyileni İLK) çıkarırsın!"
+    },
+    {
+      "id": "K405-17",
+      "unit": 3,
+      "stem": "HTML5'in iki grafik aracı Canvas ve SVG arasındaki temel farkla ilgili hangisi DOĞRUDUR?",
+      "options": {
+        "A": "Canvas çözünürlükten bağımsızdır, SVG bağımlıdır",
+        "B": "SVG vektöreldir (daire/poligon), çözünürlükten bağımsızdır; Canvas çözünürlüğe bağımlıdır ve JS ile çizilir",
+        "C": "SVG metin biçimlendirme etiketidir, Canvas tablo etiketidir",
+        "D": "Canvas olay işleyicilerini destekler, SVG desteklemez",
+        "E": "SVG oyunlar için en uygundur, Canvas haritalar için uygundur"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · 3 dönemde (2022-23, 2024-25, 2025-26) SVG/Canvas soruldu.",
+      "trapAnalysis": "SVG metin biçimlendirme etiketi değildir; olay işleyiciyi SVG destekler Canvas desteklemez.",
+      "mnemonic": "SVG = Skale Vektörel (Büyüt bozulmaz) | Canvas = Tuval (Piksel/JS/Oyun)."
+    },
+    {
+      "id": "K405-18",
+      "unit": 3,
+      "stem": "HTML Form etiketlerinden 'tek satırlık metin', 'çok satırlık metin' ve 'hesaplama sonucu' için kullanılanlar sırasıyla hangisidir?",
+      "options": {
+        "A": "<textarea> – <input type='text'> – <action>",
+        "B": "<input type='text'> – <textarea> – <output>",
+        "C": "<select> – <option> – <datalist>",
+        "D": "<input type='radio'> – <legend> – <button>",
+        "E": "<output> – <textarea> – <input type='text'>"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · 4 dönemin tamamında form etiketleri soruldu.",
+      "trapAnalysis": "<output> ile uydurma '<result>/<solve>' karıştırılır; başka sayfaya gönderme 'action'dır.",
+      "mnemonic": "Tek satır = text | Çok satır = area | Çıktı = output | Gönderme = action."
+    },
+    {
+      "id": "K405-19",
+      "unit": 3,
+      "stem": "HTML'de satır atlama, blok oluşturma ve tablo satır hücresi birleştirme görevleri sırasıyla hangi etiket/değişkene aittir?",
+      "options": {
+        "A": "<div> – <br> – colspan",
+        "B": "<br> – <div> – rowspan",
+        "C": "<hr> – <p> – bgcolor",
+        "D": "<p> – <hr> – thead",
+        "E": "<br> – <table> – colspan"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · <br>, <div> ve rowspan farklı dönemlerde soruldu.",
+      "trapAnalysis": "<div> satır atlama işlevi görmez, bir blok etiketidir; satır atlayan <br>'dir.",
+      "mnemonic": "BR = Break (satır atla) | ROW = Satır (rowspan)."
+    },
+    {
+      "id": "K405-20",
+      "unit": 3,
+      "stem": "Sayfanın standardını (HTML versiyonunu) tarayıcıya bildiren etiket ile RGB uzayında her rengin %0 karışımından oluşan renk sırasıyla hangisidir?",
+      "options": {
+        "A": "META – Beyaz",
+        "B": "DOCTYPE – Siyah",
+        "C": "TITLE – Gri",
+        "D": "DOCTYPE – Beyaz",
+        "E": "HEAD – Kırmızı"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · DOCTYPE 2 kez, RGB %0 Siyah 1 kez soruldu.",
+      "trapAnalysis": "RGB bir ışık modelidir: %0 = ışık yok = Siyah; %100 = tam ışık = Beyaz.",
+      "mnemonic": "Standart = DOCTYPE | 0 ışık = Siyah."
+    },
+    {
+      "id": "K405-21",
+      "unit": 3,
+      "stem": "HTML5'de sadece ana bloktaki gezinti linkleri için tasarlanan etiket ve harici dosya yolunu belirten HEAD etiketi sırasıyla hangisidir?",
+      "options": {
+        "A": "<aside> – <style>",
+        "B": "<nav> – <link>",
+        "C": "<article> – <meta>",
+        "D": "<section> – <base>",
+        "E": "<header> – <script>"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · <nav> (2023-24) ve <link> (2022-23) sınavlarında soruldu.",
+      "trapAnalysis": "<aside> yan kenar çubuğudur; gezinti menüsü <nav>'dır.",
+      "mnemonic": "Gezinti = Navigasyon (<nav>) | Dış dosya bağla = <link>."
+    },
+    {
+      "id": "K405-22",
+      "unit": 4,
+      "stem": "CSS'de birden fazla etikete uygulanabilen Sınıflama (Class) ve sayfada yalnızca 1 kez kullanılabilen Kimlik (ID) başlarına sırasıyla hangi işaretleri alır?",
+      "options": {
+        "A": "# ve .",
+        "B": ". ve #",
+        "C": "% ve @",
+        "D": "& ve .",
+        "E": ": ve ::"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · 4 dönemin tamamında sınıf (.) ve ID (#) soruldu.",
+      "trapAnalysis": "Sınavda . ile # sıkça ters verilir; ayrıca { } arasına 'Bildirim alanı' denir.",
+      "mnemonic": "Nokta (.) = Çoklu Sınıf | Diyez (#) = Tekil Kimlik (ID)."
+    },
+    {
+      "id": "K405-23",
+      "unit": 4,
+      "stem": "'FA-T / SR-D' kodlamasına göre tarayıcı penceresine göre mutlak konumlama yapan position değerleri hangileridir?",
+      "options": {
+        "A": "Static ve Relative",
+        "B": "Fixed ve Absolute",
+        "C": "Static ve Fixed",
+        "D": "Relative ve Absolute",
+        "E": "Relative ve Fixed"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · 2025-26 sınavında birebir soruldu.",
+      "trapAnalysis": "Static ve Relative kapsayıcı div'e göre konumlanır; Fixed ve Absolute tarayıcıya göre konumlanır.",
+      "mnemonic": "FA-T (Fixed + Absolute → Tarayıcı) | SR-D (Static + Relative → Div)."
+    },
+    {
+      "id": "K405-24",
+      "unit": 4,
+      "stem": "Sözde sınıfların önerilen yazım sırası ('LVFHA') ve 'fare ile üzerine gelindiğinde' tetiklenen sözde sınıf hangisidir?",
+      "options": {
+        "A": ":link, :visited, :focus, :hover, :active → :hover",
+        "B": ":hover, :focus, :active, :link, :visited → :focus",
+        "C": ":active, :hover, :visited, :focus, :link → :active",
+        "D": ":link, :hover, :visited, :active, :focus → :visited",
+        "E": "::first-letter, ::first-line → :margin"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 4 · :hover ve :focus 4 dönemin tamamında soruldu.",
+      "trapAnalysis": "Sözde sınıflar tek iki nokta (:) alır; sözde elemanlar (::first-letter, ::first-line) çift iki nokta (::) alır.",
+      "mnemonic": "LVFHA = Lütfen Ver Fareyi Hemen Aç! Fare üstünde = :hover."
+    },
+    {
+      "id": "K405-25",
+      "unit": 4,
+      "stem": "Aşağıdaki işlemlerden hangisi CSS ile web sayfalarında YAPILABİLECEK bir düzenleme DEĞİLDİR?",
+      "options": {
+        "A": "Sayfa düzeni belirleme ve kutu özellikleri ayarlama",
+        "B": "Metinleri renklendirme ve font belirleme",
+        "C": "Animasyon ve geçiş efektleri yapma",
+        "D": "İmla taraması yapma, veritabanı oluşturma veya bağlantı protokolü belirleme",
+        "E": "Arka plana resim ekleme"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 4 · 2022-23, 2023-24 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "3 ayrı sınavda da teknik işler (protokol, veritabanı, imla taraması) çeldirici yapılmıştır.",
+      "mnemonic": "CSS = Sadece Makyaj ve Düzen; İmla/VT/Protokol CSS değildir!"
+    },
+    {
+      "id": "K405-26",
+      "unit": 4,
+      "stem": "CSS3 animasyonlarında 'başlangıç-bitiş karesi', 'kare atlama fonksiyonu', 'tekrar sayısı' ve 'olayla durdur/başlat' özellikleri sırasıyla hangileridir?",
+      "options": {
+        "A": "from-to / steps / animation-iteration-count / animation-play-state",
+        "B": "start-finish / linear / animation-duration / animation-delay",
+        "C": "if-else / ease-in / animation-name / animation-direction",
+        "D": "from-to / infinite / animation-fill-mode / transition-delay",
+        "E": "where-to / normal / animation-timing / box-shadow"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 4 · 4 dönemin tamamında animasyon özellikleri soruldu.",
+      "trapAnalysis": "infinite bir iteration-count değeridir (atlama fonksiyonu değildir; atlama fonksiyonu steps'tir!).",
+      "mnemonic": "Kare = from-to | Atla = steps | Tekrar = iteration-count | Dur/Başla = play-state."
+    },
+    {
+      "id": "K405-27",
+      "unit": 4,
+      "stem": "CSS3 dönüşüm ve gölge özelliklerinden 'Rotate' ve 'text-shadow' ne işe yarar?",
+      "options": {
+        "A": "Rotate kutuyu büyütür; text-shadow kutuya gölge ekler",
+        "B": "Rotate nesneyi döndürür; text-shadow metne eklenen gölgenin konumunu ve rengini değiştirir",
+        "C": "Rotate nesneyi kaydırır; text-shadow metni ortalar",
+        "D": "Rotate nesneyi eğer; text-shadow arka planı değiştirir",
+        "E": "Rotate gecikme verir; text-shadow kenarlık çizer"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · text-shadow (2022-23) ve Rotate (2023-24) sınavlarında soruldu.",
+      "trapAnalysis": "Kutuya gölge veren box-shadow'dur; metne gölge veren text-shadow'dur. Büyüten Scale, kaydıran Translate, eğen Skew'dir.",
+      "mnemonic": "Rotate = Rotasyon (Döndür) | text-shadow = Metin gölgesi (Kutu değil!)."
+    },
+    {
+      "id": "K405-28",
+      "unit": 4,
+      "stem": "Flexbox ile CSS Grid arasındaki temel kullanım farkı nedir?",
+      "options": {
+        "A": "Flexbox tek eksenli (satır/sütun) düzenlerde, CSS Grid ise satır ve sütunları birlikte yöneten iki boyutlu sayfa iskeletlerinde tercih edilir",
+        "B": "Flexbox yalnızca tablolar için, Grid yalnızca metin gölgesi içindir",
+        "C": "Grid sadece tek boyutludur, Flexbox 3 boyutludur",
+        "D": "Her ikisi de yalnızca tarayıcıya göre sabit konumlama yapar",
+        "E": "Flexbox veritabanı yönetir, Grid protokol seçer"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 4 · Ders notu güncel CSS tahmin sorusu.",
+      "trapAnalysis": "Menü/araç çubuğu için Flexbox; tüm sayfa iskeleti için CSS Grid kullanılır.",
+      "mnemonic": "Flexbox = 1D (Tek sıra) | CSS Grid = 2D (Izgara: Satır + Sütun)."
+    }
+  ]
+}

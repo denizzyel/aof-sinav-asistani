@@ -1,0 +1,26 @@
+[
+  {
+    "code": "YBS305U",
+    "name": "Sistem Analizi ve Tasarımı",
+    "shortName": "Sistem Analizi",
+    "dataFile": "data/YBS305U.json",
+    "noteHtml": "notlar/YBS305U_Vize_Ders_Notu_ve_Tahmin_Ozeti.html",
+    "notePdf": "notlar/YBS305U_Vize_Ders_Notu_ve_Tahmin_Ozeti.pdf"
+  },
+  {
+    "code": "YBS307U",
+    "name": "Kurumsal Kaynak Planlama Sistemleri",
+    "shortName": "KKP Sistemleri",
+    "dataFile": "data/YBS307U.json",
+    "noteHtml": "notlar/YBS307U_Vize_Ders_Notu_ve_Tahmin_Ozeti.html",
+    "notePdf": "notlar/YBS307U_Vize_Ders_Notu_ve_Tahmin_Ozeti.pdf"
+  },
+  {
+    "code": "YBS405U",
+    "name": "İnternet ve Web Programlama",
+    "shortName": "İnternet ve Web",
+    "dataFile": "data/YBS405U.json",
+    "noteHtml": "notlar/YBS405U_Vize_Ders_Notu_ve_Tahmin_Ozeti.html",
+    "notePdf": "notlar/YBS405U_Vize_Ders_Notu_ve_Tahmin_Ozeti.pdf"
+  }
+]

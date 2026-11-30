@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YBS307U — Kurumsal Kaynak Planlama Sistemleri | Vize Ders Notu ve Tahmin Özeti</title>
+  <style>
+    @page { size: A4 portrait; margin: 8mm 9mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.34;
+      color: #1e293b;
+      background: #ffffff;
+    }
+    .page-wrap { max-width: 794px; margin: 0 auto; }
+
+    /* Üst Başlık ve Sınav Stratejisi */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 7px;
+      margin-bottom: 8px;
+    }
+    .hero-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .hero-code {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.28);
+      font-size: 7.8pt;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.4px;
+      margin-bottom: 3px;
+    }
+    .hero h1 { font-size: 13pt; font-weight: 800; letter-spacing: -0.2px; line-height: 1.2; }
+    .hero-sub { font-size: 8pt; color: #cbd5e1; margin-top: 2px; }
+    .strategy-box {
+      background: #eff6ff;
+      border: 1.5px solid #2563eb;
+      border-left: 5px solid #1d4ed8;
+      border-radius: 6px;
+      padding: 7px 11px;
+      margin-bottom: 8px;
+    }
+    .strategy-title { font-size: 8.4pt; font-weight: 800; color: #1e3a8a; margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+    .strategy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; font-size: 7.9pt; }
+    .strat-pill { background: #ffffff; border: 1px solid #bfdbfe; border-radius: 4px; padding: 4px 7px; }
+    .strat-pill strong { color: #1d4ed8; display: block; font-size: 8pt; }
+
+    /* Ünite Blokları */
+    .unit-section {
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      margin-bottom: 8px;
+      overflow: hidden;
+      page-break-inside: avoid;
+    }
+    .unit-header {
+      background: #1e293b;
+      color: #ffffff;
+      padding: 5px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .unit-header h2 { font-size: 9.6pt; font-weight: 700; }
+    .unit-badge {
+      background: #3b82f6;
+      color: #ffffff;
+      font-size: 7.3pt;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+    }
+    .unit-body { padding: 7px 10px; }
+    h3 {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 2px;
+      margin: 5px 0 4px 0;
+    }
+    h3:first-child { margin-top: 0; }
+    ul.compact-list { padding-left: 14px; margin-bottom: 4px; }
+    ul.compact-list li { margin-bottom: 2.5px; }
+
+    /* Etiketler ve Uyarılar */
+    .freq {
+      display: inline-block;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+      font-size: 7.1pt;
+      font-weight: 700;
+      padding: 0 4px;
+      border-radius: 3px;
+      margin-left: 3px;
+      white-space: nowrap;
+    }
+    .freq.mid { background: #fef9c3; color: #854d0e; border-color: #fde047; }
+    .trap {
+      color: #b91c1c;
+      font-weight: 700;
+      background: #fef2f2;
+      padding: 0 3px;
+      border-radius: 3px;
+      font-size: 8pt;
+    }
+
+    /* 2 Sütunlu Tablo */
+    table.compare {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 5px 0;
+      font-size: 7.8pt;
+    }
+    table.compare th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+      text-align: left;
+      padding: 3.5px 7px;
+      border: 1px solid #cbd5e1;
+      width: 50%;
+    }
+    table.compare td {
+      padding: 3.5px 7px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+
+    /* Ezber Şifresi Kutusu */
+    .mnemonic-box {
+      background: #ecfdf5;
+      border: 1px solid #6ee7b7;
+      border-left: 4px solid #059669;
+      border-radius: 5px;
+      padding: 5px 9px;
+      margin: 5px 0;
+      font-size: 8pt;
+    }
+    .mnemonic-box .m-title { font-weight: 800; color: #065f46; font-size: 8pt; margin-bottom: 1.5px; }
+
+    /* Tahmin Kutusu */
+    .predict-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-left: 4px solid #d97706;
+      border-radius: 5px;
+      padding: 5px 9px;
+      margin-top: 5px;
+      font-size: 7.9pt;
+    }
+    .predict-title { font-weight: 800; color: #92400e; font-size: 8.1pt; margin-bottom: 2px; text-transform: uppercase; }
+    ol.predict-list { padding-left: 15px; }
+    ol.predict-list li { margin-bottom: 1.5px; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+    @media print {
+      body { background: #fff; }
+      .unit-section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <div class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-code">YBS307U · AÖF VİZE HAZIRLIK</span>
+        <h1>Kurumsal Kaynak Planlama Sistemleri — Vize Ders Notu &amp; Sınav Tahmin Özeti</h1>
+        <p class="hero-sub">Kapsam: Ünite 1–4 · Kaynak: 2022-2023, 2023-2024, 2024-2025 ve 2025-2026 Güz Ara Sınavları Çapraz Analizi</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="strategy-box">
+    <div class="strategy-title">Sınav Blok Dağılım Stratejisi (20 Soru · 4 Yanlış = 1 Doğru Götürür)</div>
+    <div class="strategy-grid">
+      <div class="strat-pill">
+        <strong>1–10. Sorular: Ünite 1 ve Ünite 2</strong>
+        Soru 1–5 Ünite 1 (Tarihçe, Esneklik, Faydalar), Soru 6–10 Ünite 2 (3 Katmanlı Mimari, SAP R/3, BT Dönemleri) alanından gelir.
+      </div>
+      <div class="strat-pill">
+        <strong>11–20. Sorular: Ünite 3 ve Ünite 4</strong>
+        Soru 11–15 Ünite 3 (KKP Türleri, Mikro/Logo/V-Era/abA.Ş.), Soru 16–20 Ünite 4 (Seçim Aşamaları, Maliyet, RFP) alanından gelir.
+      </div>
+      <div class="strat-pill">
+        <strong>Altın Kural: Olumsuz Kök &amp; Tekrar Avı</strong>
+        Soruların %55'i aynı kavramların döndürülmesidir. "Değildir / Yer almaz" köklerinde uydurma şıklara (Açık Çevrim MİP, Kültür, Satış Katmanı) dikkat!
+      </div>
+    </div>
+  </div>
+
+  <!-- ÜNİTE 1 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 1: Kurumsal Kaynak Planlama Sistemi (Kavram, Tarihçe, Özellik &amp; Faydalar)</h2>
+      <span class="unit-badge">Sınavda 1–5. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. Tarihsel Gelişim, Sanayi Devrimleri ve KKP Tanımı</h3>
+      <ul class="compact-list">
+        <li><strong>Üçüncü Sanayi Devrimi / Toplum 3.0 (Sanayi Toplumu):</strong> <strong>1960'lı yıllarda</strong> bilgi teknolojileri ve otomasyon sistemlerindeki gelişmelerle ilişkilendirilir <span class="freq">(Sınavda 3 kez soruldu!)</span>. <span class="trap">(Tuzak: Endüstri 4.0 veya Toplum 5.0 bugünkü dijital ekosistemdir, 1960'lar değildir!)</span></li>
+        <li><strong>KKP Tarihsel Sırası:</strong> 1960'lar <strong>Stok Takip Yönetimi</strong> (Cobol, Algol, Fortran) → 1970'ler <strong>MİP (MRP)</strong> → <strong>Kapalı Çevrim MİP</strong> → 1980'ler <strong>ÜKP (MRP II)</strong> → 1990'lar <strong>KKP (ERP)</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: Şıklara konulan "Açık Çevrim MİP Sistemi" tarihçede YOKTUR!)</span></li>
+        <li><strong>ÜKP'nin (MRP II) Doğuşu ve Ek İşlevleri:</strong> MİP sistemlerinin işletmelerin artan ihtiyaçlarını karşılamada yetersiz kalmasıyla doğmuştur. MİP'e eklenen 3 işlev: <strong>Satın alma, Üretim yeri kontrol, Kapasite planlama</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: "Bulut kullanım işlevi" 1980'lerde yoktu!)</span></li>
+        <li><strong>Kurumsal Kaynak Planlama (KKP):</strong> İşletmedeki tüm iş süreçlerini, depo-stok takibini ve tedarik zinciri yönetimini <strong>tek bir çatı altında</strong> toplayıp yöneten bütünleşik bilgi sistemidir <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+      </ul>
+
+      <h3>2. Genel Özellikler, Bileşenler, Kullanım Amaçları ve Fayda Türleri</h3>
+      <ul class="compact-list">
+        <li><strong>Esneklik Özelliği:</strong> Değişen zaman, çevre ve teknoloji baskısı karşısında <strong>modüler olarak adapte olabilme, ekleme veya eksiltme yaparak uyarlanabilme</strong> özelliğidir <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. Genel özellikler arasında <strong>"Geleneksellik" YOKTUR</strong>; son eklenen özellikler Esneklik, Gerçek zamanlı veri (Online) ve Karmaşıklıktır.</li>
+        <li><strong>İnsan Kaynakları Bileşeni:</strong> Bordro, harcırah, zaman yönetimi, personel planlama ve <strong>eğitim faaliyetlerini</strong> kapsar <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: "Kültür" KKP'nin temel bileşenlerinden biri değildir!)</span></li>
+        <li><strong>Fayda Sınıflandırması:</strong> <strong>Yönetsel Fayda:</strong> Karar alımlarında artan hız ve doğruluk | <strong>Operasyonel Fayda:</strong> Maliyet düşüşü, döngü zamanında düşüş, kalite ve üretkenlik artışı | <strong>Stratejik Fayda:</strong> Ürün farklılaşması ve inovasyonu desteklemek <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+        <li><strong>Kullanım Amaçları &amp; Gelecek:</strong> Amaç <strong>dağıtık verileri ortak veritabanında birleştirmektir</strong> <span class="trap">(Tuzak: "Bütünleşik verileri dağıtık hale getirmek" tam tersidir!)</span>. Yakın gelecek teknolojisi: <strong>3D teknolojisi desteğiyle çok katmanlı imalat</strong>.</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Yönetsel vs. Stratejik vs. Operasyonel Fayda</th><th>MİP (1970) vs. ÜKP (1980) vs. KKP (1990)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Operasyonel:</strong> Maliyet düşüşü, stok/döngü zamanı düşüşü, üretkenlik.<br><strong>Yönetsel:</strong> Karar hızı ve doğruluğu.<br><strong>Stratejik:</strong> Ürün farklılaşması ve inovasyon.</td>
+            <td><strong>MİP:</strong> Hammadde, yarı mamul, mamul.<br><strong>ÜKP (MRP II):</strong> MİP + Satın alma, Üretim yeri kontrol, Kapasite + Finans/Pazarlama.<br><strong>KKP:</strong> Tüm iş süreçleri tek çatıda.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — MİP'e Eklenen 3 İşlev (ÜKP): "SÜK" &amp; Tarihçe Kuralı</div>
+        <strong>S</strong>atın alma — <strong>Ü</strong>retim yeri kontrol — <strong>K</strong>apasite planlama = <strong>SÜK</strong> (ÜKP'nin MİP'e eklediği 3 işlev). Çevrim kuralı: <strong>"Kapalı"</strong> var, <strong>"Açık"</strong> yok!
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 1 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Fayda Eşleştirmesi:</strong> KKP'nin Yönetsel (karar hızı), Operasyonel (maliyet düşüşü) veya Stratejik (inovasyon/farklılaşma) faydalarından birini sorma.</li>
+          <li><strong>Tarihsel Gelişim Tuzağı:</strong> "Hangisi KKP tarihçesinde yer almaz?" (Cevap: Açık Çevrim MİP) veya 1960'lar = Üçüncü Sanayi Devrimi / Toplum 3.0.</li>
+          <li><strong>Esneklik veya İK Bileşeni Tanımı:</strong> Modüler ekleme/eksiltme = Esneklik; Bordro + eğitim = İnsan Kaynakları.</li>
+          <li><strong>Sorun ve Zorluklar (Yeni Aday):</strong> Haddara (2018) başarısızlık nedenleri veya 4 sakınca grubundan (Uygulama/maliyet, İşlevsellik, Teknik donanım, Kullanım) birini sorma.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 2 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 2: Kurumsal Kaynak Planlaması Mimarisi (Yapısı)</h2>
+      <span class="unit-badge">Sınavda 6–10. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. BT Altyapısı Dönemleri, Mimari Ögeler ve Entegrasyon Piramidi</h3>
+      <ul class="compact-list">
+        <li><strong>BT Altyapısının 5 Dönemi (1. Dönem):</strong> 1. <strong>Genel Amaçlı Ana Bilgisayar ve Mini Bilgisayar Dönemi (1959-Günümüz)</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span> → 2. Kişisel Bilgisayarlar (1981) → 3. İstemci/Sunucu (1983) → 4. Kurumsal Bilgi İşlem (1992, TCP/IP) → 5. Bulut ve Mobil (2000+).</li>
+        <li><strong>KKP Mantıksal Mimarisi (3 Öge):</strong> <strong>Etkileşim</strong> (son kullanıcı veri girişi), <strong>Veritabanı ögesi</strong> (dizgeli biçimde düzenlenmiş veriler) ve <strong>İş mantığı</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: "İletişim" veya "Mali muhasebe" mantıksal mimari ögesi DEĞİLDİR!)</span></li>
+        <li><strong>Fiziksel BT Mimarisi (6 Öge):</strong> <strong>Kalıcı depolama</strong> (elektrik veya güç olmadan veri saklar), Geçici depolama (dahili bellek), CPU, Veri giriş, Veri çıkış, Veri taşıma ağları.</li>
+        <li><strong>Katmanlı Piramit (Alttan Üste):</strong> Donanım altyapısı → İşletim sistemi bileşenleri → Veri tabanı → KKP → En üstte: <strong>Kullanıcı</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: "Reklam ve pazarlama" piramidin unsuru değildir!)</span></li>
+      </ul>
+
+      <h3>2. Üç Katmanlı Mimari, SAP R/3, İstemci/Sunucu ve Bulut Sıra Düzeni</h3>
+      <ul class="compact-list">
+        <li><strong>Çok (Üç) Katmanlı Mimari Katmanları:</strong> <strong>Sunum (Web) katmanı</strong>, <strong>Uygulama katmanı</strong>, <strong>Veri katmanı</strong>. <span class="trap">(Tuzak: "Satış katmanı" yoktur!)</span></li>
+        <li><strong>Üç Katmanlı Mimarinin Avantajları vs. Sınırlamaları:</strong> Avantajları: Ölçeklenebilirlik, Güvenilirlik, Esneklik, Sürdürülebilirlik, Tekrar Kullanılabilirlik, Güvenlik. Sınırlamaları (Dezavantaj): Maliyet ve <strong>Karmaşıklık</strong> <span class="freq">(Sınavda 3 kez soruldu!)</span>. Ayrıca istemci donanım maliyetlerini <em>tamamen</em> ortadan kaldırmaz.</li>
+        <li><strong>SAP R/3 ve Kurumsal Çalışma:</strong> Gerçek zamanlı üç katmanlı istemci/sunucu mimarisine sahip ana KKP yazılımını geliştiren firma: <strong>SAP</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <strong>Sunucu:</strong> Gelen iş isteğini yerine getiren birimdir <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>Bulut Bilişim Sıra Düzeni En Üst Düzeyi:</strong> İnternet üzerinden kullanıcılara doğrudan hizmet sunan katman = <strong>Hizmet Olarak Yazılım (SaaS)</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Mantıksal Mimari vs. Fiziksel Mimari</th><th>3 Katmanlı Mimari Avantajları vs. Dezavantajları</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Mantıksal (Soyut · 3 Öge):</strong> Etkileşim + Veritabanı + İş Mantığı.<br><strong>Fiziksel (Somut · 6 Öge):</strong> Kalıcı depolama (elektriksiz), Geçici depolama, CPU, Giriş, Çıkış, Ağlar.</td>
+            <td><strong>6 Avantaj:</strong> Ölçeklenebilirlik, Güvenilirlik, Esneklik, Sürdürülebilirlik, Tekrar Kullanılabilirlik, Güvenlik.<br><strong>2 Dezavantaj:</strong> <u>Karmaşıklık</u> ve Maliyet.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — Mantıksal Mimari: "EVİ" &amp; Çok Katmanlı: "SUV"</div>
+        Mantıksal Mimari = <strong>E</strong>tkileşim + <strong>V</strong>eritabanı + <strong>İ</strong>ş Mantığı (<strong>EVİ</strong>). Çok Katmanlı Mimari = <strong>S</strong>unum + <strong>U</strong>ygulama + <strong>V</strong>eri (<strong>SUV</strong>). Avantaj sorulursa <strong>Karmaşıklık</strong> her zaman dezavantajdır!
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 2 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>3 Katmanlı Mimari Avantajı Değildir:</strong> 3 dönemdir aralıksız sorulan klasik cevap: <strong>Karmaşıklık</strong> (veya Maliyet).</li>
+          <li><strong>Veri Sınıfları (Yeni Yüksek İhtimal!):</strong> Konfigürasyon (sistem parametre - varsayılan dil), Ana veri (müşteri/tedarikçi adresi), İşlem verisi (siparişler/ödemeler).</li>
+          <li><strong>Mantıksal / Çok Katmanlı Öge Ayıklama:</strong> "EVİ" (Etkileşim-Veritabanı-İş mantığı) veya "SUV" (Sunum-Uygulama-Veri) içine sızan İletişim/Satış şıkkını eleme.</li>
+          <li><strong>BT Dönemi / Piramit / Sunucu / SaaS:</strong> 1. dönem = 1959 Ana Bilgisayar; Piramidin en üstü = Kullanıcı; Bulut en üstü = SaaS.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 3 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 3: Kurumsal Kaynak Planlama Yazılımları (Global &amp; Yerli)</h2>
+      <span class="unit-badge">Sınavda 11–15. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. KKP Türleri, Pazar Oranları ve Global Liderler</h3>
+      <ul class="compact-list">
+        <li><strong>Piyasadaki 3 KKP Türü:</strong> <strong>Şirket içi KKP</strong>, <strong>Bulut KKP</strong> ve <strong>Servis için yazılım (SaaS) KKP</strong> <span class="freq">(Sınavda 4 kez soruldu!)</span>. <span class="trap">(Tuzak: "Şirket dışı KKP" veya "Laas KKP" diye bir tür YOKTUR!)</span> <strong>SaaS KKP:</strong> Herhangi bir cihazdan (telefon/tablet/PC) tarayıcıyla erişilir, güncelleme için ekstra işlem gerektirmez.</li>
+        <li><strong>TÜİK 2021 Türkiye KKP Oranları:</strong> Genel KKP kullanımı <strong>%28,0</strong>; <strong>250 ve üzeri çalışana sahip büyük işletmelerde %74,9</strong>.</li>
+        <li><strong>Global Yazılımlar:</strong> <strong>SAP R/3:</strong> <strong>1992</strong> yılında geliştirilmiştir <span class="freq mid">(Sınavda 2 kez soruldu!)</span> (SAP kuruluşu 1972, R/2 1979, HANA 2011, S/4HANA Bulut 2016). <strong>abA.Ş. ERP:</strong> <strong>1980 yılında Almanya'da</strong> kurulmuş %100 Alman firmasıdır. <strong>Canias ERP (IAS):</strong> 1989 Almanya (Karlsruhe) kuruluşludur — <span class="trap">(Tuzak: Türk kökenli kurucu olsa da yerli KKP firması DEĞİLDİR!)</span></li>
+      </ul>
+
+      <h3>2. Yerli KKP Yazılımları, Seriler ve Modüller</h3>
+      <ul class="compact-list">
+        <li><strong>Mikro ERP (Porto Yazılım · 3 Seri):</strong> <strong>Ekonomik Seri</strong> (5 kullanıcıyla sınırlıdır), <strong>Standart ERP</strong> ve <strong>9000 Serisi</strong> (Lisans karşılığı <strong>sınırsız kullanıcı</strong> desteği sunar; içinde <strong>Üretim Mrp2</strong> vardır, <span class="trap">Tuzak: "Üretim Mrp1" YOKTUR!</span>) <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+        <li><strong>Logo KKP:</strong> Pazardaki en büyük yerli sermayeli sağlayıcıdır. Büyük ölçekli çözümler: Tiger 3, J-Platform, Tiger Wings Enterprise, Netsis 3 Standart. <strong>Mikro işletmeler için: Logo Start 3</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>V-Era (Teknosol) &amp; Atiker Sistem Entegratörü:</strong> Her ikisinin de temel ERP modüllerinde <strong>Stok Yönetimi</strong> yer alır <span class="freq">(Sınavda 3 kez soruldu!)</span>. <span class="trap">(Tuzak: Danışmanlık, Ağır sanayi, Reklamcılık modül değil sektördür!)</span></li>
+        <li><strong>Workcube Catalyst ERP:</strong> 3 modüler çözüm: <strong>ERP-FA</strong> (Finans), <strong>ERP-MM</strong> (Üretim) ve <strong>ERP-SD</strong> (Satış Dağıtım: Satış, Promosyon, Fatura, Sevkiyat ve Lojistik, Ürün ve stok, Müşteri/tedarikçi, Fiyat yönetimi). <span class="trap">(Tuzak: "Cari" ve "Maliyet muhasebesi" ERP-SD modülü DEĞİLDİR!)</span></li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Yerli vs. Yabancı (Alman) Tuzağı</th><th>Logo Büyük Ölçekli vs. Mikro &amp; Mikro ERP Serileri</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Yerli:</strong> Logo, Model, Dia, Login, CPM, Nebim V3, V-Era (Teknosol), B'Lack (Set), Bilişim, Atiker, Uyumsoft.<br><strong>Alman (Yabancı):</strong> SAP (1972), abA.Ş. (1980), Canias/IAS (1989).</td>
+            <td><strong>Logo Mikro:</strong> <u>Logo Start 3</u> (Büyük ölçekli değildir!).<br><strong>Mikro ERP:</strong> Ekonomik (<u>5 kullanıcı</u>) · Standart · 9000 (<u>Sınırsız kullanıcı</u>, Mrp2 var, <u>Mrp1 yok</u>).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — KKP Türleri &amp; SAP Yılları</div>
+        KKP Türleri: <strong>Şİ-BU-SA</strong> → <strong>Şi</strong>rket içi, <strong>Bu</strong>lut, <strong>Sa</strong>aS ("Şirket dışı" yok!). SAP R/3 = <strong>1992</strong> (92 → R/3, 3 harf + 2 = 5 harf). Workcube SD'de <strong>Cari</strong> ve <strong>Maliyet muhasebesi</strong> yoktur!
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 3 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Mikro ERP / Logo Ölçek Sorusu:</strong> Ekonomik Seri (5 kullanıcı) vs 9000 Serisi (Sınırsız kullanıcı / Mrp1 yok) veya Logo Start 3 (mikro işletme).</li>
+          <li><strong>Yerli vs. Yabancı Firma:</strong> Canias ERP veya abA.Ş. ERP (Almanya) ya da Nebim V3 / Dia / Login / CPM kuruluş ayırt etmesi.</li>
+          <li><strong>Workcube / V-Era / Bilişim Modülleri:</strong> Temel modül (Stok yönetimi) veya Workcube Catalyst ERP-SD içinde olmayan modül (Cari / Maliyet muhasebesi).</li>
+          <li><strong>KKP Türleri / SaaS:</strong> Şİ-BU-SA (Şirket içi, Bulut, SaaS) veya kurulum gerektirmeyen tarayıcı erişimli SaaS KKP tanımı.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 4 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 4: Kurumsal Kaynak Planlaması Yazılımının Seçimi</h2>
+      <span class="unit-badge">Sınavda 16–20. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. KKP Yazılım Seçim Sürecinin 6 Aşaması (Sıralama Çok Önemli!)</h3>
+      <ul class="compact-list">
+        <li><strong>6 Aşama Sırası:</strong> 1. Proje ekibinin oluşturulması → 2. Gereksinim analizi → <strong>3. Satın alma seçeneğine karşılık yazılım geliştirme analizi</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span> → 4. Yazılımın seçimi → 5. Danışman seçilmesi → <strong>6. (Son aşama) Yazılım ve danışmanlık sözleşmesinin yapılması</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>4. Aşama (Doğru Yazılımın Seçimi) Alt Adımları:</strong> Satıcıların araştırılması → Bilgi istek formu (RFI) → Satıcı listesi → Puanlama kartı → Öneri istek formu (RFP) → Satıcı sunumlarının değerlendirilmesi <span class="freq">(Sınavda 3 kez soruldu!)</span>. <span class="trap">(Tuzak: "Stok devir hızının hesaplanması", "Gantt şemasının oluşturulması" ve "Danışman seçimi" bu 6 alt adımda YOKTUR!)</span></li>
+        <li><strong>Gereksinim Analizi &amp; Sözleşme:</strong> Gereksinim analizi mevcut altyapı, güçlü/zayıf yönler ve kullanıcı ihtiyaçlarının fotoğrafını çeker <span class="trap">(Tuzak: "Tüm finansal raporları standartlaştırmak" amacı değildir!)</span>. Sözleşmede bulunması gerekenler: <strong>Nasıl uygulanacağı, uygulama/eğitim süresi, danışmanlık maliyeti, bakım/onarım ücreti</strong> <span class="trap">(Tuzak: "Akreditasyon" sözleşme unsuru değildir!)</span>.</li>
+      </ul>
+
+      <h3>2. RFP (Talep Listesi), 8 Seçim Kriteri ve Top 10 Tedarikçiler</h3>
+      <ul class="compact-list">
+        <li><strong>Talep Listesi (RFP — Request for Proposal):</strong> KKP edinmek isteyen potansiyel müşteri işletmenin teklif almayı düşündüğü tedarikçilere gönderdiği belgedir. Yanıtladığı 6 soru: Sistemin işlevselliği, donanım/yazılım gereksinimleri, destek/SLA, eğitim/yardım, maliyet, yasal konular <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>8 Seçim Kriteri (Faktörü):</strong> Sayısı <strong>8</strong>'dir. <strong>Maliyet:</strong> İşletmelerin ilk endişe duyduğu kriterdir; <strong>bakım, eğitim, destek, güncelleştirme</strong> maliyet kapsamındadır <span class="freq">(Sınavda 3 kez soruldu!)</span>. İkinci önemli kriter: Tedarikçi güvenilirliği. Diğerleri: Fonksiyonellik, Destek, Vizyon, Uyumluluk, Özelleştirme kolaylığı, Örgüt yapısına uyum.</li>
+        <li><strong>En Kullanışlı KKP Özellikleri:</strong> Fiyat-performans dengesi, geniş iş ortağı ağı, yerel destek, güçlü teknik altyapı. <span class="trap">(Tuzak: "Katı bir yazılım diline sahip olması" DEĞİLDİR! — Sınavda 2 kez soruldu!)</span></li>
+        <li><strong>2022 Top 10 KKP Tedarikçisi:</strong> SAP S/4HANA, Oracle NetSuite, Microsoft D365, Sage X3, Odoo vb. <span class="trap">(Tuzak: "Syspro" ve "Striven" Top 10 içinde DEĞİLDİR! — Sınavda 2 kez soruldu!)</span></li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>RFI vs. RFP (Sık Karıştırılır!)</th><th>Seçim Kriterleri (8 Faktör) &amp; Aşama Tuzakları</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>RFI (Bilgi İstek Formu):</strong> Önce gönderilir, satıcı listesi öncesi genel bilgi toplar.<br><strong>RFP (Öneri / Talep Listesi):</strong> Puanlama kartı sonrası seçili tedarikçilere teklif almak için gönderilir.</td>
+            <td><strong>İlk Endişe:</strong> Maliyet (bakım, eğitim, destek dahil).<br><strong>2. Önemli Kriter:</strong> Tedarikçi güvenilirliği.<br><strong>Yazılım Seçimi Alt Adımlarında Yok:</strong> Gantt şeması, Stok devir hızı, Danışman seçimi (5. ana aşama!).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — 6 Seçim Aşaması: "P-G-S-Y-D-S"</div>
+        <strong>P</strong>roje ekibi → <strong>G</strong>ereksinim → <strong>S</strong>atın alma/geliştirme analizi (3.) → <strong>Y</strong>azılım seçimi → <strong>D</strong>anışman → <strong>S</strong>özleşme (6. Son!).<br>
+        <strong>Kriter Sayısı:</strong> 8 harfli "MALİYETİ" düşün → <strong>8 faktör</strong> var, ilki <strong>Maliyet</strong>!
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 4 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Seçim Süreci Sıralaması:</strong> 3. aşama (Satın alma vs geliştirme analizi) veya son aşama (Yazılım ve danışmanlık sözleşmesi).</li>
+          <li><strong>Yazılım Seçimi Alt Adımları Tuzağı:</strong> "Hangisi doğru yazılım seçim aşamalarından değildir?" (Gantt şeması / Stok devir hızı).</li>
+          <li><strong>Maliyet &amp; Kullanışlılık:</strong> İlk endişe (Maliyet) + Bakım/eğitim/destek hangi kriterdedir (Maliyet) + "Katı yazılım dili" kullanışlı özellik değildir.</li>
+          <li><strong>RFP veya 8 Seçim Kriteri:</strong> Teklif talebi (RFP) belgesi tanımı/soruları veya 8 kriterden hangileri yer alır/almaz.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

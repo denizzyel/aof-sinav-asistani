@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YBS305U — Sistem Analizi ve Tasarımı | Vize Ders Notu ve Tahmin Özeti</title>
+  <style>
+    @page { size: A4 portrait; margin: 8mm 9mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 8.4pt;
+      line-height: 1.32;
+      color: #1e293b;
+      background: #ffffff;
+    }
+    .page-wrap { max-width: 794px; margin: 0 auto; }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #4338ca 100%);
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 7px;
+      margin-bottom: 8px;
+    }
+    .hero-code {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.28);
+      font-size: 7.8pt;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.4px;
+      margin-bottom: 3px;
+    }
+    .hero h1 { font-size: 13pt; font-weight: 800; letter-spacing: -0.2px; line-height: 1.2; }
+    .hero-sub { font-size: 8pt; color: #e0e7ff; margin-top: 2px; }
+
+    .strategy-box {
+      background: #eef2ff;
+      border: 1.5px solid #4f46e5;
+      border-left: 5px solid #4338ca;
+      border-radius: 6px;
+      padding: 7px 11px;
+      margin-bottom: 8px;
+    }
+    .strategy-title { font-size: 8.3pt; font-weight: 800; color: #312e81; margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+    .strategy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; font-size: 7.8pt; }
+    .strat-pill { background: #ffffff; border: 1px solid #c7d2fe; border-radius: 4px; padding: 4px 7px; }
+    .strat-pill strong { color: #4338ca; display: block; font-size: 7.9pt; }
+
+    .unit-section {
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      margin-bottom: 8px;
+      overflow: hidden;
+      page-break-inside: avoid;
+    }
+    .unit-header {
+      background: #1e293b;
+      color: #ffffff;
+      padding: 5px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .unit-header h2 { font-size: 9.5pt; font-weight: 700; }
+    .unit-badge {
+      background: #4f46e5;
+      color: #ffffff;
+      font-size: 7.3pt;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+    }
+    .unit-body { padding: 7px 10px; }
+    h3 {
+      font-size: 8.4pt;
+      font-weight: 700;
+      color: #0f172a;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 2px;
+      margin: 5px 0 4px 0;
+    }
+    h3:first-child { margin-top: 0; }
+    ul.compact-list { padding-left: 14px; margin-bottom: 4px; }
+    ul.compact-list li { margin-bottom: 2.3px; }
+
+    .freq {
+      display: inline-block;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+      font-size: 7pt;
+      font-weight: 700;
+      padding: 0 4px;
+      border-radius: 3px;
+      margin-left: 3px;
+      white-space: nowrap;
+    }
+    .freq.mid { background: #fef9c3; color: #854d0e; border-color: #fde047; }
+    .trap {
+      color: #b91c1c;
+      font-weight: 700;
+      background: #fef2f2;
+      padding: 0 3px;
+      border-radius: 3px;
+      font-size: 7.9pt;
+    }
+
+    table.compare {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 5px 0;
+      font-size: 7.7pt;
+    }
+    table.compare th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+      text-align: left;
+      padding: 3.5px 7px;
+      border: 1px solid #cbd5e1;
+      width: 50%;
+    }
+    table.compare td {
+      padding: 3.5px 7px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+
+    .mnemonic-box {
+      background: #ecfdf5;
+      border: 1px solid #6ee7b7;
+      border-left: 4px solid #059669;
+      border-radius: 5px;
+      padding: 5px 9px;
+      margin: 5px 0;
+      font-size: 7.9pt;
+    }
+    .mnemonic-box .m-title { font-weight: 800; color: #065f46; font-size: 7.9pt; margin-bottom: 1.5px; }
+
+    .predict-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-left: 4px solid #d97706;
+      border-radius: 5px;
+      padding: 5px 9px;
+      margin-top: 5px;
+      font-size: 7.8pt;
+    }
+    .predict-title { font-weight: 800; color: #92400e; font-size: 8pt; margin-bottom: 2px; text-transform: uppercase; }
+    ol.predict-list { padding-left: 15px; }
+    ol.predict-list li { margin-bottom: 1.5px; }
+
+    @media print {
+      body { background: #fff; }
+      .unit-section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <div class="hero">
+    <span class="hero-code">YBS305U · AÖF VİZE HAZIRLIK</span>
+    <h1>Sistem Analizi ve Tasarımı — Vize Ders Notu &amp; Sınav Tahmin Özeti</h1>
+    <p class="hero-sub">Kapsam: Ünite 1–4 · Kaynak: 2022, 2023, 2023-2024, 2024-2025 ve 2025-2026 Güz Ara Sınavları (100 Soru) Çapraz Analizi</p>
+  </div>
+
+  <div class="strategy-box">
+    <div class="strategy-title">Sınav Blok Dağılım Stratejisi (20 Soru · 4 Yanlış = 1 Doğru Götürür)</div>
+    <div class="strategy-grid">
+      <div class="strat-pill">
+        <strong>1–10. Sorular: Ünite 1 ve Ünite 2</strong>
+        Bilgi sistemleri, paydaşlar (sistem programcısı, ağ mimarı), SGYD fazları, geliştirme modelleri (Spiral, Artımlı) ve CASE araçları gelir.
+      </div>
+      <div class="strat-pill">
+        <strong>11–20. Sorular: Ünite 3 ve Ünite 4</strong>
+        Proje kapsam belgesi, Gantt/PERT, organize etme, ekip olgunlaşması, anketler, etkinlik gereksinimi ve JAD (ortak gereksinim) gelir.
+      </div>
+      <div class="strat-pill">
+        <strong>Altın Kural: Sabit Banko Sorular</strong>
+        Proje Kapsam Belgesi (5/5), Anketler (5/5), Web Servis (3), Süreç Yönetim Araçları (3), Etkinlik (3) ve Sistem Programcısı (3) her yıl döner!
+      </div>
+    </div>
+  </div>
+
+  <!-- ÜNİTE 1 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 1: Sistem Analizi ve Tasarımına Giriş (Bileşenler, Sistem Türleri, Paydaşlar &amp; SGYD)</h2>
+      <span class="unit-badge">Sınavda 1–10. Sorular Bloğu</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. Temel Tanımlar, 5 Bileşen ve Bilgi Sistemlerinin Sınıflandırılması</h3>
+      <ul class="compact-list">
+        <li><strong>Bilgi (Enformasyon):</strong> Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen sürecin sonucudur <span class="freq">(Sınavda 3 kez soruldu!)</span>. <strong>Sistem:</strong> İstenilen sonuca ulaşmak için birlikte çalışan ilişkili bileşenler grubudur.</li>
+        <li><strong>Bilgi Sisteminin 5 Temel Bileşeni:</strong> <strong>Donanım, Yazılım, İnsan, Veri</strong> (veritabanı + bilgi tabanı) ve <strong>Ağ kaynakları</strong>. <span class="trap">(Tuzak: "Elektrik altyapısı" temel bileşen değildir!)</span></li>
+        <li><strong>6 Bilgi Sistemi Türü:</strong> <strong>KİS</strong> (muhasebe/envanter operasyonel kayıtları), <strong>OOS</strong> (yeni bilgi üretmez!), <strong>YBS</strong> (işlem verilerinden yöneticilere rapor üretir), <strong>KDS</strong> (karar sürecinin her aşamasında alternatif seçtirir), <strong>US</strong> (son kararı karar vericiye bırakmaz, uzman düşüncesini taklit eder), <strong>GKDS</strong> (bir grubun problemi çözmesine oylama, anket, beyin fırtınası ve senaryo ile yardım eder; moderatör yönetir) <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+      </ul>
+
+      <h3>2. Bilgi Sistemi Paydaşları, Sistem Analisti ve SGYD'nin 6 Fazı</h3>
+      <ul class="compact-list">
+        <li><strong>5 Paydaş Grubu:</strong> <strong>Sistem Sahipleri</strong> (teknik detaya girmez, maliyet ve yararla ilgilenir), <strong>Sistem Kullanıcıları</strong> (Dahili: sipariş/fatura/yazışma giren <em>Büro ve servis çalışanları</em>; Harici: ürünleri/hizmetleri alan <em>Müşteriler</em>) <span class="freq mid">(Sınavda 2 kez soruldu!)</span>, <strong>Sistem Tasarımcıları</strong>, <strong>Sistem Kurucuları</strong>, <strong>Sistem Analistleri</strong>.</li>
+        <li><strong>Kritik Unvanlar:</strong> <strong>Sistem Programcıları:</strong> İşletim sistemi düzeyinde yazılım ve yeniden kullanılabilir bileşen geliştirir <span class="freq">(Sınavda 3 kez soruldu!)</span>. <strong>Ağ Mimarları:</strong> Yerel ağ/internet bağlantısını tasarlar ve kurar <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <strong>Teknolojik Uzmanlar:</strong> Özel teknolojiler konusunda uzmanlık sunar. <strong>Sistem Analisti:</strong> Projede yönetici konumundadır, destekleyici uzman rolüyle kaynak olabilir; <span class="trap">(Tuzak: "İleri seviyede matematik ve istatistik bilgisi" şart değildir!)</span></li>
+        <li><strong>SGYD (Sistem Geliştirme Yaşam Döngüsü) 6 Fazı:</strong> <strong>1. Kapsam ve Planlama</strong> → <strong>2. Gereksinim Analizi</strong> (çıktısı: <em>alternatif bir çözüm önerisi</em>) → <strong>3. Tasarım</strong> → <strong>4. Gerçekleştirme ve Test</strong> (kurulum/dağıtım için çalışan fonksiyonel sistem ortaya konur) → <strong>5. Kurulum ve Dağıtım</strong> → <strong>6. Operasyon ve Bakım</strong> (geliştirmenin %60'ına ulaşır; amacı <em>hataları düzeltmek ve yazılım kapasitesini iyileştirmektir</em>).</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Tasarımcı mı Kurucu mu? (Unvan Kuralı)</th><th>KİS – YBS – KDS – US – GKDS Ayırımı</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Sistem Tasarımcısı:</strong> Sonunda <u>Mimar / Uzman</u> varsa (Ağ mimarı, Web mimarı, Güvenlik uzmanı) + <u>Veritabanı yöneticisi</u>.<br><strong>Sistem Kurucusu:</strong> Sonunda <u>Programcı / Yönetici</u> varsa (Sistem/Uygulama/VT programcısı, Ağ/Güvenlik yöneticisi).</td>
+            <td><strong>YBS:</strong> Yöneticiye rapor | <strong>KDS:</strong> Alternatif seçimi.<br><strong>US:</strong> Son kararı vermez (kendi çözer) | <strong>GKDS:</strong> Oylama, anket, beyin fırtınası.<br><strong>KİS:</strong> Muhasebe/envanter/sipariş kaydı.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — 5 Bileşen: "DİVAY" &amp; SGYD 6 Faz: "KaGeTa - GeKuO"</div>
+        Bileşenler: <strong>D</strong>onanım – <strong>İ</strong>nsan – <strong>V</strong>eri – <strong>A</strong>ğ – <strong>Y</strong>azılım (Elektrik yok!). SGYD: <strong>Ka</strong>psam → <strong>Ge</strong>reksinim → <strong>Ta</strong>sarım → <strong>Ge</strong>rçekleştirme/Test → <strong>Ku</strong>rulum → <strong>O</strong>perasyon/Bakım.
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 1 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Bilgi veya Bileşenler:</strong> "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi" (Bilgi) veya 5 bileşen (DİVAY).</li>
+          <li><strong>Paydaş Unvanları:</strong> Sistem programcıları (OS düzeyi), Ağ mimarları, Sistem sahipleri (maliyet/yarar) veya Büro/servis çalışanları.</li>
+          <li><strong>Bilgi Sistemleri Sınıflandırması:</strong> GKDS (oylama/beyin fırtınası), YBS (rapor) veya KİS (muhasebe/envanter).</li>
+          <li><strong>SGYD Fazları &amp; Bakım:</strong> 1. faz (Kapsam ve Planlama), Gerçekleştirme/Test ya da Bakımın amacı (hata düzeltme + kapasite iyileştirme).</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 2 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 2: Bilgi Sistemlerinin Geliştirilmesi (Modeller, Scrum, Nesne &amp; CASE Araçları)</h2>
+      <span class="unit-badge">Sınavda 1–10. Sorular Bloğu</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. Sistem Geliştirme Modelleri (6 Model + Scrum)</h3>
+      <ul class="compact-list">
+        <li><strong>Sistem Geliştirme Modeli:</strong> Faaliyetler, teknikler, uygulamalar, çıktılar ve otomatik araçlarla bilgi sistemlerinin geliştirilmesini/iyileştirilmesini içerir. <span class="trap">(Tuzak: "Matematik Model" sistem geliştirme modellerinden biri DEĞİLDİR!)</span></li>
+        <li><strong>Doğrusal Ardışık (Şelale / Waterfall):</strong> En eski model; fazlar bir defa sırayla işlenir; en büyük sorunu esnek olmamasıdır. <strong>İteratif Geliştirme:</strong> Birden fazla tekrar ile sistemi daha iyi hâle getirmeyi hedefler.</li>
+        <li><strong>Prototip Model:</strong> Sadece gereksinim oluşturma aşamasında kullanılır, <strong>diğer modellere alternatif değildir</strong>; gereksinimler netleşince prototip atılır.</li>
+        <li><strong>Artımlı Model (Incremental):</strong> İlk uygulamanın oluşturularak kullanıcı görüşüne başvurulması ve son sistem geliştirilinceye kadar <strong>birçok sürüm oluşturulması</strong> fikrine dayanır <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>Spiral Model:</strong> Prototipin iteratif yapısını doğrusal ardışık modelin sistematik yaklaşımıyla kontrol eden <strong>evrimsel</strong> modeldir <span class="freq">(Sınavda 4 kez soruldu!)</span>. 6 Bölümü: Müşteri iletişimi, <strong>Planlama</strong> (kaynak/zaman çizelgesi), Risk analizi, Mühendislik, Gerçekleştirme/kurulum, Müşteri değerlendirmesi. <span class="trap">(Tuzak: "Scrum" Spiral Model'in bölümü DEĞİLDİR, Çevik yaklaşımdır!)</span></li>
+        <li><strong>Bileşen Tabanlı &amp; Çevik / Scrum:</strong> Bileşen tabanlı model nesne tabanlı sınıfları (class) kütüphaneden yeniden kullanır. Çevik (Agile): 2 haftada bir sürüm, haftada 40 saat, müşteriyle iç içe, çift kişi programlama (XP, ASD, Scrum, FDD). Scrum 3 fazı: Ana hat planlama (Product Backlog) → Sprint devirleri (2–4 hafta) → Kapanış.</li>
+      </ul>
+
+      <h3>2. Nesne, Web Servis ve Bilgisayar Destekli Sistem Geliştirme (CASE) Araçları</h3>
+      <ul class="compact-list">
+        <li><strong>Nesne &amp; Web Servis:</strong> <strong>Nesne:</strong> İçinde veri ve metot bulunduran, bir sınıf (class) içinde tanımlanan yeniden kullanılabilir yazılım bileşeni <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <strong>Web Servis:</strong> Yeniden kullanılabilen ve web tabanlı/internet programları tarafından çağrılabilen program parçaları <span class="freq">(Sınavda 3 kez soruldu!)</span>. <span class="trap">(Tuzak: JSON, XML, Portal, Extranet değildir!)</span></li>
+        <li><strong>Geliştirme Araçları:</strong> <strong>Süreç Yönetim Araçları:</strong> Fazların yönetilip belgelenmesi ve çıktıların yönetilmesi için kullanılır <span class="freq">(Sınavda 3 kez soruldu!)</span>. <strong>Sürüm Kontrol:</strong> Ekibin yazılımların farklı versiyonlarına erişip saklamasını sağlar. <strong>Ara Katman (Middleware):</strong> Yazılımı değişik veritabanlarına ve ağlara hızlı entegre eder. <strong>Diyagram Araçları:</strong> Süreç/veri grafik gösterimi. <strong>Kalite Yönetim Araçları:</strong> Model tutarlılığını/kurallara uygunluğunu kontrol eder.</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Artımlı vs. Spiral vs. Prototip Model</th><th>CASE / Geliştirme Araçları Ayırımı</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Artımlı:</strong> İlk uygulama + kullanıcı görüşü + <u>birçok sürüm</u>.<br><strong>Spiral:</strong> Prototip (iteratif) + Doğrusal (sistematik) = <u>evrimsel</u> (Planlama, Risk vb. 6 bölüm; Scrum yok!).<br><strong>Prototip:</strong> Diğer modellere <u>alternatif değil</u>, gereksinim için.</td>
+            <td><strong>Süreç Yönetimi:</strong> Fazların belgelenmesi ve çıktı yönetimi.<br><strong>Sürüm Kontrol:</strong> Farklı versiyonlara erişim ve saklama.<br><strong>Ara Katman:</strong> Veritabanı ve ağlara hızlı entegrasyon.<br><strong>Web Servis:</strong> İnternetten çağrılabilen program parçaları.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — Spiral Model 6 Bölümü: "3M + PRG" &amp; Çevik Yaklaşımlar</div>
+        <strong>3M:</strong> <strong>M</strong>üşteri iletişimi, <strong>M</strong>ühendislik, <strong>M</strong>üşteri değerlendirmesi | <strong>PRG:</strong> <strong>P</strong>lanlama, <strong>R</strong>isk analizi, <strong>G</strong>erçekleştirme ve kurulum (SCRUM burada YOK!).
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 2 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Spiral Model:</strong> "Hangisi Spiral bölümünden değildir?" (Cevap: Scrum), Planlama bölümünün tanımı veya evrimsel model tanımı.</li>
+          <li><strong>Web Servis &amp; Nesne:</strong> Web/internet programlarınca çağrılabilen parça (Web servis) veya sınıf içinde metot/veri (Nesne).</li>
+          <li><strong>CASE &amp; Araçlar:</strong> Fazları belgeleyen (Süreç yönetim araçları), versiyon saklayan (Sürüm kontrol) veya entegre eden (Ara katman).</li>
+          <li><strong>Artımlı vs. Prototip Model:</strong> Birçok sürüm = Artımlı Model; diğer modellere alternatif olmayan = Prototip Model.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 3 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 3: Proje Yönetimi (Yaşam Çevrimi, Gantt/PERT, Fizibilite &amp; Ekip Olgunlaşması)</h2>
+      <span class="unit-badge">Sınavda 11–20. Sorular Bloğu</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. Proje Tanımı, 4 Ana Unsur, Proje Araçları ve Yazılımları</h3>
+      <ul class="compact-list">
+        <li><strong>Proje &amp; Proje Yöneticisi:</strong> Zaman ekseninde başı ve sonu olan, belirli zaman/bütçede ürün elde edilen çalışmadır. Etkin proje yönetimi 4 ana unsura odaklanır: <strong>İnsan, Ürün, Süreç, Proje</strong>. <span class="trap">(Tuzak: "Satış" bu 4 unsurdan biri değildir!)</span> Proje yöneticisi yönetim, liderlik, teknik ve müşteri ilişkilerinde tecrübeli sistem analistidir.</li>
+        <li><strong>Gantt Şeması vs. PERT Şeması:</strong> <strong>Gantt:</strong> Görevleri takvim üzerinde yatay çubuklarla gösterir; bağımlılıkları göstermez; <strong>kilometre taşları Karo (baklava) sembolüyle</strong> gösterilir <span class="freq">(Sınavda 3 kez soruldu!)</span>. <strong>PERT:</strong> Paralel faaliyetlerde kullanışlıdır, görevler arası bağımlılıkları gösteren <strong>grafiksel ağ modelidir</strong> (en uzun yol = Kritik Yol).</li>
+        <li><strong>Proje Yönetim Yazılımları:</strong> MS Project, Primavera P6, Jira, Daptiv PPM, PowerSteering PPM, Innotas PPM. <span class="trap">(Tuzak: "MS Visio" proje yönetim yazılımı DEĞİLDİR, diyagram çizim aracıdır! — 2 kez soruldu!)</span></li>
+      </ul>
+
+      <h3>2. Proje Yaşam Çevrimi (8 Faaliyet), Kapsam, Fizibilite ve Ekip Olgunlaşması</h3>
+      <ul class="compact-list">
+        <li><strong>8 Faaliyet:</strong> Kapsam tanımlama, Planlama, Tahminleme, Çizelgeleme, Organize etme, Yönetme, İzleme-Kontrol etme, Kapatma. <span class="trap">(Tuzak: "Operasyon ve bakım" SGYD fazıdır, proje yaşam çevrimi faaliyeti DEĞİLDİR!)</span></li>
+        <li><strong>Proje Kapsam Belgesi:</strong> Kapsamı, proje tanımını, genel bakışı ve paydaş uzlaşmasını içeren, <strong>projede yapılacak işlerin özet bir tanımıdır</strong> <span class="freq">(Sınavda 5 kez soruldu!)</span>. <strong>İş Kırılım Yapısı (İKY):</strong> Fazlara, faaliyetlere ve görevlere hiyerarşik ayrıştırmadır <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <strong>Kilometre Taşı:</strong> Önemli teslim zamanlarını/çıktıları gösteren olaydır.</li>
+        <li><strong>Fizibilite Türleri:</strong> Teknik, Ekonomik ve <strong>Operasyonel Fizibilite</strong> (çözümün kullanıcı gereksinimlerini karşılaması, çalışma ortamını nasıl değiştirdiği ve kullanıcı memnuniyeti) <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>Organize Etme &amp; Ekip Olgunlaşması:</strong> Ekibin görevlerini belirleyip anladığından emin olma = <strong>Organize etme</strong> <span class="freq">(Sınavda 3 kez soruldu!)</span>. Atanan 5 kaynak: İnsan, Hizmetler, Tesis/Cihazlar, Malzeme, Para <span class="trap">(Tuzak: "Görevler" atanan bir kaynak değildir!)</span>. Ekip Olgunlaşma Aşamaları: <strong>Biçimlendirme → Etkileşim → Norm Oluşturma → Uygulama</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: "Geliştirme" aşaması yoktur!)</span></li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Gantt Şeması vs. PERT Şeması vs. İKY</th><th>Zamanlama Yaklaşımları &amp; Ekip Olgunlaşması</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Gantt:</strong> Takvim + yatay çubuk; bağımlılık yok; Kilometre taşı = <u>Karo</u>.<br><strong>PERT:</strong> Görevler arası <u>bağımlılıkları</u> gösteren ağ modeli (Kritik yol).<br><strong>İKY:</strong> Faz/faaliyet/görevlere hiyerarşik ayrıştırma.</td>
+            <td><strong>İleri yönlü:</strong> Başlangıç tarihi → Bitiş tarihi hesaplanır.<br><strong>Geri yönlü:</strong> Tamamlama tarihi → Başlangıç tarihi hesaplanır.<br><strong>Ekip Olgunlaşması (BEN U):</strong> <u>B</u>içimlendirme → <u>E</u>tkileşim → <u>N</u>orm → <u>U</u>ygulama (Geliştirme yok!).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — Ekip Olgunlaşması: "BEN U" &amp; 4 Ana Unsur: "İ-Ü-S-P"</div>
+        <strong>BEN U:</strong> <strong>B</strong>içimlendirme → <strong>E</strong>tkileşim → <strong>N</strong>orm oluşturma → <strong>U</strong>ygulama (Geliştirme yok!). 4 Unsur: <strong>İ</strong>nsan, <strong>Ü</strong>rün, <strong>S</strong>üreç, <strong>P</strong>roje (Satış yok!).
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 3 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Proje Kapsam Belgesi:</strong> 5 sınavda da sorulan tanım: "Projede yapılacak olan işlerin özet bir tanımıdır."</li>
+          <li><strong>Organize Etme &amp; Ekip Olgunlaşması:</strong> Ekibin görevlerini belirleme (Organize etme) veya "BEN U" aşamaları (Geliştirme yoktur).</li>
+          <li><strong>Gantt / PERT / İKY / Yazılım:</strong> Kilometre taşı = Karo; Bağımlılık ağı = PERT; Hiyerarşik ayrıştırma = İKY; Yazılım değil = MS Visio.</li>
+          <li><strong>Fizibilite veya Proje Yaşam Çevrimi:</strong> Kullanıcı memnuniyeti = Operasyonel fizibilite; Yaşam çevrimi faaliyeti değil = Operasyon ve bakım.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 4 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 4: Sistem Gereksinimlerinin Belirlenmesi (Ölçütler, Süreç, Anket, Mülakat &amp; JAD)</h2>
+      <span class="unit-badge">Sınavda 11–20. Sorular Bloğu</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. Sistem Gereksinimleri, 6 Çeşit, 7 Kalite Ölçütü ve Belirleme Süreci</h3>
+      <ul class="compact-list">
+        <li><strong>İşlevsel vs. İşlevsel Olmayan:</strong> İşlevsel = sistemin ne yapacağı (randevu/tahlil görme); İşlevsel olmayan = kartla giriş, arızanın 5 dk'yı geçmemesi.</li>
+        <li><strong>6 Gereksinim Çeşidi:</strong> Performans, Bilgi, Ekonomi, Kontrol ve güvenlik, Servis ve <strong>Etkinlik</strong> (sistemin <strong>en az kayıp vererek çıktı üretebilme kabiliyeti</strong>) <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+        <li><strong>Yüksek Maliyete Katlanmamak İçin 7 Ölçüt:</strong> Tutarlılık, Tamlık, Takip edilebilirlik, Gerçeklenebilirlik, Gereklilik, Doğruluk, <strong>Onaylanabilirlik</strong> ("testler sırasında gözlemlenebilir olmalıdır") <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: "Genişletilebilirlik" bu 7 ölçüt arasında YOKTUR!)</span></li>
+        <li><strong>Gereksinim Belirleme Süreci:</strong> İlk adım = <strong>Problemi belirleme ve analiz</strong> (Ishikawa / Balık kılçığı diyagramı). Kontrat niteliğindeki belge = <strong>Gereksinim Tanımları Belgesi</strong> (işlevsel, işlevsel olmayan, sınırlayan ve arayüz gereksinimlerini içerir; <span class="trap">Tuzak: "Lojistik gereksinimler" YOKTUR! — 2 kez soruldu!</span>).</li>
+      </ul>
+
+      <h3>2. Gerçekleri Belirleme Teknikleri (Belge, Anket, Mülakat &amp; JAD)</h3>
+      <ul class="compact-list">
+        <li><strong>7 Teknik &amp; İlk Belge:</strong> İşletme hakkında bakılacak <strong>ilk belge = Organizasyon şeması</strong>. Gözlemde sessiz kalınır. <span class="trap">(Tuzak: "Problemi belirleme ve analiz" bir gerçekleri belirleme tekniği DEĞİLDİR!)</span></li>
+        <li><strong>Anketler (Avantaj/Dezavantaj):</strong> Avantajları: Hızlı cevaplanır, <strong>göreceli ucuz çok kişiden veri toplanır</strong>, kimlik gizli kalır, kolay tablolaşır. Dezavantajları: Esnek değildir, <strong>cevap veren sayısı düşüktür</strong>, iyi anket zordur, tüm sorulara cevap garanti edilemez <span class="freq">(Sınavda 5 kez soruldu!)</span>. Sabit formatlı sorularda verilen cümle hakkında görüş bildirme = <strong>Derecelendirme soruları</strong> <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>Mülakatlar:</strong> Yapısal = kısa/doğrudan cevaplı <strong>kapalı uçlu sorular</strong>; Yapısal olmayan = açık uçlu. Başlangıç cevabının ötesine geçmek için ("Neden?" / örneklerle açıklayın) = <strong>Soruşturma sorusu</strong>. Tümevarım (piramit) = kapalıdan açığa; Tümdengelim = açıktan kapalıya.</li>
+        <li><strong>Ortak Gereksinim Planlaması (JAD):</strong> Katılımcılar: <strong>Sponsor</strong> (devam kararı), <strong>Kolaylaştırıcı</strong> (toplantıyı yönetir ve <strong>grup çatışmalarını çözer</strong>), Kullanıcı ve Yöneticiler, Yazıcılar (kayıt tutar), BT Çalışanları <span class="freq">(Sınavda 4 kez soruldu!)</span>. <span class="trap">(Tuzak: "Müşteri" veya "Harici Kullanıcılar" JAD katılımcısı DEĞİLDİR!)</span></li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Anket Avantaj vs. Dezavantaj</th><th>JAD Katılımcıları &amp; Mülakat Türleri</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Avantaj:</strong> Ucuz, hızlı, çok kişi, gizli kimlik, kolay tablo.<br><strong>Dezavantaj:</strong> Düşük katılım, esnek değil, zor hazırlanır, vücut dili yok, tam cevap garantisiz.</td>
+            <td><strong>JAD:</strong> Sponsor, Kolaylaştırıcı (çatışma çözer), Kullanıcı/Yönetici, Yazıcı, BT Çalışanı (<u>Müşteri/Harici YOK</u>).<br><strong>Mülakat:</strong> Yapısal = Kapalı uçlu | Derine inme = Soruşturma.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — 7 Ölçüt: "3T - 2G - DO" &amp; JAD: "Süper Kolay Kullanıcı Yönetimi Yazıcıya Bağlı"</div>
+        <strong>3T:</strong> Tutarlılık, Tamlık, Takip | <strong>2G:</strong> Gerçeklenebilirlik, Gereklilik (Genişletilebilirlik YOK!) | <strong>DO:</strong> Doğruluk, Onaylanabilirlik.<br>
+        <strong>JAD:</strong> <strong>S</strong>ponsor – <strong>K</strong>olaylaştırıcı – <strong>K</strong>ullanıcı/<strong>Y</strong>önetici – <strong>Y</strong>azıcı – <strong>B</strong>T (Müşteri dışarıda!).
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 4 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Anket Avantaj/Dezavantaj &amp; Derecelendirme:</strong> Her yıl çıkıyor! Olumlu (ucuz/hızlı) avantaj; düşük cevap oranı dezavantaj; görüş bildirme = Derecelendirme.</li>
+          <li><strong>Ortak Gereksinim Planlaması (JAD):</strong> Katılımcı olmayan (Müşteri / Harici Kullanıcı) veya çatışma çözen lider (Kolaylaştırıcı).</li>
+          <li><strong>Etkinlik &amp; 7 Ölçüt:</strong> En az kayıp = Etkinlik; ölçütlerden değildir = Genişletilebilirlik; testte gözlemlenebilir = Onaylanabilirlik.</li>
+          <li><strong>Gereksinim Tanımları Belgesi / İlk Belge:</strong> Lojistik gereksinimler belgede yer almaz; işletme hakkında ilk bakılacak belge = Organizasyon şeması.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

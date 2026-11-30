@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YBS405U — İnternet ve Web Programlama | Vize Ders Notu ve Tahmin Özeti</title>
+  <style>
+    @page { size: A4 portrait; margin: 8mm 9mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.34;
+      color: #1e293b;
+      background: #ffffff;
+    }
+    .page-wrap { max-width: 794px; margin: 0 auto; }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 7px;
+      margin-bottom: 8px;
+    }
+    .hero-code {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.28);
+      font-size: 7.8pt;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.4px;
+      margin-bottom: 3px;
+    }
+    .hero h1 { font-size: 13pt; font-weight: 800; letter-spacing: -0.2px; line-height: 1.2; }
+    .hero-sub { font-size: 8pt; color: #ccfbf1; margin-top: 2px; }
+
+    .strategy-box {
+      background: #f0fdfa;
+      border: 1.5px solid #0d9488;
+      border-left: 5px solid #0f766e;
+      border-radius: 6px;
+      padding: 7px 11px;
+      margin-bottom: 8px;
+    }
+    .strategy-title { font-size: 8.4pt; font-weight: 800; color: #115e59; margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+    .strategy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; font-size: 7.9pt; }
+    .strat-pill { background: #ffffff; border: 1px solid #99f6e4; border-radius: 4px; padding: 4px 7px; }
+    .strat-pill strong { color: #0f766e; display: block; font-size: 8pt; }
+
+    .unit-section {
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      margin-bottom: 8px;
+      overflow: hidden;
+      page-break-inside: avoid;
+    }
+    .unit-header {
+      background: #1e293b;
+      color: #ffffff;
+      padding: 5px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .unit-header h2 { font-size: 9.6pt; font-weight: 700; }
+    .unit-badge {
+      background: #0d9488;
+      color: #ffffff;
+      font-size: 7.3pt;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+    }
+    .unit-body { padding: 7px 10px; }
+    h3 {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 2px;
+      margin: 5px 0 4px 0;
+    }
+    h3:first-child { margin-top: 0; }
+    ul.compact-list { padding-left: 14px; margin-bottom: 4px; }
+    ul.compact-list li { margin-bottom: 2.5px; }
+
+    .freq {
+      display: inline-block;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+      font-size: 7.1pt;
+      font-weight: 700;
+      padding: 0 4px;
+      border-radius: 3px;
+      margin-left: 3px;
+      white-space: nowrap;
+    }
+    .freq.mid { background: #fef9c3; color: #854d0e; border-color: #fde047; }
+    .trap {
+      color: #b91c1c;
+      font-weight: 700;
+      background: #fef2f2;
+      padding: 0 3px;
+      border-radius: 3px;
+      font-size: 8pt;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 7.8pt;
+      background: #f1f5f9;
+      padding: 0 3px;
+      border-radius: 3px;
+      color: #0f172a;
+    }
+
+    table.compare {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 5px 0;
+      font-size: 7.8pt;
+    }
+    table.compare th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+      text-align: left;
+      padding: 3.5px 7px;
+      border: 1px solid #cbd5e1;
+      width: 50%;
+    }
+    table.compare td {
+      padding: 3.5px 7px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+
+    .mnemonic-box {
+      background: #ecfdf5;
+      border: 1px solid #6ee7b7;
+      border-left: 4px solid #059669;
+      border-radius: 5px;
+      padding: 5px 9px;
+      margin: 5px 0;
+      font-size: 8pt;
+    }
+    .mnemonic-box .m-title { font-weight: 800; color: #065f46; font-size: 8pt; margin-bottom: 1.5px; }
+
+    .predict-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-left: 4px solid #d97706;
+      border-radius: 5px;
+      padding: 5px 9px;
+      margin-top: 5px;
+      font-size: 7.9pt;
+    }
+    .predict-title { font-weight: 800; color: #92400e; font-size: 8.1pt; margin-bottom: 2px; text-transform: uppercase; }
+    ol.predict-list { padding-left: 15px; }
+    ol.predict-list li { margin-bottom: 1.5px; }
+
+    @media print {
+      body { background: #fff; }
+      .unit-section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <div class="hero">
+    <span class="hero-code">YBS405U · AÖF VİZE HAZIRLIK</span>
+    <h1>İnternet ve Web (Tabanlı) Programlama — Vize Ders Notu &amp; Sınav Tahmin Özeti</h1>
+    <p class="hero-sub">Kapsam: Ünite 1–4 · Kaynak: 2022-2023, 2023-2024, 2024-2025 ve 2025-2026 Güz Ara Sınavları Çapraz Analizi</p>
+  </div>
+
+  <div class="strategy-box">
+    <div class="strategy-title">Sınav Blok Dağılım Stratejisi (20 Soru · 4 Yanlış = 1 Doğru Götürür)</div>
+    <div class="strategy-grid">
+      <div class="strat-pill">
+        <strong>1–10. Sorular: Ünite 1 ve Ünite 2</strong>
+        Soru 1–5 Ünite 1 (Ağlar, Portlar, TCP/IP, E-posta, Bulut), Soru 6–10 Ünite 2 (URL, HTTP Başlıkları/Kodları, Sunucu, Ön-Yüz).
+      </div>
+      <div class="strat-pill">
+        <strong>11–20. Sorular: Ünite 3 ve Ünite 4</strong>
+        Soru 11–15 Ünite 3 (HTML Yapısı, Formlar, SVG/Canvas), Soru 16–20 Ünite 4 (CSS Seçiciler, Sözde Sınıflar, Animasyon).
+      </div>
+      <div class="strat-pill">
+        <strong>Altın Kural: Sabit Banko Konular</strong>
+        Portlar, User-Agent, Ön/Arka Yüz farkı, HTML Form/Grafik, CSS <code>.</code> vs <code>#</code> ve <code>:hover/:focus</code> 4 dönemdir istisnasız soruldu!
+      </div>
+    </div>
+  </div>
+
+  <!-- ÜNİTE 1 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 1: İnternet (Tarihçe, Topolojiler, TCP/IP, Portlar &amp; Yeni Teknolojiler)</h2>
+      <span class="unit-badge">Sınavda 1–5. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. Ağ Temelleri, Topolojiler, Anahtarlama ve TCP/IP vs. OSI</h3>
+      <ul class="compact-list">
+        <li><strong>ARPANet &amp; Temel Kavramlar:</strong> İnternetin çıkış noktasıdır (1969, UCLA-SRI-Utah-UCSB). <strong>Düğüm noktası:</strong> Ağdaki adreslenebilir fiziksel bağlantı noktasıdır. <strong>Protokol:</strong> İletilen verinin biçimini ve işlenme kurallarını belirler. <strong>Geçityolu (Gateway):</strong> Yerel ağ ile diğer ağlar arasındaki tüm iletişimi yönetir <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>Topolojiler &amp; Anahtarlama:</strong> <strong>Halka topolojisi:</strong> Her düğüm komşu iki düğüme bağlanır (3 baytlık jeton/token dolaşır). <strong>Devre anahtarlama:</strong> İki düğüm arasında fiziksel hat kurulur, kaynak ayrılır ve veri aktarılmasa bile hat korunur (telefon şebekesi). <strong>Paket anahtarlama:</strong> Veriler küçük parçalara bölünür (ARPANet).</li>
+        <li><strong>TCP/IP (4 Katman) vs. OSI (7 Katman):</strong> TCP/IP katmanları: 1. Ağ Arayüz, 2. İnternet, 3. Taşıma, 4. Uygulama. <span class="trap">(Tuzak: "Oturum Katmanı" OSI'dedir, TCP/IP katmanlarından biri DEĞİLDİR!)</span> OSI'de TCP/UDP protokolleri <strong>Taşıma Katmanı</strong>nda yer alır <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+      </ul>
+
+      <h3>2. Port Numaraları, E-posta, DNS Uzantıları ve Bulut Bilişim</h3>
+      <ul class="compact-list">
+        <li><strong>Standart Portlar:</strong> <strong>HTTP = 80</strong> (2 kez soruldu), <strong>HTTPS = 443</strong>, FTP = 20–21, SSH = 22, Telnet = 23, DNS = 53, SMTP = 587 <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+        <li><strong>E-posta &amp; DNS:</strong> <strong>SMTP:</strong> E-posta gönderir. <strong>POP3:</strong> Mesajları indirir ve sunucudan siler, aynı anda tek kullanıcıya izin verir <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: IMAP sunucuda tutar ve çoklu erişim sağlar; gönderim ise SMTP'dir!)</span> <strong>DNS:</strong> Alan adı ↔ IP dönüşümü yapar. Uzantılar: <code>.gov</code> (hükümet), <code>.mil</code> (askeri), <code>.edu</code> (eğitim) <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>Bulut Bilişim:</strong> Ağdaki yazılım ve bilişim hizmetlerinin internet üzerinden ortak kullanımıdır. Alt modelleri: <strong>IaaS</strong> (Altyapı), <strong>PaaS</strong> (Platform), <strong>SaaS</strong> (Yazılım) <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>POP3 vs. IMAP vs. SMTP</th><th>TCP/IP (4 Katman) vs. OSI (7 Katman)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>SMTP (587):</strong> Gönderir (Send).<br><strong>POP3:</strong> İndirir + Siler + <u>Tek kullanıcı</u>.<br><strong>IMAP:</strong> Başlık çeker, sunucuda tutar + Çoklu erişim.</td>
+            <td><strong>TCP/IP (4):</strong> Ağ Arayüz – İnternet – Taşıma – Uygulama.<br><strong>OSI (7):</strong> Fiziksel, Veri Bağ., Ağ, <u>Taşıma (TCP/UDP)</u>, <u>Oturum</u>, Sunum, Uygulama.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — TCP/IP Katmanları: "AİTU" &amp; Kritik Portlar</div>
+        <strong>A</strong>ğ Arayüz — <strong>İ</strong>nternet — <strong>T</strong>aşıma — <strong>U</strong>ygulama (<strong>AİTU</strong> → Oturum/Sunum yok!). Portlar: <strong>80</strong>'le düz HTTP gez, <strong>443</strong>'le şifreli HTTPS! <strong>POP3</strong> = "3 harfli P-O-P tek kişi indirir patlatır (siler)".
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 1 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Port Numarası:</strong> HTTP (80), HTTPS (443), SSH (22), Telnet (23), DNS (53) veya SMTP (587) eşleştirmesi.</li>
+          <li><strong>Bulut Bilişim / Sis Bilişim / 5V Büyük Veri:</strong> Bulut tanımı, IaaS/PaaS/SaaS veya yerel uçta işleyen Sis (Fog) bilişim.</li>
+          <li><strong>E-posta veya DNS:</strong> POP3 vs IMAP vs SMTP farkı veya <code>.gov/.mil/.edu</code> etki alanı uzantısı.</li>
+          <li><strong>TCP/IP Katmanları &amp; Ağ Topolojisi:</strong> TCP/IP'de olmayan katman (Oturum/Sunum) veya Halka/Yıldız/Ortak yol topolojisi.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 2 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 2: Web Mimarisi (URL, HTTP Başlık/Yöntem/Kod, Ön-Arka Yüz &amp; Sunucular)</h2>
+      <span class="unit-badge">Sınavda 6–10. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. Web Temelleri, URL Bileşenleri ve HTTP İstek-Cevap Döngüsü</h3>
+      <ul class="compact-list">
+        <li><strong>Tim Berners-Lee &amp; Web Tanımları:</strong> 1989'da CERN'de ilk web önerisini yazmıştır. <strong>Hiper metin:</strong> Doğrusal olmayan metin. <strong>Web sayfası:</strong> Görsel/işitsel bileşenli elektronik belge. İlişkili web sayfaları birleşip <strong>web sitelerini</strong> oluşturur ve <strong>web sunucularında</strong> saklanır <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+        <li><strong>URL (Tekdüzen Kaynak Konumlayıcı):</strong> Örnek <code>http://acikogretim.anadolu.edu.tr/ybs/ders.html#dersler</code> → <code>http</code>: Protokol, <code>acikogretim</code>: <strong>Alt etki alan adı</strong>, <code>anadolu.edu.tr</code>: Etki alanı adı, <code>ybs</code>: Klasör adı, <code>ders.html</code>: Dosya adı, <code>#dersler</code>: Referans. E-posta URL'si: <code>mailto:</code> <span class="freq">(Sınavda 3 kez soruldu!)</span>.</li>
+        <li><strong>HTTP İstek Başlık Alanı — <code>User-Agent</code>:</strong> İstemcinin <strong>işletim sistemi ve web tarayıcısı</strong> bilgisini içerir <span class="freq">(Sınavda 3 kez soruldu!)</span>. <span class="trap">(Tuzak: Sunucu yazılımını belirten <code>Server</code> cevap başlığıdır, <code>Host</code> ana makineyi belirtir!)</span></li>
+        <li><strong>HTTP Yöntemleri &amp; Cevap Kodları:</strong> <strong>OPTIONS:</strong> İletişim seçeneklerini öğrenir. <strong>HEAD:</strong> Yalnızca başlık döner. <strong>503:</strong> Service Unavailable (aşırı yük/bakım), <strong>500:</strong> Internal Server Error, <strong>404:</strong> Not Found, <strong>403:</strong> Forbidden, <strong>401:</strong> Unauthorized.</li>
+      </ul>
+
+      <h3>2. Ön-Yüz vs. Arka-Yüz, Katmanlar, Tarayıcı Motorları ve Sunucular</h3>
+      <ul class="compact-list">
+        <li><strong>Ön-Yüz vs. Arka-Yüz:</strong> <strong>Ön-yüz:</strong> HTML, <strong>CSS</strong>, JavaScript (Çatılar: Bootstrap, JQuery, AJAX, AngularJS, Node.js). <strong>Arka-yüz:</strong> PHP, <strong>Java</strong>, Ruby, Python <span class="freq">(Sınavda 3 kez soruldu!)</span>. <span class="trap">(Tuzak: Java ön-yüz çatısı DEĞİLDİR; CSS arka-yüz değildir!)</span></li>
+        <li><strong>4 Katmanlı Web Mimari &amp; Uygulama Sunucuları:</strong> Katmanlar: <strong>İstemci – Web – İş – Veritabanı katmanı</strong> <span class="trap">(Tuzak: "Program katmanı" yoktur!)</span>. <strong>Uygulama sunucuları:</strong> Apache Tomcat, Oracle WebLogic, IBM WebSphere, Glassfish <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <span class="trap">(Tuzak: "MySQL" uygulama sunucusu değil veritabanı sunucusudur!)</span></li>
+        <li><strong>Tarayıcı Motorları &amp; <code>.htaccess</code>:</strong> Chrome/Opera = <strong>Blink</strong>, Safari = WebKit, Firefox = Gecko, IE = Trident, Edge ilk sürüm = EdgeHTML. <strong><code>.htaccess</code>:</strong> Klasör seviyesinde yapılandırma dosyasıdır.</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Ön-Yüz vs. Arka-Yüz Teknolojileri</th><th>HTTP Cevap Kodları &amp; Tarayıcı Motorları</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Ön-Yüz:</strong> HTML, CSS, JS, jQuery, AJAX, Bootstrap, AngularJS, Node.js.<br><strong>Arka-Yüz:</strong> PHP (Laravel/Symfony), <u>Java</u> (Spring), Python (Django/Flask), Ruby (Rails).</td>
+            <td><strong>2XX:</strong> Başarılı (200 OK) | <strong>3XX:</strong> Yönlendirme | <strong>4XX:</strong> İstemci hatası (404, 403) | <strong>5XX:</strong> Sunucu (500, <u>503 Service Unavailable</u>).<br><strong>Motorlar:</strong> Chrome=<u>Blink</u>, Safari=WebKit, Firefox=Gecko.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — Uygulama Sunucuları: "TOG-W" &amp; 4 Web Katmanı: "İ-W-İ-V"</div>
+        Uygulama Sunucuları: <strong>T</strong>omcat, <strong>O</strong>racle WebLogic, <strong>G</strong>lassfish, IBM <strong>W</strong>ebSphere (<strong>MySQL</strong> veritabanıdır!). Web Katmanları: <strong>İ</strong>stemci – <strong>W</strong>eb – <strong>İ</strong>ş – <strong>V</strong>eritabanı (Program katmanı yok!).
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 2 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>HTTP Başlık Alanı:</strong> İşletim sistemi ve tarayıcı bilgisini taşıyan alan (<strong>User-Agent</strong>) veya cevap başlığı (Content-Length / Server).</li>
+          <li><strong>Ön-Yüz vs. Arka-Yüz Ayrımı:</strong> Ön-yüz teknolojisi/çatısı değildir (Java/PHP/Python) veya hangisi ön-yüzdür (CSS).</li>
+          <li><strong>Uygulama Sunucusu &amp; Paketler:</strong> Tomcat/WebLogic/WebSphere/Glassfish (MySQL değil) veya LAMP/WAMP/MAMP/XAMPP.</li>
+          <li><strong>URL Parçaları veya HTTP Durum Kodu / Yöntemi:</strong> Alt etki alan adı / Referans / <code>mailto:</code> veya 403/404/503 durum kodu.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 3 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 3: Hipermetin İşaretleme Dili (HTML Yapısı, Etiketler, Form &amp; Grafik)</h2>
+      <span class="unit-badge">Sınavda 11–15. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. HTML Temel Yapısı, DOCTYPE, HEAD ve BODY Etiketleri</h3>
+      <ul class="compact-list">
+        <li><strong>DOCTYPE &amp; Belge Yapısı:</strong> <strong><code>&lt;!DOCTYPE&gt;</code>:</strong> Sayfanın standardını ve kullanılan HTML versiyonunu tarayıcıya tanımlar <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. HTML belgesi iki ana kısımdan oluşur: <strong>Baş (HEAD)</strong> ve <strong>Gövde (BODY)</strong>. Etiket kapatmada kural: <strong>En son açılan etiket İLK kapatılır</strong> <span class="trap">(Tuzak: "En son kapatılır" ifadesi YANLIŞTIR!)</span>.</li>
+        <li><strong><code>&lt;HEAD&gt;</code> İçi Etiketler:</strong> <code>&lt;title&gt;</code>, <strong><code>&lt;link&gt;</code></strong> (dışarıdan eklenecek dosyaların yolunu belirtir), <code>&lt;style&gt;</code>, <code>&lt;base&gt;</code>, <code>&lt;meta&gt;</code> (UTF-8 vb.), <code>&lt;script&gt;</code>. <span class="trap">(Tuzak: <code>&lt;declare&gt;</code> diye bir HEAD etiketi YOKTUR!)</span></li>
+        <li><strong>Satır/Blok/Tablo/Renk Etiketleri:</strong> <strong><code>&lt;br&gt;</code>:</strong> Satır atlar. <code>&lt;hr&gt;</code>: Yatay çizgi. <strong><code>&lt;div&gt;</code>:</strong> Blok etiketidir, CSS uyumludur, farklı renk alanları oluşturur <span class="trap">(Tuzak: Satır atlama işlevini <code>&lt;br&gt;</code> görür, <code>&lt;div&gt;</code> değil!)</span>. <strong><code>rowspan</code>:</strong> Satır hücre birleştirir (<code>colspan</code> sütun). <code>bgcolor</code>: BODY değişkenidir. <strong>RGB Renk:</strong> %0 karışımda <strong>Siyah</strong>, %100 (tam) karışımda <strong>Beyaz</strong>.</li>
+      </ul>
+
+      <h3>2. HTML5 Anlamsal Etiketler, Formlar ve Grafik (Canvas vs. SVG)</h3>
+      <ul class="compact-list">
+        <li><strong>Form Etiketleri:</strong> <strong><code>&lt;input type="text"&gt;</code></strong> (tek satırlık metin), <strong><code>&lt;textarea&gt;</code></strong> (çok satırlı metin), <strong><code>&lt;output&gt;</code></strong> (hesaplama sonucunu gösterir), <strong><code>action</code></strong> (bilgiyi başka sayfaya gönderir), <code>&lt;datalist&gt;</code> (otomatik tamamlama) <span class="freq">(Sınavda 4 dönemde de soruldu!)</span>.</li>
+        <li><strong>Grafik Etiketleri — SVG vs. Canvas:</strong> <strong><code>&lt;svg&gt;</code>:</strong> Vektör temelli daire/poligon çizer, çözünürlükten bağımsızdır (metin biçimlendirme etiketi DEĞİLDİR!) <span class="freq">(Sınavda 3 kez soruldu!)</span>. <strong><code>&lt;canvas&gt;</code>:</strong> Dinamik resim/animasyon çizimi için tutucu tuval sağlar (JavaScript ile çizilir, çözünürlüğe bağımlıdır).</li>
+        <li><strong>Diğer HTML5 Etiketleri:</strong> <strong><code>&lt;nav&gt;</code>:</strong> Sadece ana bloktaki gezinti linklerini tanımlar. <code>&lt;aside&gt;</code>: Kenar çubuğu. <code>&lt;article&gt;</code>: Bağımsız makale.</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Canvas vs. SVG (Çok Kritik Farklar!)</th><th>Form Etiketleri &amp; Metin Biçimlendirme</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Canvas:</strong> Çözünürlüğe <u>bağımlı</u>, JS gerekir, oyun için uygun, olay işleyici yok, PNG/JPG kaydedilir.<br><strong>SVG:</strong> Çözünürlükten <u>bağımsız</u> (vektörel, XML), metin/harita için ideal, olay işleyici var, daire/poligon.</td>
+            <td><strong>Tek satır metin:</strong> <code>&lt;input type="text"&gt;</code> | <strong>Çok satır:</strong> <code>&lt;textarea&gt;</code>.<br><strong>Hesap çıktısı:</strong> <code>&lt;output&gt;</code> | <strong>Hedef sayfa:</strong> <code>action</code>.<br><strong>Metin Biçimlendirme:</strong> B, Strong, I, Em, Font (<u>SVG değildir!</u>)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — Kapatma Kuralı (LIFO) &amp; HEAD'in 6 Etiketi: "T-L-S-B-M-S"</div>
+        <strong>HEAD içi:</strong> <strong>T</strong>itle, <strong>L</strong>ink, <strong>S</strong>tyle, <strong>B</strong>ase, <strong>M</strong>eta, <strong>S</strong>cript (<code>&lt;declare&gt;</code> yok!). Kapatma kuralı: Ceket–gömlek gibi <strong>en son açılan İLK kapatılır</strong>. RGB (0,0,0) = Işık yok → <strong>Siyah</strong>!
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 3 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>HTML Form Etiketi:</strong> Tek satır (<code>type="text"</code>), çok satır (<code>&lt;textarea&gt;</code>), hesap sonucu (<code>&lt;output&gt;</code>) veya otomatik tamamlama (<code>&lt;datalist&gt;</code>).</li>
+          <li><strong>Canvas vs. SVG:</strong> Vektörel daire/poligon (SVG) veya dinamik tuval çizimi (Canvas) ya da metin biçimlendirme olmayan etiket (SVG).</li>
+          <li><strong>HEAD / BODY / DOCTYPE / Tablo:</strong> Standardı tanımlayan (DOCTYPE), dış dosya yolu (LINK) veya <code>rowspan</code>/<code>colspan</code>/<code>&lt;br&gt;</code>.</li>
+          <li><strong>HTML5 Anlamsal Etiketler:</strong> Gezinti linkleri (<code>&lt;nav&gt;</code>), kenar çubuğu (<code>&lt;aside&gt;</code>), video yerleştirme (<code>&lt;iframe&gt;</code>).</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜNİTE 4 -->
+  <section class="unit-section">
+    <div class="unit-header">
+      <h2>ÜNİTE 4: Stil Şablonları (CSS Seçiciler, Konumlama, Sözde Sınıflar &amp; Animasyon)</h2>
+      <span class="unit-badge">Sınavda 16–20. Sorular</span>
+    </div>
+    <div class="unit-body">
+      <h3>1. CSS Yapısı, Seçiciler (Sınıf vs. ID), Kutu Modeli ve Konumlama</h3>
+      <ul class="compact-list">
+        <li><strong>CSS İle Yapılamayacaklar:</strong> Görsel düzen, kutu, renk, font, animasyon yapılır; <span class="trap">(Tuzak: "İmla taraması", "Veritabanı oluşturma", "Bağlanılacak protokolü belirleme" CSS ile YAPILAMAZ! — Sınavda 3 kez soruldu!)</span></li>
+        <li><strong>CSS Yapısı &amp; Seçiciler:</strong> <code>{ }</code> arasına <strong>Bildirim alanı (scope)</strong> denir. <strong>Sınıflama (Class):</strong> Birden fazla etikete aynı stil atanır, başına <strong>nokta (<code>.</code>)</strong> konur <span class="freq mid">(Sınavda 2 kez soruldu!)</span>. <strong>Kimlik (ID):</strong> Sayfada yalnızca <strong>bir kere</strong> kullanılır, başına <strong>diyez (<code>#</code>)</strong> konur <span class="freq mid">(Sınavda 2 kez soruldu!)</span>.</li>
+        <li><strong>Konumlama (<code>position</code>) &amp; Kutu/Gölge:</strong> <strong><code>Fixed</code> ve <code>Absolute</code></strong> tarayıcı penceresine göre mutlak konumlanır; <strong><code>Static</code> ve <code>Relative</code></strong> kapsayıcı div'e göre konumlanır. <code>margin</code> dış boşluk, <code>padding</code> iç boşluktur (saat yönü: üst-sağ-alt-sol). <strong><code>text-shadow</code>:</strong> Metne eklenen gölgenin konumunu ve rengini değiştirir (kutuya değil, kutu için <code>box-shadow</code>!).</li>
+      </ul>
+
+      <h3>2. Sözde Sınıflar, CSS3 Dönüşümler, Geçişler ve Animasyonlar</h3>
+      <ul class="compact-list">
+        <li><strong>Sözde Sınıflar (Pseudo-Classes — tek <code>:</code>):</strong> Sıra: <code>:link → :visited → :focus → :hover → :active</code>. <strong><code>:hover</code>:</strong> Fare ile nesne üzerine gelindiğinde (2 kez soruldu). <strong><code>:focus</code>:</strong> Üzerine gelindiğinde/tıklandığında veya form kutusuna odaklanıldığında (2 kez soruldu) <span class="freq">(Sınavda 4 dönemde de soruldu!)</span>. (Sözde elemanlar <code>::first-letter</code>, <code>::first-line</code> çift <code>::</code> alır!)</li>
+        <li><strong>CSS3 Dönüşüm &amp; Geçiş (Transition):</strong> <code>Rotate</code> = nesneyi <strong>döndürür</strong>, <code>Scale</code> = büyütür/küçültür, <code>Translate</code> = kaydırır, <code>Skew</code> = eğer. <strong><code>delay</code>:</strong> Geçiş efektinin <strong>gecikmesini</strong> belirler.</li>
+        <li><strong>CSS3 Animasyonları (<code>@keyframes</code>):</strong> <strong><code>from - to</code>:</strong> Başlangıç ve bitiş karesi. <strong><code>animation-play-state</code>:</strong> Olayla durdurma/başlatma. <strong><code>animation-iteration-count</code>:</strong> Tekrar sayısı (<code>infinite</code>). <strong><code>steps</code>:</strong> Başlangıçtan itibaren kare miktarı kadar atlama zamanlama fonksiyonu <span class="freq">(Sınavda 4 dönemde de soruldu!)</span>.</li>
+      </ul>
+
+      <table class="compare">
+        <thead><tr><th>Sınıf (<code>.</code>) vs. ID (<code>#</code>) &amp; Konumlama</th><th>Sözde Sınıflar &amp; Animasyon Özellikleri</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Nokta (<code>.</code>):</strong> Class — çok kez kullanılır.<br><strong>Diyez (<code>#</code>):</strong> ID — sayfada <u>yalnızca 1 kez</u>.<br><strong>Tarayıcıya göre:</strong> <u>Fixed &amp; Absolute</u> | <strong>Div'e göre:</strong> Static &amp; Relative.</td>
+            <td><strong><code>:hover</code></strong> (üzerine gelince) vs <strong><code>:focus</code></strong> (odak/form) vs <strong><code>:active</code></strong> (basılı iken).<br><strong><code>from - to</code>:</strong> Kareler | <strong><code>steps</code>:</strong> Kare atlama | <strong><code>iteration-count</code>:</strong> Tekrar | <strong><code>play-state</code>:</strong> Durdur/başlat.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="mnemonic-box">
+        <div class="m-title">🔑 Ezber Şifresi — Konumlama: "FA-T / SR-D" &amp; Sözde Sınıf Sırası: "LVFHA"</div>
+        <strong>F</strong>ixed–<strong>A</strong>bsolute → <strong>T</strong>arayıcıya göre | <strong>S</strong>tatic–<strong>R</strong>elative → <strong>D</strong>iv'e göre. Tek kullanımlık kimlik = <strong>#</strong> (Diyez = Tek). Sözde sınıflar: <strong>L</strong>ink–<strong>V</strong>isited–<strong>F</strong>ocus–<strong>H</strong>over–<strong>A</strong>ctive (<strong>L</strong>ütfen <strong>V</strong>er <strong>F</strong>areyi <strong>H</strong>emen <strong>A</strong>ç!).
+      </div>
+
+      <div class="predict-box">
+        <div class="predict-title">ÜNİTE 4 — SINAVDA KESİN GELEBİLECEK 4 SORU TİPİ</div>
+        <ol class="predict-list">
+          <li><strong>Seçici İşareti:</strong> Sınıf için <code>.</code> (nokta) veya tekil ID için <code>#</code> (diyez) ya da bildirim alanı <code>{ }</code>.</li>
+          <li><strong>Sözde Sınıf:</strong> <code>:hover</code>, <code>:focus</code>, <code>:active</code> veya çift iki nokta <code>::first-letter</code> / <code>::first-line</code> ayrımı.</li>
+          <li><strong>CSS3 Animasyon / Dönüşüm:</strong> <code>from-to</code>, <code>steps</code>, <code>animation-play-state</code>, <code>animation-iteration-count</code>, <code>Rotate</code>/<code>Scale</code>/<code>Skew</code>.</li>
+          <li><strong>CSS ile Yapılamayanlar / Konumlama / Flexbox-Grid:</strong> İmla/VT/Protokol yapılamaz; <code>Fixed &amp; Absolute</code> tarayıcıya göre; Flexbox 1D vs Grid 2D.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

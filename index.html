@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="AÖF Sınav" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <title>AÖF Vize Sınav Asistanı</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">AÖF YBS</span>
+        <div>
+          <div class="brand-title">Vize Sınav &amp; Kodlama Asistanı</div>
+          <div class="brand-sub" id="courseSubtitle">Yükleniyor...</div>
+        </div>
+      </div>
+      <nav class="course-switcher" id="courseSwitcher" aria-label="Ders Seçimi"></nav>
+    </div>
+  </header>
+
+  <div class="tabbar-wrap">
+    <div class="tabbar" role="tablist">
+      <button class="tab-btn active" data-tab="cikmis">📝 Çıkmış Sorular (20 Rastgele)</button>
+      <button class="tab-btn" data-tab="kodlama">🔑 Ders Notu &amp; Kodlama Testi</button>
+      <button class="tab-btn" data-tab="sonuclar">📊 Sonuçlarım &amp; Anki Tekrar</button>
+      <button class="tab-btn" data-tab="ozet">📄 Ders Notu &amp; Tahmin Özeti (PDF Yazdır)</button>
+    </div>
+  </div>
+
+  <main class="container" id="appRoot">
+    <div class="panel">Veriler yükleniyor...</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

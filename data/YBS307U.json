@@ -1,0 +1,2077 @@
+{
+  "code": "YBS307U",
+  "name": "Kurumsal Kaynak Planlama Sistemleri",
+  "shortName": "KKP Sistemleri",
+  "units": [
+    {
+      "id": 1,
+      "title": "Ünite 1: Kurumsal Kaynak Planlama Sistemi"
+    },
+    {
+      "id": 2,
+      "title": "Ünite 2: Kurumsal Kaynak Planlaması Mimarisi (Yapısı)"
+    },
+    {
+      "id": 3,
+      "title": "Ünite 3: Kurumsal Kaynak Planlama Yazılımları"
+    },
+    {
+      "id": 4,
+      "title": "Ünite 4: Kurumsal Kaynak Planlaması Yazılımın Seçimi"
+    }
+  ],
+  "noteHtml": "notlar/YBS307U_Vize_Ders_Notu_ve_Tahmin_Ozeti.html",
+  "notePdf": "notlar/YBS307U_Vize_Ders_Notu_ve_Tahmin_Ozeti.pdf",
+  "cikmisSorular": [
+    {
+      "id": "YBS307U-C-1",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 1,
+      "stem": "I. Satın alma işlevi II. Üretim yeri kontrol işlevi III. Kapasite planlama işlevi IV. Bulut kullanım işlevi Yukarıdakilerden hangileri Malzeme İhtiyaç Planlaması sistemine ilave edilmiş ek işlevler arasında yer alır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "MİP'ten ÜKP'ye geçiş ve eklenen 3 işlev 2 dönemde (2023-24, 2025-26) soruldu.",
+      "trapAnalysis": "MİP işletmelerin artan ihtiyaçlarına yetmeyince ÜKP gelişti; MİP'e Satın alma, Üretim yeri kontrol ve Kapasite planlama eklendi. Tuzak: 'Bulut kullanım işlevi' 1980'lerde yoktu.",
+      "mnemonic": "ÜKP'nin MİP'e eklediği 3 işlev = SÜK (Satın alma, Üretim yeri kontrol, Kapasite planlama)."
+    },
+    {
+      "id": "YBS307U-C-2",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 2,
+      "stem": "Aşağıdakilerden hangisi KKP sisteminin yönetimsel faydalarından biridir?",
+      "options": {
+        "A": "Karar alımlarında artan hız ve doğruluk",
+        "B": "Maliyet düşüşü",
+        "C": "Kalite artışı",
+        "D": "Döngü zamanlarında düşüş",
+        "E": "Üretkenlik artışı"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "KKP fayda türleri (Yönetsel / Operasyonel / Stratejik) 3 dönemde üst üste (2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Operasyonel = maliyet düşüşü, döngü/stok azalması; Yönetsel = karar hızı ve doğruluğu; Stratejik = ürün farklılaşması ve inovasyon. Tuzak: Operasyonel ile yönetsel faydalar şıklarda çaprazlanır.",
+      "mnemonic": "OY-STR: Operasyonel = Maliyet düşer; Yönetsel = Karar hızlanır; Stratejik = İnovasyon/Farklılaşma."
+    },
+    {
+      "id": "YBS307U-C-3",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 3,
+      "stem": "Aşağıdakilerden hangisi KKP sistemlerinin başlıca kullanım amaçlarından biri değildir?",
+      "options": {
+        "A": "İşletmenin bütünleşik verilerini dağıtık hale getirmek",
+        "B": "İşletmenin küresel bir işletme olmasına destek olmak",
+        "C": "Teknoloji alanında yaşanan gelişmelere adapte olmak",
+        "D": "İşletmede performans artışı sağlamak",
+        "E": "Müşteri tatmin düzeyini artırmak"
+      },
+      "answer": "A",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "KKP kullanım amaçları 2023-24 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "KKP'nin amacı dağıtık verileri ortak veritabanında toplamaktır. Tuzak: 'Bütünleşik verileri dağıtık hale getirmek' tam tersi bir ifadedir.",
+      "mnemonic": "KKP dağıtık olanı BİRLEŞTİRİR; asla dağıtmaz!"
+    },
+    {
+      "id": "YBS307U-C-4",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 4,
+      "stem": "Aşağıdakilerden hangisi KKP sisteminin genel özelliklerinden biri değildir?",
+      "options": {
+        "A": "Özelleştirme",
+        "B": "Geleneksellik",
+        "C": "Entegrasyon",
+        "D": "Kullanıcı arayüzü",
+        "E": "İşlevselik"
+      },
+      "answer": "B",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "KKP genel özellikleri 2023-24 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Özelleştirme, Entegrasyon, Kullanıcı arayüzü, İşlevsellik, Merkezi VT ve Esneklik KKP özelliğidir. Tuzak: 'Geleneksellik' KKP özelliği değildir.",
+      "mnemonic": "KKP moderndir; 'Geleneksellik' şıkkı doğrudan elenir."
+    },
+    {
+      "id": "YBS307U-C-5",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 5,
+      "stem": "Aşağıdakilerden hangisi sanayi toplumunu ifade etmek için kullanılır?",
+      "options": {
+        "A": "Toplum 1.0",
+        "B": "Toplum 2.0",
+        "C": "Toplum 3.0",
+        "D": "Toplum 4.0",
+        "E": "Toplum 5.0"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Üçüncü Sanayi Devrimi / Toplum 3.0 teması 3 dönemde (2022-23, 2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "1960'lı yıllardaki bilgi teknolojileri ve otomasyon gelişmeleri 3. Sanayi Devrimi (Toplum 3.0) ile eşleşir. Tuzak: Endüstri 4.0 veya Toplum 5.0 günümüz dijital çağıdır.",
+      "mnemonic": "1960 = 3. Harf 'Ü' (Üçüncü Sanayi Devrimi) ve Toplum 3.0 (İkisi de 3!)."
+    },
+    {
+      "id": "YBS307U-C-6",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 6,
+      "stem": "I. Satış katmanı II. Sunum katmanı III. Uygulama katmanı IV. Veri katmanı Yukarıdakilerden hangileri çok katmanlı KKP mimarisinin içerisinde yer alır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "D",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Çok katmanlı KKP mimarisi katmanları 2023-24 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Katmanlar: Sunum katmanı (Web), Uygulama katmanı, Veri katmanı. Tuzak: 'Satış katmanı' teknik mimari katmanı değildir.",
+      "mnemonic": "Çok Katmanlı Mimari = SUV (Sunum – Uygulama – Veri)."
+    },
+    {
+      "id": "YBS307U-C-7",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 7,
+      "stem": "KKP sisteminin mantıksal mimarisinin üç ögesi bulunmaktadır: -------, veritabanı ögesi ve iş mantığı. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "mali muhasebe",
+        "B": "kalite",
+        "C": "sabit değerler yönetimi",
+        "D": "malzeme yönetimi",
+        "E": "etkileşim"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP mantıksal mimarisinin 3 ögesi 2 dönemde (2022-23, 2023-24) soruldu.",
+      "trapAnalysis": "Mantıksal mimari: Etkileşim, Veritabanı ögesi ve İş mantığı. Tuzak: 'İletişim' veya 'Mali muhasebe' mantıksal mimari ögesi değildir.",
+      "mnemonic": "Mantıksal Mimari = EVİ (Etkileşim – Veritabanı – İş mantığı). İletişim yok, Etkileşim var!"
+    },
+    {
+      "id": "YBS307U-C-8",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 8,
+      "stem": "Günümüz kurumlarının bilgi teknolojileri altyapısının gelişiminde birinci dönem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Genel Amaçlı Ana Bilgisayar ve Mini Bilgisayar Dönemi",
+        "B": "Bulut ve Mobil Bilgi İşlem Dönemi",
+        "C": "Kurumsal Bilgi İşlem Dönemi",
+        "D": "Kişisel Bilgisayarlar Dönemi",
+        "E": "İstemci / Sunucu Dönemi"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "BT altyapısının 1. dönemi (1959 Ana Bilgisayar) 2 dönemde (2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "1. Dönem: Genel Amaçlı Ana Bilgisayar ve Mini Bilgisayar Dönemi (1959-Günümüz). Tuzak: 1981 Kişisel Bilgisayar (PC), 1983 İstemci/Sunucu, 1992 Kurumsal Bilgi İşlem.",
+      "mnemonic": "1959 Ana Bilgisayar → 1981 PC → 1983 İstemci/Sunucu → 1992 Kurumsal → 2000+ Bulut."
+    },
+    {
+      "id": "YBS307U-C-9",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 9,
+      "stem": "Aşağıdakilerden hangisi KKP bileşenlerinin entegrasyonunu gösteren piramidin en üstünde yer alır?",
+      "options": {
+        "A": "Veri tabanı",
+        "B": "İşletim sistemi bileşenleri",
+        "C": "KKP",
+        "D": "Kulanıcı",
+        "E": "Donanım alt yapısı"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP bileşenleri katmanlı entegrasyon piramidi 2 dönemde (2023-24, 2025-26) soruldu.",
+      "trapAnalysis": "Alttan üste: Donanım → İşletim sistemi → Veri tabanı → KKP → En üstte 'Kullanıcı'. Tuzak: 'Reklam ve pazarlama' bu piramitte yoktur.",
+      "mnemonic": "Piramidin tepesinde hep İNSAN (Kullanıcı) oturur!"
+    },
+    {
+      "id": "YBS307U-C-10",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 10,
+      "stem": "Bulut bilişimi sıra düzeninde en üst düzeyde yer alan, internet üzerinden ulaşan kullanıcılara doğrudan doğruya hizmet vermek üzere kurgulanmış bulut uygulaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Malzeme ihtiyaç planlaması",
+        "B": "Hizmet olarak yazılım",
+        "C": "Üretim kaynakları planlaması",
+        "D": "Hizmet olarak altyapı",
+        "E": "Hizmet olarak platform"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Bulut bilişim sıra düzeni en üst düzeyi 2 dönemde (2023-24, 2024-25) birebir soruldu.",
+      "trapAnalysis": "En üst düzeyde son kullanıcıya doğrudan internetten hizmet veren katman 'Hizmet olarak yazılım' (SaaS)'tır. Tuzak: Altyapı (IaaS) en altta, Platform (PaaS) ortadadır.",
+      "mnemonic": "En alttan üste: IaaS (Altyapı) → PaaS (Platform) → SaaS (Hizmet Olarak Yazılım - En Üst)."
+    },
+    {
+      "id": "YBS307U-C-11",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 11,
+      "stem": "SAP R/3 yazılımı ne zaman geliştirilmiştir?",
+      "options": {
+        "A": "1972",
+        "B": "1982",
+        "C": "1992",
+        "D": "2002",
+        "E": "2012"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SAP R/3 hem Ünite 2'de (2022-23, 2024-25: Geliştiren firma) hem Ünite 3'te (2023-24, 2025-26: 1992 yılı) toplam 4 dönemde soruldu!",
+      "trapAnalysis": "R/3 yazılımını Alman SAP firması 1992 yılında geliştirmiştir. Tuzak: Oracle, IBM veya 1972 (kuruluş yılı) ile karıştırma.",
+      "mnemonic": "SAP R/3 = SAP firması + 1992 (R/3 üçüncü harf gibi düşün, 92!)."
+    },
+    {
+      "id": "YBS307U-C-12",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 12,
+      "stem": "Aşağıdakilerden hangisi Atiker Sistem Entegratörü'nün temel modülleri arasında yer alır?",
+      "options": {
+        "A": "Ürün Ağacı (Reçete) Yönetimi",
+        "B": "Operasyon ve Makine Yönetimi",
+        "C": "Üretim Planlama Yönetimi",
+        "D": "Stok Yönetimi",
+        "E": "İş Emri Yönetimi"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Yerli ERP yazılımlarının temel modülleri (V-Era ve Atiker) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "V-Era (Teknosol) ve Atiker Sistem Entegratörü temel modüllerinde 'Stok yönetimi' bulunur. Tuzak: Danışmanlık, Ağır sanayi, Reklamcılık modül değil sektördür.",
+      "mnemonic": "Her işletmenin temel kalbi = STOK YÖNETİMİ (Sektör isimlerini ele!)."
+    },
+    {
+      "id": "YBS307U-C-13",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 13,
+      "stem": "Aşağıdakilerden hangisi Logo'nun büyük ölçekli işletmeler için sunduğu KKP çözümlerinden biri değildir?",
+      "options": {
+        "A": "Logo Tiger 3",
+        "B": "Logo J-Platform",
+        "C": "Logo Tiger Wings Enterprise",
+        "D": "Logo Start 3",
+        "E": "Logo Netsis 3 Standart"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Logo KKP çözümlerinin işletme ölçeği ayrımı 2 dönemde (2022-23, 2023-24) soruldu.",
+      "trapAnalysis": "Logo Tiger 3, J-Platform, Tiger Wings Enterprise, Netsis 3 büyük ölçek içindir; 'Logo Start 3' ise mikro işletmeler içindir.",
+      "mnemonic": "Logo START 3 → Adı üstünde küçük başlangıç (Mikro işletme!)."
+    },
+    {
+      "id": "YBS307U-C-14",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 14,
+      "stem": "Piyasada ----------, Bulut KKP ve Servis için yazılım (SaaS) KKP gibi farklı türlerde KKP çözümleri bulunmaktadır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Şirket içi KKP",
+        "B": "Şirket dışı KKP",
+        "C": "Şirketler arası KKP",
+        "D": "Açık KKP",
+        "E": "Geleneksel KKP"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP türleri (Şirket içi, Bulut, SaaS) 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Piyasadaki 3 KKP türü: Şirket içi KKP, Bulut KKP, SaaS KKP. Tuzak: 'Şirket dışı KKP' veya 'Laas KKP' uydurma seçeneklerdir!",
+      "mnemonic": "KKP Türleri = Şİ-BU-SA (Şirket içi, Bulut, SaaS). 'Şirket dışı' görünce direkt ele!"
+    },
+    {
+      "id": "YBS307U-C-15",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 15,
+      "stem": "Aşağıdakilerden hangisi satış dağıtım çözümü olan Workcube Catalyst ERP-SD'nin modüllerinden biri değildir?",
+      "options": {
+        "A": "Sevkiyat ve Lojistik",
+        "B": "Satış",
+        "C": "Promosyon",
+        "D": "Fatura",
+        "E": "Cari"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Workcube Catalyst ERP-SD modülleri 2 dönemde (2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "ERP-SD (Satış Dağıtım): Satış, Promosyon, Fatura, Sevkiyat/Lojistik, Ürün ve stok, Müşteri/tedarikçi, Fiyat yönetimi. Tuzak: 'Cari' ve 'Maliyet muhasebesi' SD modülü değildir (FA finans/muhasebedir).",
+      "mnemonic": "Workcube SD = Satış-Dağıtım: 'Cari' ve 'Maliyet muhasebesi' muhasebeye (FA) gider!"
+    },
+    {
+      "id": "YBS307U-C-16",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 16,
+      "stem": "KKP sisteminin yazılım seçimi sürecinin üçüncü aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Danışman seçilmesi",
+        "B": "Gereksinim analizi",
+        "C": "Yazılım ve danışmanlık sözleşmesinin yapılması",
+        "D": "Proje ekibinin oluşturulması",
+        "E": "Satın alma seçeneğine karşılık yazılım geliştirme analizi"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP yazılım seçimi 6 aşamasının sırası 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "1. Proje ekibi → 2. Gereksinim analizi → 3. Satın alma vs yazılım geliştirme analizi → 4. Yazılım seçimi → 5. Danışman seçimi → 6. (Son) Yazılım ve danışmanlık sözleşmesi.",
+      "mnemonic": "Sıra Şifresi: P-G-S-Y-D-S (3. Satın alma/geliştirme, 6. Sözleşme)."
+    },
+    {
+      "id": "YBS307U-C-17",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 17,
+      "stem": "Aşağıdakilerden hangisi doğru yazılımın seçiminde işletmenin yerine getirmesi gereken aşamalardan biri değildir?",
+      "options": {
+        "A": "Satıcı listesinin oluşturulması",
+        "B": "Stok devir hızının hesaplanması",
+        "C": "Bilgi istek formunun geliştirilmesi",
+        "D": "Satıcıların araştırılması",
+        "E": "Satıcı sunumlarının değerlendirilmesi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "4. Aşama (Doğru Yazılım Seçimi) alt adımları 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Alt adımlar: Satıcı araştırması, RFI, Satıcı listesi, Puanlama kartı, RFP, Satıcı sunum değerlendirme. Tuzak: 'Stok devir hızı', 'Gantt şeması' ve 'Danışman seçimi' burada yoktur.",
+      "mnemonic": "Yazılım seçiminde satıcı + form (RFI/RFP) + puan + sunum vardır; Gantt veya stok devir hızı yoktur!"
+    },
+    {
+      "id": "YBS307U-C-18",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 18,
+      "stem": "Aşağıdakilerden hangisi en kullanışlı KKP yazılımında olması gereken özelliklerden biri değildir?",
+      "options": {
+        "A": "Fiyat-performans dengesini iyi kurması",
+        "B": "Katı bir yazılım diline sahip olması",
+        "C": "Geniş bir iş ortağına sahip olup olması",
+        "D": "Yerel destek vermesi",
+        "E": "Teknik altyapısının güçlü olması"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "En kullanışlı KKP yazılımı özellikleri 2 dönemde (2023-24, 2025-26) birebir soruldu.",
+      "trapAnalysis": "Fiyat-performans dengesi, geniş iş ortağı ağı, yerel destek ve güçlü teknik altyapı aranır. Tuzak: 'Katı bir yazılım diline sahip olması' olumsuz özelliktir!",
+      "mnemonic": "KKP ESNEK olmalıdır; 'Katı yazılım dili' her zaman yanlıştır!"
+    },
+    {
+      "id": "YBS307U-C-19",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 19,
+      "stem": "I. KKP Sisteminin nasıl uygulanacağı II. Uygulama ve eğitim süresi III. Danışmanlık maliyeti IV. Akreditasyon Yukarıdakilerden hangisi/hangileri yazılım ve danışmanlık sözleşmesinde bulunmalıdır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "C",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Sözleşme içeriği 2023-24 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Sözleşmede nasıl uygulanacağı, uygulama ve eğitim süresi, danışmanlık maliyeti ve bakım/onarım ücreti yer alır. Tuzak: 'Akreditasyon' sözleşme maddesi değildir.",
+      "mnemonic": "Sözleşme = Nasıl kurulacak + Süre + Para (Danışmanlık/Bakım)."
+    },
+    {
+      "id": "YBS307U-C-20",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 20,
+      "stem": "Bakım, eğitim, destek, güncelleştirme gibi unsurlar aşağıdaki KKP sistemleri seçim kriterlerinden hangisinin kapsamında yer alır?",
+      "options": {
+        "A": "Örgütün yapısına uyumlu bir sistem",
+        "B": "Fonksiyonelik",
+        "C": "Özelleştirme kolaylığı",
+        "D": "Vizyon",
+        "E": "Maliyet"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "8 Seçim Kriteri ve özellikle Maliyet faktörü 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "8 seçim kriteri vardır (Fonksiyonellik, Maliyet, Destek, Vizyon, Tedarikçi güvenilirliği, Uyumluluk, Özelleştirme, Örgüt yapısına uyum). İlk endişe 'Maliyet'tir ve bakım/eğitim/destek/güncelleştirme Maliyet kapsamındadır.",
+      "mnemonic": "İlk endişe = CEBİMİZ (Maliyet). Toplam 8 kriter ('MALİYETİ' 8 harf!)."
+    },
+    {
+      "id": "YBS307U-C-21",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 1,
+      "stem": "1960’lı yıllarda bilgi teknolojileri ve otomasyon sistemlerinde yaşanan gelişmeler ile ilişkilendirilen sanayi devrimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Birinci sanayi devrimi",
+        "B": "İkinci sanayi devrimi",
+        "C": "Üçüncü sanayi devrimi",
+        "D": "Dördüncü sanayi devrimi",
+        "E": "Beşinci sanayi devrimi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Üçüncü Sanayi Devrimi / Toplum 3.0 teması 3 dönemde (2022-23, 2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "1960'lı yıllardaki bilgi teknolojileri ve otomasyon gelişmeleri 3. Sanayi Devrimi (Toplum 3.0) ile eşleşir. Tuzak: Endüstri 4.0 veya Toplum 5.0 günümüz dijital çağıdır.",
+      "mnemonic": "1960 = 3. Harf 'Ü' (Üçüncü Sanayi Devrimi) ve Toplum 3.0 (İkisi de 3!)."
+    },
+    {
+      "id": "YBS307U-C-22",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 2,
+      "stem": "Organizasyonların zaman, çevre ve teknoloji baskısı karşısında değişen ve dönüşen ihtiyaçları çerçevesinde modüler olarak adapte olabilen, değişen şart ve durumlara göre ekleme veya eksiltmeler yapmak suretiyle uyarlanabilmesini içeren KKP sistemi özelliği aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşlevselik",
+        "B": "Esneklik",
+        "C": "Özeleştirme",
+        "D": "Karmaşıklık",
+        "E": "Entegrasyon"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP Esneklik özelliği tanımı 2 dönemde (2022-23, 2024-25) kelimesi kelimesine soruldu.",
+      "trapAnalysis": "Modüler adapte olma, şartlara göre ekleme veya eksiltme yapabilme 'Esneklik'tir. Tuzak: Özelleştirme (kişiselleştirme) ile karıştırma.",
+      "mnemonic": "Ekleme-eksiltme = Lastik gibi ESNER (Esneklik)."
+    },
+    {
+      "id": "YBS307U-C-23",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 3,
+      "stem": "Aşağıdakilerden hangisi KKP sisteminin operasyonel faydalarından biridir?",
+      "options": {
+        "A": "Planlamanın iyileşmesi ve gelişmesi",
+        "B": "Yetki paylaşımına yardımcı olmak",
+        "C": "Yönetsel performansın gelişmesi",
+        "D": "İşletmelerin gelişimine destek olmak",
+        "E": "Maliyet düşüşü"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "KKP fayda türleri (Yönetsel / Operasyonel / Stratejik) 3 dönemde üst üste (2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Operasyonel = maliyet düşüşü, döngü/stok azalması; Yönetsel = karar hızı ve doğruluğu; Stratejik = ürün farklılaşması ve inovasyon. Tuzak: Operasyonel ile yönetsel faydalar şıklarda çaprazlanır.",
+      "mnemonic": "OY-STR: Operasyonel = Maliyet düşer; Yönetsel = Karar hızlanır; Stratejik = İnovasyon/Farklılaşma."
+    },
+    {
+      "id": "YBS307U-C-24",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 4,
+      "stem": "Eğitim faaliyetlerini kapsayan KKP sistem bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İnsan kaynakları",
+        "B": "Satış ve pazarlama",
+        "C": "Operasyon yönetimi ve lojistik",
+        "D": "Hukuki işler",
+        "E": "Mali işler"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "KKP bileşenleri (özellikle İnsan Kaynakları) 3 dönemde (2022-23, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Bordro, harcırah, zaman yönetimi, personel planlama ve eğitim 'İnsan Kaynakları' bileşenidir. Tuzak: 'Kültür' KKP'nin temel bileşenlerinden değildir.",
+      "mnemonic": "İnsan varsa Eğitim + Bordro + Harcırah vardır; Kültür kurum özelliği olup KKP modülü değildir."
+    },
+    {
+      "id": "YBS307U-C-25",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 5,
+      "stem": "İşletmelerde yer alan tüm iş süreçlerini, depo ve stok takibini ve tedarik zinciri yönetimi gibi bilgi sistemlerini tek bir çatı altında toplayan ve yöneten bilgi sistemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Malzeme İhtiyaç Planlama Sistemi",
+        "B": "Kurumsal Kaynak Planlama Sistemi",
+        "C": "Stok Takip Yönetim Sistemi",
+        "D": "Kapalı Çevrim Malzeme İhtiyaç Planlama Sistemi",
+        "E": "Üretim Kaynakları Planlaması Sistemi"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP'nin bütünleşik tanımı 2 dönemde (2022-23, 2024-25) birebir soruldu.",
+      "trapAnalysis": "Tüm iş süreçlerini, depo/stok takibini ve tedarik zincirini tek çatı altında toplayan sistem KKP'dir. Tuzak: MİP ve ÜKP sadece üretim/malzeme odaklıdır.",
+      "mnemonic": "Tek çatı + Tüm süreçler = KKP (Kurumsal Kaynak Planlama)."
+    },
+    {
+      "id": "YBS307U-C-26",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 6,
+      "stem": "Bulut bilişimi sıradüzeninde en üst düzeyde yer alan, internet üzerinden ulaşan kullanıcılara doğrudan doğruya hizmet vermek üzere kurgulanmış yazılım aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hizmet olarak yazılım",
+        "B": "Hizmet olarak platform",
+        "C": "Donanım",
+        "D": "Sunucu",
+        "E": "İstemci"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Bulut bilişim sıra düzeni en üst düzeyi 2 dönemde (2023-24, 2024-25) birebir soruldu.",
+      "trapAnalysis": "En üst düzeyde son kullanıcıya doğrudan internetten hizmet veren katman 'Hizmet olarak yazılım' (SaaS)'tır. Tuzak: Altyapı (IaaS) en altta, Platform (PaaS) ortadadır.",
+      "mnemonic": "En alttan üste: IaaS (Altyapı) → PaaS (Platform) → SaaS (Hizmet Olarak Yazılım - En Üst)."
+    },
+    {
+      "id": "YBS307U-C-27",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 7,
+      "stem": "R/3 yazılımı aşağıdaki işletmelerden hangisi tarafından geliştirilmiştir?",
+      "options": {
+        "A": "Microsoft",
+        "B": "Oracle",
+        "C": "SAP",
+        "D": "Sage",
+        "E": "IBM"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SAP R/3 hem Ünite 2'de (2022-23, 2024-25: Geliştiren firma) hem Ünite 3'te (2023-24, 2025-26: 1992 yılı) toplam 4 dönemde soruldu!",
+      "trapAnalysis": "R/3 yazılımını Alman SAP firması 1992 yılında geliştirmiştir. Tuzak: Oracle, IBM veya 1972 (kuruluş yılı) ile karıştırma.",
+      "mnemonic": "SAP R/3 = SAP firması + 1992 (R/3 üçüncü harf gibi düşün, 92!)."
+    },
+    {
+      "id": "YBS307U-C-28",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 8,
+      "stem": "Genel amaçlı ana bilgisayar ve mini bilgisayar dönemi ne zaman başlamıştır?",
+      "options": {
+        "A": "1959",
+        "B": "1981",
+        "C": "1983",
+        "D": "1992",
+        "E": "2000"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "BT altyapısının 1. dönemi (1959 Ana Bilgisayar) 2 dönemde (2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "1. Dönem: Genel Amaçlı Ana Bilgisayar ve Mini Bilgisayar Dönemi (1959-Günümüz). Tuzak: 1981 Kişisel Bilgisayar (PC), 1983 İstemci/Sunucu, 1992 Kurumsal Bilgi İşlem.",
+      "mnemonic": "1959 Ana Bilgisayar → 1981 PC → 1983 İstemci/Sunucu → 1992 Kurumsal → 2000+ Bulut."
+    },
+    {
+      "id": "YBS307U-C-29",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 9,
+      "stem": "Bilgi işlem düzenlerinde gelen bir iş isteğini yerine getirmekle yükümlü ya da bu rolü protokol gereği benimseyen bilgisayar birimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "MİP",
+        "B": "İstemci",
+        "C": "TCP/IP",
+        "D": "KKP",
+        "E": "Sunucu"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Sunucu tanımı 2 dönemde (2022-23, 2024-25) kelimesi kelimesine soruldu.",
+      "trapAnalysis": "İsteği gönderen 'İstemci', gelen iş isteğini yerine getiren birim 'Sunucu'dur.",
+      "mnemonic": "İsteyen = İstemci, Sunan/Yerine getiren = Sunucu."
+    },
+    {
+      "id": "YBS307U-C-30",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 10,
+      "stem": "Aşağıdakilerden hangisi üç katmanlı uygulamaların, geleneksel istemci/sunucu uygulamalarına göre sahip olduğu avantajlardan biri değildir?",
+      "options": {
+        "A": "Esneklik",
+        "B": "Karmaşıklık",
+        "C": "Sürdürülebilirlik",
+        "D": "Güvenilirlik",
+        "E": "Ölçeklenebilirlik"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "3 katmanlı mimarinin avantajları arasında olmayan özellik 3 dönemde (2022-23, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Ölçeklenebilirlik, Güvenilirlik, Esneklik, Sürdürülebilirlik, Tekrar Kullanılabilirlik ve Güvenlik avantajdır; Karmaşıklık ve Maliyet dezavantajdır.",
+      "mnemonic": "3 Katman = 6 Güzel Şey + 2 Zor Şey (KARMAŞIKLIK & Maliyet)."
+    },
+    {
+      "id": "YBS307U-C-31",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 11,
+      "stem": "I. Bulut KKP II. Servis için yazılım (SaaS) KKP III. Şirket içi KKP IV. Şirket dışı KKP Yukarıdakilerden hangileri KKP türleri arasında yer almaktadır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP türleri (Şirket içi, Bulut, SaaS) 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Piyasadaki 3 KKP türü: Şirket içi KKP, Bulut KKP, SaaS KKP. Tuzak: 'Şirket dışı KKP' veya 'Laas KKP' uydurma seçeneklerdir!",
+      "mnemonic": "KKP Türleri = Şİ-BU-SA (Şirket içi, Bulut, SaaS). 'Şirket dışı' görünce direkt ele!"
+    },
+    {
+      "id": "YBS307U-C-32",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 12,
+      "stem": "2021 yılı verilerine göre Türkiye'de 250 ve üzeri çalışana sahip büyük işletmelerde KKP kullanım oranı yüzde kaçtır?",
+      "options": {
+        "A": "23,7",
+        "B": "31,5",
+        "C": "45,7",
+        "D": "74,9",
+        "E": "92,6"
+      },
+      "answer": "D",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "TÜİK 2021 Türkiye KKP kullanım oranları 2024-25 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Genel oran %28,0 (2019'a göre +7,5 puan); 250+ çalışana sahip büyük işletmelerde oran %74,9'dur.",
+      "mnemonic": "Büyük işletmeler = Neredeyse 4'te 3'ü (%74,9)!"
+    },
+    {
+      "id": "YBS307U-C-33",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 13,
+      "stem": "Aşağıdakilerden hangisi Mikro ERP'nin 9000 Serisi çözümlerinden biri değildir?",
+      "options": {
+        "A": "Üretim Mrp2",
+        "B": "Demirbaş yönetimi",
+        "C": "İthalat ve ihracat yönetimi",
+        "D": "Personel yönetimi",
+        "E": "Üretim Mrp1"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Mikro ERP serileri 3 dönemde (2022-23, 2024-25, 2025-26) farklı açılardan soruldu!",
+      "trapAnalysis": "Ekonomik Seri = 5 kullanıcı sınırlı; Standart ERP = orta; 9000 Serisi = Lisans karşılığı sınırsız kullanıcı ve içinde Üretim Mrp2 vardır (Üretim Mrp1 YOKTUR!).",
+      "mnemonic": "Mikro Ekonomik = 5 kişi (cep dostu); Mikro 9000 = Sınırsız + Mrp2 (Mrp1 değil!)."
+    },
+    {
+      "id": "YBS307U-C-34",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 14,
+      "stem": "Aşağıdakilerden hangisi yerli KKP firmalarından biri değildir?",
+      "options": {
+        "A": "B'Lack ERP",
+        "B": "Dia ERP",
+        "C": "Model ERP",
+        "D": "Canias ERP",
+        "E": "Login ERP"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Yabancı (Alman) ERP firmaları 2 dönemde (2024-25 Canias, 2025-26 abA.Ş.) soruldu.",
+      "trapAnalysis": "Canias ERP (IAS, 1989 Almanya) ve abA.Ş. ERP (1980 Almanya) Alman firmalarıdır. Tuzak: Canias ERP Türk kökenli kurucuya sahip olsa da Almanya kuruluşludur, yerli değildir!",
+      "mnemonic": "Alman Üçlüsü: SAP (1972) – abA.Ş. (1980) – Canias/IAS (1989)."
+    },
+    {
+      "id": "YBS307U-C-35",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 15,
+      "stem": "Aşağıdakilerden hangisi Workcube KKP'nin satış dağıtım çözümlerinden (Workcube Catalyst ERP-SD) biri değildir?",
+      "options": {
+        "A": "Ürün ve stok",
+        "B": "Müşteri ve tedarikçi",
+        "C": "Maliyet muhasebesi",
+        "D": "Sevkiyat ve lojistik",
+        "E": "Fiyat yönetimi"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Workcube Catalyst ERP-SD modülleri 2 dönemde (2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "ERP-SD (Satış Dağıtım): Satış, Promosyon, Fatura, Sevkiyat/Lojistik, Ürün ve stok, Müşteri/tedarikçi, Fiyat yönetimi. Tuzak: 'Cari' ve 'Maliyet muhasebesi' SD modülü değildir (FA finans/muhasebedir).",
+      "mnemonic": "Workcube SD = Satış-Dağıtım: 'Cari' ve 'Maliyet muhasebesi' muhasebeye (FA) gider!"
+    },
+    {
+      "id": "YBS307U-C-36",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 16,
+      "stem": "İhtiyaçlarını karşılayacak bir KKP sistemi edinmek isteyen potansiyel müşteri konumundaki işletmelerin teklif almayı düşündükleri KKP tedarikçilerine gönderdiği belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Talep listesi",
+        "B": "Proje beratı",
+        "C": "Bilgi formu",
+        "D": "KKP belgesi",
+        "E": "Davet mektubu"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Talep Listesi / Teklif Talebi (RFP) 2 dönemde (2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Potansiyel müşterinin tedarikçilere gönderdiği teklif belgesi 'Talep listesi (RFP)'dir. İşlevsellik, donanım/yazılım, SLA/destek, eğitim, maliyet ve yasal konuları yanıtlar.",
+      "mnemonic": "Teklif isteme belgesi = RFP (Talep Listesi); ilk aşama bilgi formu = RFI."
+    },
+    {
+      "id": "YBS307U-C-37",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 17,
+      "stem": "KKP sistemlerinin yazılım seçimi sürecinin son aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Satın alma seçeneğine karşılık yazılım geliştirme analizi",
+        "B": "Danışman seçilmesi",
+        "C": "Proje ekibinin oluşturulması",
+        "D": "Yazılımın seçimi",
+        "E": "Yazılım ve danışmanlık sözleşmesinin yapılması"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP yazılım seçimi 6 aşamasının sırası 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "1. Proje ekibi → 2. Gereksinim analizi → 3. Satın alma vs yazılım geliştirme analizi → 4. Yazılım seçimi → 5. Danışman seçimi → 6. (Son) Yazılım ve danışmanlık sözleşmesi.",
+      "mnemonic": "Sıra Şifresi: P-G-S-Y-D-S (3. Satın alma/geliştirme, 6. Sözleşme)."
+    },
+    {
+      "id": "YBS307U-C-38",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 18,
+      "stem": "KKP sistemi satın almayı veya uygulamayı planlarken işletmelerin genellikle ilk endişe duydukları seçim kriteri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Personel",
+        "B": "Pazarlama",
+        "C": "Sözleşme",
+        "D": "Maliyet",
+        "E": "Süre"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "8 Seçim Kriteri ve özellikle Maliyet faktörü 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "8 seçim kriteri vardır (Fonksiyonellik, Maliyet, Destek, Vizyon, Tedarikçi güvenilirliği, Uyumluluk, Özelleştirme, Örgüt yapısına uyum). İlk endişe 'Maliyet'tir ve bakım/eğitim/destek/güncelleştirme Maliyet kapsamındadır.",
+      "mnemonic": "İlk endişe = CEBİMİZ (Maliyet). Toplam 8 kriter ('MALİYETİ' 8 harf!)."
+    },
+    {
+      "id": "YBS307U-C-39",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 19,
+      "stem": "Aşağıdakilerden hangisi 2022 yılı verilerine göre, Top 10 KKP yazılım tedarikçisi firmalardan biri değildir?",
+      "options": {
+        "A": "Oracle Netsuite",
+        "B": "Striven",
+        "C": "SAP S/4Hana",
+        "D": "Microsoft D365",
+        "E": "Sage X3"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "2022 Top 10 KKP tedarikçisi listesi 2 dönemde (2022-23, 2024-25) soruldu.",
+      "trapAnalysis": "SAP S/4HANA, Oracle NetSuite, Microsoft D365, Sage X3, Odoo ilk 10'dadır. Tuzak: 'Syspro' ve 'Striven' Top 10 listesinde yer almaz.",
+      "mnemonic": "S ile başlayanlardan sadece SAP ve Sage X3 Top 10'dadır (Syspro & Striven YOK!)."
+    },
+    {
+      "id": "YBS307U-C-40",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 20,
+      "stem": "Aşağıdakilerden hangisi doğru yazılımın seçiminde işletmenin yerine getirmesi gereken aşamalardan biri değildir?",
+      "options": {
+        "A": "Satıcıların araştırılması",
+        "B": "Satıcı sunumlarının değerlendirilmesi",
+        "C": "Satıcı listesinin oluşturulması",
+        "D": "Gantt şemasının oluşturulması",
+        "E": "Öneri istek formunun geliştirilmesi"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "4. Aşama (Doğru Yazılım Seçimi) alt adımları 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Alt adımlar: Satıcı araştırması, RFI, Satıcı listesi, Puanlama kartı, RFP, Satıcı sunum değerlendirme. Tuzak: 'Stok devir hızı', 'Gantt şeması' ve 'Danışman seçimi' burada yoktur.",
+      "mnemonic": "Yazılım seçiminde satıcı + form (RFI/RFP) + puan + sunum vardır; Gantt veya stok devir hızı yoktur!"
+    },
+    {
+      "id": "YBS307U-C-41",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 1,
+      "stem": "Aşağıdakilerden hangisi KKP sistemlerinin tarihsel gelişim süreci içerisinde yer almaz?",
+      "options": {
+        "A": "Üretim Kaynakları Planlaması (ÜKP)",
+        "B": "Açık Çevrim MİP Sistemi",
+        "C": "Malzeme İhtiyaç Planlama (MİP) Sistemi",
+        "D": "Stok Takip Yönetimi İlave Edilmiş Uygulamalar",
+        "E": "Kapalı Çevrim MİP Sistemi"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP tarihsel gelişim sırası 2 dönemde (2022-23, 2025-26) birebir aynı tuzakla soruldu.",
+      "trapAnalysis": "Sıra: Stok Takip → MİP → Kapalı Çevrim MİP → ÜKP → KKP. Tuzak: Şıklara konulan 'Açık Çevrim MİP Sistemi' tarihçede hiç yoktur.",
+      "mnemonic": "Çevrim her zaman KAPALI olur ('Açık' şıkkını görünce direkt ele!)."
+    },
+    {
+      "id": "YBS307U-C-42",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 2,
+      "stem": "Aşağıdakilerden hangisi Üretim Kaynak Planlama (ÜKP) sisteminin gelişmesine neden olan başlıca etkenlerden biridir?",
+      "options": {
+        "A": "MİP sistemlerinin işletmelerin ihtiyaçlarını karşılamada yetersiz kalması",
+        "B": "İşletmelerin sadece finansal raporlamaya odaklanması",
+        "C": "Kurumsal sosyal sorumluluk faaliyetlerinin artması",
+        "D": "İnsan kaynakları yönetiminin sadeleşmesi",
+        "E": "Yalnızca pazarlama alanında gelişmeler yaşanması"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "MİP'ten ÜKP'ye geçiş ve eklenen 3 işlev 2 dönemde (2023-24, 2025-26) soruldu.",
+      "trapAnalysis": "MİP işletmelerin artan ihtiyaçlarına yetmeyince ÜKP gelişti; MİP'e Satın alma, Üretim yeri kontrol ve Kapasite planlama eklendi. Tuzak: 'Bulut kullanım işlevi' 1980'lerde yoktu.",
+      "mnemonic": "ÜKP'nin MİP'e eklediği 3 işlev = SÜK (Satın alma, Üretim yeri kontrol, Kapasite planlama)."
+    },
+    {
+      "id": "YBS307U-C-43",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 3,
+      "stem": "Aşağıdakilerden hangisi KKP sistemlerinde yakın gelecekte beklenen teknolojik gelişmelerden biridir?",
+      "options": {
+        "A": "Geleneksel manuel stok takip sistemlerinin kullanımı",
+        "B": "Veri girişinin sadece Mors alfabesi kullanılarak yapılması",
+        "C": "3D teknolojisi desteğiyle çok katmanlı imalat",
+        "D": "Yapay zekâ desteği olmadan veri işleme",
+        "E": "Sadece masaüstü bilgisayarlardan erişim imkânı"
+      },
+      "answer": "C",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "KKP gelecek teknolojileri 2025-26 Güz Ara sınavında ilk kez soruldu.",
+      "trapAnalysis": "Bulut, Yapay Zeka, IoT ve 3D teknolojisi destekli çok katmanlı imalat gelecek beklentisidir. Tuzak: Yapay zekasız/manuel/sadece masaüstü ifadeleri geriye gidiş tuzaklarıdır.",
+      "mnemonic": "Gelecek = 3D + Bulut + Yapay Zeka + IoT."
+    },
+    {
+      "id": "YBS307U-C-44",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 4,
+      "stem": "Bordro, harcırah, zaman yönetimi, personel planlama ve eğitim gibi konuları içeren KKP sistemi bileşeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Entegrasyon",
+        "B": "Satış-pazarlama",
+        "C": "Mali işler",
+        "D": "İnsan kaynakları",
+        "E": "Operasyon yönetimi-lojistik"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "KKP bileşenleri (özellikle İnsan Kaynakları) 3 dönemde (2022-23, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Bordro, harcırah, zaman yönetimi, personel planlama ve eğitim 'İnsan Kaynakları' bileşenidir. Tuzak: 'Kültür' KKP'nin temel bileşenlerinden değildir.",
+      "mnemonic": "İnsan varsa Eğitim + Bordro + Harcırah vardır; Kültür kurum özelliği olup KKP modülü değildir."
+    },
+    {
+      "id": "YBS307U-C-45",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 5,
+      "stem": "Aşağıdakilerden hangisi KKP sistemlerinin stratejik faydalarından biridir?",
+      "options": {
+        "A": "Maliyet düşüşü",
+        "B": "Ürün farklılaşması ve inovasyonu desteklemek",
+        "C": "Personel maaşlarının hesaplanması",
+        "D": "Üretkenlik artışı",
+        "E": "Stok yönetimi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "KKP fayda türleri (Yönetsel / Operasyonel / Stratejik) 3 dönemde üst üste (2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Operasyonel = maliyet düşüşü, döngü/stok azalması; Yönetsel = karar hızı ve doğruluğu; Stratejik = ürün farklılaşması ve inovasyon. Tuzak: Operasyonel ile yönetsel faydalar şıklarda çaprazlanır.",
+      "mnemonic": "OY-STR: Operasyonel = Maliyet düşer; Yönetsel = Karar hızlanır; Stratejik = İnovasyon/Farklılaşma."
+    },
+    {
+      "id": "YBS307U-C-46",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 6,
+      "stem": "Fiziksel BT mimarisinin unsurlarından biri olan -------, verilerin elektrik veya diğer güç kaynaklarına ihtiyaç duyulmadan saklanmasını sağlar. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "geçici depolama",
+        "B": "merkezi işlem birimi",
+        "C": "veri taşıma ağları",
+        "D": "veri giriş cihazları",
+        "E": "kalıcı depolama"
+      },
+      "answer": "E",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Fiziksel BT mimarisi 6 ögesi 2025-26 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Elektrik/güç olmadan veri saklayan birim 'kalıcı depolama' (disk alanı)dır. Tuzak: Geçici depolama (RAM/dahili bellek) elektrik gidince silinir.",
+      "mnemonic": "Elektriksiz saklayan = KALICI depolama; Elektrik gidince silinen = Geçici depolama."
+    },
+    {
+      "id": "YBS307U-C-47",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 7,
+      "stem": "Aşağıdakilerden hangisi üç katmanlı uygulamaların, geleneksel istemci/sunucu uygulamalarına göre sahip olduğu avantajlardan biri değildir?",
+      "options": {
+        "A": "Esneklik",
+        "B": "Ölçeklenebilirlik",
+        "C": "Güvenilirlik",
+        "D": "Karmaşıklık",
+        "E": "Sürdürülebilirlik"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "3 katmanlı mimarinin avantajları arasında olmayan özellik 3 dönemde (2022-23, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Ölçeklenebilirlik, Güvenilirlik, Esneklik, Sürdürülebilirlik, Tekrar Kullanılabilirlik ve Güvenlik avantajdır; Karmaşıklık ve Maliyet dezavantajdır.",
+      "mnemonic": "3 Katman = 6 Güzel Şey + 2 Zor Şey (KARMAŞIKLIK & Maliyet)."
+    },
+    {
+      "id": "YBS307U-C-48",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 8,
+      "stem": "Aşağıdakilerden hangisi KKP bileşenleri entegrasyonunun (katmanlı yaklaşım) unsurlarından biri değildir?",
+      "options": {
+        "A": "Donanım altyapısı",
+        "B": "Reklam ve pazarlama",
+        "C": "Kulanıcı",
+        "D": "İşletim sistemi bileşenleri",
+        "E": "Veri tabanı"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP bileşenleri katmanlı entegrasyon piramidi 2 dönemde (2023-24, 2025-26) soruldu.",
+      "trapAnalysis": "Alttan üste: Donanım → İşletim sistemi → Veri tabanı → KKP → En üstte 'Kullanıcı'. Tuzak: 'Reklam ve pazarlama' bu piramitte yoktur.",
+      "mnemonic": "Piramidin tepesinde hep İNSAN (Kullanıcı) oturur!"
+    },
+    {
+      "id": "YBS307U-C-49",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 9,
+      "stem": "Belirli bir konuda dizgeli biçimde düzenlenmiş ve bilgisayar ortamında korunan verilere ne ad verilir?",
+      "options": {
+        "A": "Veri mühendisliği",
+        "B": "İstemci sunucu modeli",
+        "C": "Bilgi işlem teknolojileri",
+        "D": "Veri tabanı",
+        "E": "Yazılım mimarisi"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Veri tabanı tanımı 2 dönemde (2022-23, 2025-26) birebir soruldu.",
+      "trapAnalysis": "Belirli bir konuda dizgeli biçimde düzenlenip bilgisayar ortamında korunan veriler = Veri tabanı.",
+      "mnemonic": "Dizgeli + Korunan veri = Veri tabanı."
+    },
+    {
+      "id": "YBS307U-C-50",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 10,
+      "stem": "Aşağıdakilerden hangisi çok katmanlı mimariye sahip (İstemci/Sunucu) bir KKP sisteminin özellikleri arasında yer almaz?",
+      "options": {
+        "A": "Her modülün, kendi konumuna özel veri-işleme fonksiyonlarını yerine getirmesi",
+        "B": "Kurum içinde yer alan farklı birimler arasındaki veri alışverişini sağlaması",
+        "C": "Tüm önemli süreçleri aynı yazılım ailesi ögeleriyle yönetmesi",
+        "D": "Ortak bir veritabanı kullanarak verileri depolaması",
+        "E": "İstemci donanım maliyetlerini tamamen ortadan kaldırması"
+      },
+      "answer": "E",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Çok katmanlı KKP mimarisi özellikleri 2025-26 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Ortak VT, modüller arası veri alışverişi, aynı yazılım ailesi doğrudur. Tuzak: İstemci maliyetlerini düşürür ama 'tamamen ortadan kaldırmaz'.",
+      "mnemonic": "AÖF'de 'tamamen / kesinlikle ortadan kaldırır' gibi iddialı şıklar genellikle yanlıştır!"
+    },
+    {
+      "id": "YBS307U-C-51",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 11,
+      "stem": "Beş kullanıcıyla sınırlı olan Mikro ERP serisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İleri ERP Serisi",
+        "B": "Profesyonel Seri",
+        "C": "9000 Serisi",
+        "D": "Üretim Takip Serisi",
+        "E": "Ekonomik Seri"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Mikro ERP serileri 3 dönemde (2022-23, 2024-25, 2025-26) farklı açılardan soruldu!",
+      "trapAnalysis": "Ekonomik Seri = 5 kullanıcı sınırlı; Standart ERP = orta; 9000 Serisi = Lisans karşılığı sınırsız kullanıcı ve içinde Üretim Mrp2 vardır (Üretim Mrp1 YOKTUR!).",
+      "mnemonic": "Mikro Ekonomik = 5 kişi (cep dostu); Mikro 9000 = Sınırsız + Mrp2 (Mrp1 değil!)."
+    },
+    {
+      "id": "YBS307U-C-52",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 12,
+      "stem": "-------, kullanıcıların herhangi bir cihazdan internet aracılığıyla sisteme erişmesini sağlar ve güncellemeler için ekstra işlem gerektirmez. Çalışanlar akıllı telefon, tablet veya masaüstü gibi herhangi bir cihazdan bir kullanıcı adı ve şifre aracılığıyla sisteme erişebilir. Yukarıdaki parçada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "SaaS KKP",
+        "B": "Laas KKP",
+        "C": "Açık kaynak KKP",
+        "D": "Hibrit KKP",
+        "E": "Şirket içi KKP"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP türleri (Şirket içi, Bulut, SaaS) 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Piyasadaki 3 KKP türü: Şirket içi KKP, Bulut KKP, SaaS KKP. Tuzak: 'Şirket dışı KKP' veya 'Laas KKP' uydurma seçeneklerdir!",
+      "mnemonic": "KKP Türleri = Şİ-BU-SA (Şirket içi, Bulut, SaaS). 'Şirket dışı' görünce direkt ele!"
+    },
+    {
+      "id": "YBS307U-C-53",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 13,
+      "stem": "Aşağıdakilerden hangisi V-Era'nın temel ERP modüllerinden biridir?",
+      "options": {
+        "A": "Stok yönetimi",
+        "B": "Lojistik",
+        "C": "Danışmanlık",
+        "D": "Ağır sanayi",
+        "E": "Reklamcılık"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Yerli ERP yazılımlarının temel modülleri (V-Era ve Atiker) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "V-Era (Teknosol) ve Atiker Sistem Entegratörü temel modüllerinde 'Stok yönetimi' bulunur. Tuzak: Danışmanlık, Ağır sanayi, Reklamcılık modül değil sektördür.",
+      "mnemonic": "Her işletmenin temel kalbi = STOK YÖNETİMİ (Sektör isimlerini ele!)."
+    },
+    {
+      "id": "YBS307U-C-54",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 14,
+      "stem": "Almanya'da 1980 yılında kurulmuş ERP yazılım firması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "SAP R/3",
+        "B": "Workcube ERP",
+        "C": "IFS ERP",
+        "D": "Microsoft Dynamics ERP",
+        "E": "abA.Ş. ERP"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Yabancı (Alman) ERP firmaları 2 dönemde (2024-25 Canias, 2025-26 abA.Ş.) soruldu.",
+      "trapAnalysis": "Canias ERP (IAS, 1989 Almanya) ve abA.Ş. ERP (1980 Almanya) Alman firmalarıdır. Tuzak: Canias ERP Türk kökenli kurucuya sahip olsa da Almanya kuruluşludur, yerli değildir!",
+      "mnemonic": "Alman Üçlüsü: SAP (1972) – abA.Ş. (1980) – Canias/IAS (1989)."
+    },
+    {
+      "id": "YBS307U-C-55",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 15,
+      "stem": "SAP R/3 yazılımı ne zaman geliştirilmiştir?",
+      "options": {
+        "A": "1972",
+        "B": "1980",
+        "C": "1992",
+        "D": "2002",
+        "E": "2012"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SAP R/3 hem Ünite 2'de (2022-23, 2024-25: Geliştiren firma) hem Ünite 3'te (2023-24, 2025-26: 1992 yılı) toplam 4 dönemde soruldu!",
+      "trapAnalysis": "R/3 yazılımını Alman SAP firması 1992 yılında geliştirmiştir. Tuzak: Oracle, IBM veya 1972 (kuruluş yılı) ile karıştırma.",
+      "mnemonic": "SAP R/3 = SAP firması + 1992 (R/3 üçüncü harf gibi düşün, 92!)."
+    },
+    {
+      "id": "YBS307U-C-56",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 16,
+      "stem": "I. Fonksiyonellik II. Tedarikçi güvenilirliği III. Satıcının ofis binası büyüklüğü IV. İşletmenin kuruluş tarihi Yukarıdakilerden hangileri KKP sistemi seçim kriterleri arasında yer alır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "8 Seçim Kriteri ve özellikle Maliyet faktörü 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "8 seçim kriteri vardır (Fonksiyonellik, Maliyet, Destek, Vizyon, Tedarikçi güvenilirliği, Uyumluluk, Özelleştirme, Örgüt yapısına uyum). İlk endişe 'Maliyet'tir ve bakım/eğitim/destek/güncelleştirme Maliyet kapsamındadır.",
+      "mnemonic": "İlk endişe = CEBİMİZ (Maliyet). Toplam 8 kriter ('MALİYETİ' 8 harf!)."
+    },
+    {
+      "id": "YBS307U-C-57",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 17,
+      "stem": "Aşağıdakilerden hangisi Kurumsal Kaynak Planlama (KKP) sistemi seçim sürecinde gereksinim analizinin amaçlarından biri değildir?",
+      "options": {
+        "A": "İşletmenin amaç ve hedeflerine uygun KKP sistemini belirlemeye yardımcı olmak",
+        "B": "İşletmenin tüm finansal raporlarını standartlaştırmak",
+        "C": "İşletmenin güçlü ve zayıf yönlerini belirlemek",
+        "D": "İş süreçlerine yönelik eksiklikleri tespit etmek",
+        "E": "İşletmenin mevcut ve potansiyel kullanıcı gereksinimlerini ortaya koymak"
+      },
+      "answer": "B",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Gereksinim analizi amaçları 2025-26 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Mevcut altyapı, güçlü/zayıf yönler, iş süreç eksiklikleri ve kullanıcı gereksinimleri analiz edilir. Tuzak: 'Tüm finansal raporları standartlaştırmak' gereksinim analizinin amacı değildir.",
+      "mnemonic": "Gereksinim analizi = İşletmenin fotoğrafını çekip eksikleri bulmaktır."
+    },
+    {
+      "id": "YBS307U-C-58",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 18,
+      "stem": "Aşağıdakilerden hangisi tipik bir teklif talebinin yanıtlaması gereken sorulardan biridir?",
+      "options": {
+        "A": "Şirket CEO'sunun hobileri",
+        "B": "Pazarlama stratejileri",
+        "C": "Sistemin işlevselliği",
+        "D": "Rakip analizleri",
+        "E": "Sosyal medya kullanımı"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Talep Listesi / Teklif Talebi (RFP) 2 dönemde (2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Potansiyel müşterinin tedarikçilere gönderdiği teklif belgesi 'Talep listesi (RFP)'dir. İşlevsellik, donanım/yazılım, SLA/destek, eğitim, maliyet ve yasal konuları yanıtlar.",
+      "mnemonic": "Teklif isteme belgesi = RFP (Talep Listesi); ilk aşama bilgi formu = RFI."
+    },
+    {
+      "id": "YBS307U-C-59",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 19,
+      "stem": "Aşağıdakilerden hangisi en kullanışlı KKP yazılımında olması gereken özelliklerden biri değildir?",
+      "options": {
+        "A": "Teknik altyapısının güçlü olması",
+        "B": "Fiyat-performans dengesini iyi kurması",
+        "C": "Yerel destek vermesi",
+        "D": "Katı bir yazılım diline sahip olması",
+        "E": "Geniş bir iş ortağına sahip olup olması"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "En kullanışlı KKP yazılımı özellikleri 2 dönemde (2023-24, 2025-26) birebir soruldu.",
+      "trapAnalysis": "Fiyat-performans dengesi, geniş iş ortağı ağı, yerel destek ve güçlü teknik altyapı aranır. Tuzak: 'Katı bir yazılım diline sahip olması' olumsuz özelliktir!",
+      "mnemonic": "KKP ESNEK olmalıdır; 'Katı yazılım dili' her zaman yanlıştır!"
+    },
+    {
+      "id": "YBS307U-C-60",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 20,
+      "stem": "KKP sisteminin yazılım seçimi sürecinin üçüncü aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gereksinim analizi",
+        "B": "Yazılım ve danışmanlık sözleşmesinin yapılması",
+        "C": "Satın alma seçeneğine karşılık yazılım geliştirme analizi",
+        "D": "Proje ekibinin oluşturulması",
+        "E": "Danışman seçilmesi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP yazılım seçimi 6 aşamasının sırası 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "1. Proje ekibi → 2. Gereksinim analizi → 3. Satın alma vs yazılım geliştirme analizi → 4. Yazılım seçimi → 5. Danışman seçimi → 6. (Son) Yazılım ve danışmanlık sözleşmesi.",
+      "mnemonic": "Sıra Şifresi: P-G-S-Y-D-S (3. Satın alma/geliştirme, 6. Sözleşme)."
+    },
+    {
+      "id": "YBS307U-C-61",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 1,
+      "stem": "1960’lı yıllarda bilgi teknolojileri ve otomasyon sistemlerinde yaşanan gelişmeler ile ilişkilendirilen sanayi devrimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Birinci sanayi devrimi",
+        "B": "İkinci sanayi devrimi",
+        "C": "Üçüncü sanayi devrimi",
+        "D": "Dördüncü sanayi devrimi",
+        "E": "Beşinci sanayi devrimi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Üçüncü Sanayi Devrimi / Toplum 3.0 teması 3 dönemde (2022-23, 2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "1960'lı yıllardaki bilgi teknolojileri ve otomasyon gelişmeleri 3. Sanayi Devrimi (Toplum 3.0) ile eşleşir. Tuzak: Endüstri 4.0 veya Toplum 5.0 günümüz dijital çağıdır.",
+      "mnemonic": "1960 = 3. Harf 'Ü' (Üçüncü Sanayi Devrimi) ve Toplum 3.0 (İkisi de 3!)."
+    },
+    {
+      "id": "YBS307U-C-62",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 2,
+      "stem": "Organizasyonların zaman, çevre ve teknoloji baskısı karşısında değişen ve dönüşen ihtiyaçları çerçevesinde modüler olarak adapte olabilen, değişen şart ve durumlara göre ekleme veya eksiltmeler yapmak suretiyle uyarlanabilmesini içeren KKP sistemi özelliği aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İşlevselik",
+        "B": "Esneklik",
+        "C": "Entegrasyon",
+        "D": "Özeleştirme",
+        "E": "Karmaşıklık"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP Esneklik özelliği tanımı 2 dönemde (2022-23, 2024-25) kelimesi kelimesine soruldu.",
+      "trapAnalysis": "Modüler adapte olma, şartlara göre ekleme veya eksiltme yapabilme 'Esneklik'tir. Tuzak: Özelleştirme (kişiselleştirme) ile karıştırma.",
+      "mnemonic": "Ekleme-eksiltme = Lastik gibi ESNER (Esneklik)."
+    },
+    {
+      "id": "YBS307U-C-63",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 3,
+      "stem": "İşletmelerde yer alan tüm iş süreçlerini, depo ve stok takibini ve tedarik zinciri yönetimi gibi bilgi sistemlerini tek bir çatı altında toplayan ve yöneten bilgi sistemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kurumsal Kaynak Planlama Sistemi",
+        "B": "Malzeme İhtiyaç Planlama Sistemi",
+        "C": "Kapalı Çevrim Malzeme İhtiyaç Planlama Sistemi",
+        "D": "Üretim Kaynakları Planlaması Sistemi",
+        "E": "Stok Takip Yönetim Sistemi"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP'nin bütünleşik tanımı 2 dönemde (2022-23, 2024-25) birebir soruldu.",
+      "trapAnalysis": "Tüm iş süreçlerini, depo/stok takibini ve tedarik zincirini tek çatı altında toplayan sistem KKP'dir. Tuzak: MİP ve ÜKP sadece üretim/malzeme odaklıdır.",
+      "mnemonic": "Tek çatı + Tüm süreçler = KKP (Kurumsal Kaynak Planlama)."
+    },
+    {
+      "id": "YBS307U-C-64",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 4,
+      "stem": "Aşağıdakilerden hangisi KKP sistemlerinin tarihsel gelişim süreci içerisinde yer almaz?",
+      "options": {
+        "A": "Kapalı Çevrim MİP Sistemi",
+        "B": "Malzeme İhtiyaç Planlama (MİP) Sistemi",
+        "C": "Stok Takip Yönetimi İlave Edilmiş Uygulamalar",
+        "D": "Açık Çevrim MİP Sistemi",
+        "E": "Üretim Kaynakları Planlaması (ÜKP)"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP tarihsel gelişim sırası 2 dönemde (2022-23, 2025-26) birebir aynı tuzakla soruldu.",
+      "trapAnalysis": "Sıra: Stok Takip → MİP → Kapalı Çevrim MİP → ÜKP → KKP. Tuzak: Şıklara konulan 'Açık Çevrim MİP Sistemi' tarihçede hiç yoktur.",
+      "mnemonic": "Çevrim her zaman KAPALI olur ('Açık' şıkkını görünce direkt ele!)."
+    },
+    {
+      "id": "YBS307U-C-65",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 5,
+      "stem": "Aşağıdakilerden hangisi KKP sisteminin bileşenlerinden biri değildir?",
+      "options": {
+        "A": "Satış - pazarlama",
+        "B": "Operasyon yönetimi - lojistik",
+        "C": "İnsan kaynakları",
+        "D": "Mali işler",
+        "E": "Kültür"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "KKP bileşenleri (özellikle İnsan Kaynakları) 3 dönemde (2022-23, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Bordro, harcırah, zaman yönetimi, personel planlama ve eğitim 'İnsan Kaynakları' bileşenidir. Tuzak: 'Kültür' KKP'nin temel bileşenlerinden değildir.",
+      "mnemonic": "İnsan varsa Eğitim + Bordro + Harcırah vardır; Kültür kurum özelliği olup KKP modülü değildir."
+    },
+    {
+      "id": "YBS307U-C-66",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 6,
+      "stem": "R/3 yazılımı aşağıdaki işletmelerden hangisi tarafından geliştirilmiştir?",
+      "options": {
+        "A": "Oracle",
+        "B": "Microsoft",
+        "C": "SAP",
+        "D": "IBM",
+        "E": "Sage"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SAP R/3 hem Ünite 2'de (2022-23, 2024-25: Geliştiren firma) hem Ünite 3'te (2023-24, 2025-26: 1992 yılı) toplam 4 dönemde soruldu!",
+      "trapAnalysis": "R/3 yazılımını Alman SAP firması 1992 yılında geliştirmiştir. Tuzak: Oracle, IBM veya 1972 (kuruluş yılı) ile karıştırma.",
+      "mnemonic": "SAP R/3 = SAP firması + 1992 (R/3 üçüncü harf gibi düşün, 92!)."
+    },
+    {
+      "id": "YBS307U-C-67",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 7,
+      "stem": "I. Etkileşim II. Veritabanı III.İletişim Yukarıdakilerden hangisi/hangileri KKP sisteminin mantıksal mimarisinin ögeleri arasında yer alır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "KKP mantıksal mimarisinin 3 ögesi 2 dönemde (2022-23, 2023-24) soruldu.",
+      "trapAnalysis": "Mantıksal mimari: Etkileşim, Veritabanı ögesi ve İş mantığı. Tuzak: 'İletişim' veya 'Mali muhasebe' mantıksal mimari ögesi değildir.",
+      "mnemonic": "Mantıksal Mimari = EVİ (Etkileşim – Veritabanı – İş mantığı). İletişim yok, Etkileşim var!"
+    },
+    {
+      "id": "YBS307U-C-68",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 8,
+      "stem": "Aşağıdakilerden hangisi üç katmanlı uygulamaların, geleneksel istemci/sunucu uygulamalarına göre sahip olduğu avantajlardan biri değildir?",
+      "options": {
+        "A": "Ölçeklenebilirlik",
+        "B": "Karmaşıklık",
+        "C": "Güvenilirlik",
+        "D": "Sürdürülebilirlik",
+        "E": "Esneklik"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "3 katmanlı mimarinin avantajları arasında olmayan özellik 3 dönemde (2022-23, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Ölçeklenebilirlik, Güvenilirlik, Esneklik, Sürdürülebilirlik, Tekrar Kullanılabilirlik ve Güvenlik avantajdır; Karmaşıklık ve Maliyet dezavantajdır.",
+      "mnemonic": "3 Katman = 6 Güzel Şey + 2 Zor Şey (KARMAŞIKLIK & Maliyet)."
+    },
+    {
+      "id": "YBS307U-C-69",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 9,
+      "stem": "Belirli bir konuda dizgeli biçimde düzenlenmiş ve bilgisayar ortamında korunan verilere ne ad verilir?",
+      "options": {
+        "A": "İstemci sunucu modeli",
+        "B": "Veri mühendisliği",
+        "C": "Yazılım mimarisi",
+        "D": "Bilgi işlem teknolojileri",
+        "E": "Veri tabanı"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Veri tabanı tanımı 2 dönemde (2022-23, 2025-26) birebir soruldu.",
+      "trapAnalysis": "Belirli bir konuda dizgeli biçimde düzenlenip bilgisayar ortamında korunan veriler = Veri tabanı.",
+      "mnemonic": "Dizgeli + Korunan veri = Veri tabanı."
+    },
+    {
+      "id": "YBS307U-C-70",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 10,
+      "stem": "Bilgi işlem düzenlerinde gelen bir iş isteğini yerine getirmekle yükümlü ya da bu rolü protokol gereği benimseyen bilgisayar birimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "KKP",
+        "B": "TCP/IP",
+        "C": "MİP",
+        "D": "Sunucu",
+        "E": "İstemci"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Sunucu tanımı 2 dönemde (2022-23, 2024-25) kelimesi kelimesine soruldu.",
+      "trapAnalysis": "İsteği gönderen 'İstemci', gelen iş isteğini yerine getiren birim 'Sunucu'dur.",
+      "mnemonic": "İsteyen = İstemci, Sunan/Yerine getiren = Sunucu."
+    },
+    {
+      "id": "YBS307U-C-71",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 11,
+      "stem": "Aşağıdakilerden hangisi Mikro ERP modüllerinden 9000 serisini diğer serilerden ayıran özelliklerden biridir?",
+      "options": {
+        "A": "Hizmet ve Masraf Yönetimi",
+        "B": "Stok Yönetimi",
+        "C": "Satış Yönetimi",
+        "D": "Satın Alma Yönetimi",
+        "E": "Sınırsız Kullanıcı (Lisans Karşılığı)"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Mikro ERP serileri 3 dönemde (2022-23, 2024-25, 2025-26) farklı açılardan soruldu!",
+      "trapAnalysis": "Ekonomik Seri = 5 kullanıcı sınırlı; Standart ERP = orta; 9000 Serisi = Lisans karşılığı sınırsız kullanıcı ve içinde Üretim Mrp2 vardır (Üretim Mrp1 YOKTUR!).",
+      "mnemonic": "Mikro Ekonomik = 5 kişi (cep dostu); Mikro 9000 = Sınırsız + Mrp2 (Mrp1 değil!)."
+    },
+    {
+      "id": "YBS307U-C-72",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 12,
+      "stem": "Aşağıdakilerden hangisi V-Era'nın temel ERP modülleri arasında yer alır?",
+      "options": {
+        "A": "Stok yönetimi",
+        "B": "Danışmanlık",
+        "C": "Ağır sanayi",
+        "D": "Lojistik",
+        "E": "Reklamcılık"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Yerli ERP yazılımlarının temel modülleri (V-Era ve Atiker) 3 dönemde (2022-23, 2023-24, 2025-26) soruldu!",
+      "trapAnalysis": "V-Era (Teknosol) ve Atiker Sistem Entegratörü temel modüllerinde 'Stok yönetimi' bulunur. Tuzak: Danışmanlık, Ağır sanayi, Reklamcılık modül değil sektördür.",
+      "mnemonic": "Her işletmenin temel kalbi = STOK YÖNETİMİ (Sektör isimlerini ele!)."
+    },
+    {
+      "id": "YBS307U-C-73",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 13,
+      "stem": "Aşağıdakilerden hangisi Logo'nun mikro işletmeler için sunduğu KKP çözümleri arasında yer alır?",
+      "options": {
+        "A": "Logo Go Wings",
+        "B": "Logo Start 3",
+        "C": "Logo Tiger 3",
+        "D": "Logo Netsis Wings",
+        "E": "Logo Go 3"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Logo KKP çözümlerinin işletme ölçeği ayrımı 2 dönemde (2022-23, 2023-24) soruldu.",
+      "trapAnalysis": "Logo Tiger 3, J-Platform, Tiger Wings Enterprise, Netsis 3 büyük ölçek içindir; 'Logo Start 3' ise mikro işletmeler içindir.",
+      "mnemonic": "Logo START 3 → Adı üstünde küçük başlangıç (Mikro işletme!)."
+    },
+    {
+      "id": "YBS307U-C-74",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 14,
+      "stem": "I. Bulut KKP II. Servis için yazılım (SaaS) KKP III. Şirket içi KKP IV. Şirket dışı KKP Yukarıdakilerden hangileri KKP türleri arasında yer almaktadır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP türleri (Şirket içi, Bulut, SaaS) 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Piyasadaki 3 KKP türü: Şirket içi KKP, Bulut KKP, SaaS KKP. Tuzak: 'Şirket dışı KKP' veya 'Laas KKP' uydurma seçeneklerdir!",
+      "mnemonic": "KKP Türleri = Şİ-BU-SA (Şirket içi, Bulut, SaaS). 'Şirket dışı' görünce direkt ele!"
+    },
+    {
+      "id": "YBS307U-C-75",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 15,
+      "stem": "Aşağıdakilerden hangisi KKP yazılımlarından biri değildir?",
+      "options": {
+        "A": "WHZ ERP",
+        "B": "IFS KKP",
+        "C": "Oracle Fusion Bulut ERP",
+        "D": "abA.Ş. ERP",
+        "E": "Workcube ERP"
+      },
+      "answer": "A",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Yerli/yabancı KKP yazılımları bilgisi 2022-23 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "IFS, Oracle Fusion Bulut, abA.Ş., Workcube gerçek KKP yazılımlarıdır; 'WHZ ERP' uydurma bir seçenektir.",
+      "mnemonic": "WHZ ERP diye bir yazılım ünitede geçmez."
+    },
+    {
+      "id": "YBS307U-C-76",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 16,
+      "stem": "KKP sistemlerinin yazılım seçimi sürecinin son aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Proje ekibinin oluşturulması",
+        "B": "Yazılım ve danışmanlık sözleşmesinin yapılması",
+        "C": "Yazılımın seçimi",
+        "D": "Danışman seçilmesi",
+        "E": "Satın alma seçeneğine karşılık yazılım geliştirme analizi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "KKP yazılım seçimi 6 aşamasının sırası 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "1. Proje ekibi → 2. Gereksinim analizi → 3. Satın alma vs yazılım geliştirme analizi → 4. Yazılım seçimi → 5. Danışman seçimi → 6. (Son) Yazılım ve danışmanlık sözleşmesi.",
+      "mnemonic": "Sıra Şifresi: P-G-S-Y-D-S (3. Satın alma/geliştirme, 6. Sözleşme)."
+    },
+    {
+      "id": "YBS307U-C-77",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 17,
+      "stem": "KKP sistemi satın almayı veya uygulamayı planlarken işletmelerin genellikle ilk endişe duydukları seçim kriteri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Maliyet",
+        "B": "Personel",
+        "C": "Süre",
+        "D": "Pazarlama",
+        "E": "Sözleşme"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "8 Seçim Kriteri ve özellikle Maliyet faktörü 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "8 seçim kriteri vardır (Fonksiyonellik, Maliyet, Destek, Vizyon, Tedarikçi güvenilirliği, Uyumluluk, Özelleştirme, Örgüt yapısına uyum). İlk endişe 'Maliyet'tir ve bakım/eğitim/destek/güncelleştirme Maliyet kapsamındadır.",
+      "mnemonic": "İlk endişe = CEBİMİZ (Maliyet). Toplam 8 kriter ('MALİYETİ' 8 harf!)."
+    },
+    {
+      "id": "YBS307U-C-78",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 18,
+      "stem": "Aşağıdakilerden hangisi 2022 yılına ait verilere göre KKP sistemleri tedarikçi sıralamasında ilk ona giren yazılımlardan biri değildir?",
+      "options": {
+        "A": "Oracle Netsuite",
+        "B": "Sage X3",
+        "C": "Odoo",
+        "D": "Microsoft D365",
+        "E": "Syspro"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "2022 Top 10 KKP tedarikçisi listesi 2 dönemde (2022-23, 2024-25) soruldu.",
+      "trapAnalysis": "SAP S/4HANA, Oracle NetSuite, Microsoft D365, Sage X3, Odoo ilk 10'dadır. Tuzak: 'Syspro' ve 'Striven' Top 10 listesinde yer almaz.",
+      "mnemonic": "S ile başlayanlardan sadece SAP ve Sage X3 Top 10'dadır (Syspro & Striven YOK!)."
+    },
+    {
+      "id": "YBS307U-C-79",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 19,
+      "stem": "KKP sisteminin seçim kriterleri kaç faktörden oluşmaktadır?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "8 Seçim Kriteri ve özellikle Maliyet faktörü 4 dönemin tamamında (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "8 seçim kriteri vardır (Fonksiyonellik, Maliyet, Destek, Vizyon, Tedarikçi güvenilirliği, Uyumluluk, Özelleştirme, Örgüt yapısına uyum). İlk endişe 'Maliyet'tir ve bakım/eğitim/destek/güncelleştirme Maliyet kapsamındadır.",
+      "mnemonic": "İlk endişe = CEBİMİZ (Maliyet). Toplam 8 kriter ('MALİYETİ' 8 harf!)."
+    },
+    {
+      "id": "YBS307U-C-80",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 20,
+      "stem": "I. Danışman girişimin seçilmesi II. Satıcıların araştırılması III. Bilgi istek formunun geliştirilmesi IV. Satıcı sunumlarının değerlendirilmesi Yukarıdakilerden hangileri KKP sistemlerinde doğru yazılımın seçiminde işletmenin yerine getirmesi gereken aşamalardandır?",
+      "options": {
+        "A": "I ve II",
+        "B": "III ve IV",
+        "C": "I, II ve III",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "4. Aşama (Doğru Yazılım Seçimi) alt adımları 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Alt adımlar: Satıcı araştırması, RFI, Satıcı listesi, Puanlama kartı, RFP, Satıcı sunum değerlendirme. Tuzak: 'Stok devir hızı', 'Gantt şeması' ve 'Danışman seçimi' burada yoktur.",
+      "mnemonic": "Yazılım seçiminde satıcı + form (RFI/RFP) + puan + sunum vardır; Gantt veya stok devir hızı yoktur!"
+    }
+  ],
+  "kodlamaSorular": [
+    {
+      "id": "K307-1",
+      "unit": 1,
+      "stem": "MİP sistemine eklenerek ÜKP (MRP II) sistemini oluşturan 3 temel ek işlev hangi şifreyle (SÜK) hatırlanır?",
+      "options": {
+        "A": "Satın alma, Üretim yeri kontrol, Kapasite planlama",
+        "B": "Stok sayımı, Üretim analizi, Kalite kontrol",
+        "C": "Satış, Ücret bordrosu, Kâr planlama",
+        "D": "Süreç yönetimi, Üst yönetim desteği, Kaynak dağıtımı",
+        "E": "Sipariş takibi, Ürün reçetesi, Kargo planlama"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 1 · 2023-24 ve 2025-26 sınavlarında test edildi.",
+      "trapAnalysis": "Bulut kullanım işlevi 1980'lerde yoktu; şıklarda sık tuzak olarak verilir.",
+      "mnemonic": "SÜK = Satın alma + Üretim yeri kontrol + Kapasite planlama."
+    },
+    {
+      "id": "K307-2",
+      "unit": 1,
+      "stem": "KKP sistemlerinin tarihsel gelişim sürecinde şıklara tuzak olarak konulan ve gerçekte YER ALMAYAN aşama hangisidir?",
+      "options": {
+        "A": "Stok Takip Yönetimi İlave Edilmiş Uygulamalar",
+        "B": "Malzeme İhtiyaç Planlama (MİP)",
+        "C": "Kapalı Çevrim MİP Sistemi",
+        "D": "Açık Çevrim MİP Sistemi",
+        "E": "Üretim Kaynakları Planlaması (ÜKP)"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 1 · 2022-23 ve 2025-26 sınavlarında birebir soruldu.",
+      "trapAnalysis": "Kapalı Çevrim MİP vardır ama 'Açık Çevrim MİP' tamamen uydurma şıktır.",
+      "mnemonic": "Çevrim her zaman KAPALI olur; 'Açık' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "K307-3",
+      "unit": 1,
+      "stem": "KKP'nin faydaları sınıflandırıldığında 'Karar alımlarında artan hız ve doğruluk' hangi fayda grubuna girer?",
+      "options": {
+        "A": "Operasyonel fayda",
+        "B": "Yönetsel fayda",
+        "C": "Stratejik fayda",
+        "D": "Teknik fayda",
+        "E": "Bilişim altyapısı faydası"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · 3 dönemde de (2023-24, 2024-25, 2025-26) fayda sınıflandırması soruldu.",
+      "trapAnalysis": "Maliyet/döngü zamanı düşüşü Operasyonel; ürün farklılaşması/inovasyon Stratejiktir.",
+      "mnemonic": "Yönetici karar alır → Karar hızı ve doğruluğu = Yönetsel fayda."
+    },
+    {
+      "id": "K307-4",
+      "unit": 1,
+      "stem": "1960'lı yıllardaki bilgi teknolojileri ve otomasyon gelişmeleri hangi sanayi devrimi ve toplum kavramıyla eşleşir?",
+      "options": {
+        "A": "İkinci Sanayi Devrimi / Toplum 2.0",
+        "B": "Üçüncü Sanayi Devrimi / Toplum 3.0",
+        "C": "Dördüncü Sanayi Devrimi / Toplum 4.0",
+        "D": "Beşinci Sanayi Devrimi / Toplum 5.0",
+        "E": "Birinci Sanayi Devrimi / Toplum 1.0"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · 3 dönemde soruldu.",
+      "trapAnalysis": "Endüstri 4.0 ve Toplum 5.0 günümüz dijital teknolojileridir, 1960'lar değildir.",
+      "mnemonic": "1960'lar = Üçüncü (3.) Sanayi Devrimi = Toplum 3.0 (Sanayi Toplumu)."
+    },
+    {
+      "id": "K307-5",
+      "unit": 1,
+      "stem": "Haddara (2018) tarafından sıralanan KKP sakıncaları 4 ana başlıkta toplanır. Aşağıdakilerden hangisi bu 4 başlıktan biri DEĞİLDİR?",
+      "options": {
+        "A": "Uygulama ve maliyet sakıncaları",
+        "B": "İşlevsellik sakıncaları",
+        "C": "Teknik donanım sakıncaları",
+        "D": "Kullanım ile ilgili sakıncalar",
+        "E": "Pazarlama ve reklam sakıncaları"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 1 · Ders notu kritik tahmin konusu.",
+      "trapAnalysis": "Sınavda 'reklam ve pazarlama' sık sık uydurma şık olarak eklenir.",
+      "mnemonic": "4 Sakınca: Uygulama/Maliyet – İşlevsellik – Teknik donanım – Kullanım."
+    },
+    {
+      "id": "K307-6",
+      "unit": 1,
+      "stem": "Organizasyonların değişen ihtiyaçlarına göre modüler olarak ekleme veya eksiltme yapılabilmesini ifade eden KKP özelliği hangisidir?",
+      "options": {
+        "A": "Entegrasyon",
+        "B": "Esneklik",
+        "C": "Geleneksellik",
+        "D": "Karmaşıklık",
+        "E": "Merkezi veri tabanı"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · 2022-23 ve 2024-25 sınavlarında soruldu.",
+      "trapAnalysis": "Özelleştirme mevcut kodu uyarlamaktır; modüler ekleme/eksiltme Esnekliktir. Geleneksellik ise hiç yoktur.",
+      "mnemonic": "Ekle-Çıkar = Lastik gibi ESNER (Esneklik)."
+    },
+    {
+      "id": "K307-7",
+      "unit": 1,
+      "stem": "KKP sistemlerinin başlıca kullanım amaçları düşünüldüğünde aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+      "options": {
+        "A": "İşletmede performans artışı sağlamak",
+        "B": "Müşteri tatmin düzeyini artırmak",
+        "C": "İşletmenin bütünleşik verilerini dağıtık hale getirmek",
+        "D": "Örgüt içi faaliyet ve iş süreçlerini bütünleştirmek",
+        "E": "Teknoloji alanında yaşanan gelişmelere adapte olmak"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 1 · 2023-24 sınavında soruldu.",
+      "trapAnalysis": "KKP dağıtık verileri ortak bir veritabanında BİRLEŞTİRİR, dağıtık hale getirmez!",
+      "mnemonic": "KKP = Tek çatı, tek veritabanı (Dağıtık hale getirmek tam tersi tuzaktır)."
+    },
+    {
+      "id": "K307-8",
+      "unit": 2,
+      "stem": "KKP Mantıksal Mimarisinin 3 ögesini özetleyen 'EVİ' şifresi hangi kavramları temsil eder?",
+      "options": {
+        "A": "Etkileşim, Veritabanı ögesi, İş mantığı",
+        "B": "Entegrasyon, Veri güvenliği, İletişim",
+        "C": "Esneklik, Veri madenciliği, İnovasyon",
+        "D": "Erişim, Verimlilik, İşlem verisi",
+        "E": "Etkileşim, Veri tabanı, İletişim"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 2 · 2022-23 ve 2023-24 sınavlarında soruldu.",
+      "trapAnalysis": "'İletişim' kelimesi Etkileşim yerine koyulan klasik AÖF çeldiricisidir.",
+      "mnemonic": "EVİ = Etkileşim + Veritabanı + İş mantığı (İletişim YOK!)."
+    },
+    {
+      "id": "K307-9",
+      "unit": 2,
+      "stem": "Çok katmanlı KKP mimarisinin 3 katmanını özetleyen 'SUV' şifresinde yer almayan kavram hangisidir?",
+      "options": {
+        "A": "Sunum katmanı",
+        "B": "Uygulama katmanı",
+        "C": "Veri katmanı",
+        "D": "Satış katmanı",
+        "E": "Web katmanı (Sunum katmanının diğer adı)"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 2 · 2023-24 sınavında soruldu.",
+      "trapAnalysis": "Sunum katmanına 'Web katmanı' da denir; ancak 'Satış katmanı' diye bir mimari katman yoktur.",
+      "mnemonic": "SUV = Sunum (Web) + Uygulama + Veri."
+    },
+    {
+      "id": "K307-10",
+      "unit": 2,
+      "stem": "Üç katmanlı uygulamaların geleneksel istemci/sunucu uygulamalarına göre avantajı OLMAYAN, aksine sınırlaması olan kavram hangisidir?",
+      "options": {
+        "A": "Ölçeklenebilirlik",
+        "B": "Güvenilirlik",
+        "C": "Sürdürülebilirlik",
+        "D": "Karmaşıklık",
+        "E": "Esneklik"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 2 · 3 dönem üst üste (2022-23, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "6 avantaj arasında sadece Maliyet ve Karmaşıklık dezavantajdır.",
+      "mnemonic": "3 katlı bina = 6 avantaj ama yapımı KARMAŞIK ve MALİYETLİ."
+    },
+    {
+      "id": "K307-11",
+      "unit": 2,
+      "stem": "KKP veri sınıfları tablosuna göre 'müşteri ve tedarikçi adresleri, ürün verileri ve genel muhasebe hesapları' hangi veri sınıfındadır?",
+      "options": {
+        "A": "Konfigürasyon verisi (Sistem parametre)",
+        "B": "Ana veri",
+        "C": "İşlem verisi",
+        "D": "Geçici veri",
+        "E": "Log verisi"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 2 · Ders notu yüksek ihtimalli tahmin sorusu.",
+      "trapAnalysis": "Varsayılan dil = Konfigürasyon; Müşteri/ürün = Ana veri; Sipariş/ödeme = İşlem verisi.",
+      "mnemonic": "Dil = Parametre (hiç değişmez) | Müşteri/Ürün = Ana veri (nadiren) | Sipariş = İşlem (sürekli)."
+    },
+    {
+      "id": "K307-12",
+      "unit": 2,
+      "stem": "Fiziksel BT mimarisinde verilerin elektrik veya diğer güç kaynaklarına ihtiyaç duyulmadan saklanmasını sağlayan unsur hangisidir?",
+      "options": {
+        "A": "Geçici depolama (Dahili bellek)",
+        "B": "Merkezi işlem birimi (CPU)",
+        "C": "Kalıcı depolama",
+        "D": "Veri taşıma ağları",
+        "E": "Veri giriş cihazları"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 2 · 2025-26 sınavında soruldu.",
+      "trapAnalysis": "Geçici depolama (RAM) güç kesilince veriyi kaybeder.",
+      "mnemonic": "Elektrik gitse de KALAN = Kalıcı depolama."
+    },
+    {
+      "id": "K307-13",
+      "unit": 2,
+      "stem": "KKP bileşenlerinin katmanlı entegrasyon piramidinin en üstünde aşağıdakilerden hangisi yer alır?",
+      "options": {
+        "A": "Donanım altyapısı",
+        "B": "Veri tabanı",
+        "C": "İşletim sistemi bileşenleri",
+        "D": "Kullanıcı",
+        "E": "Reklam ve pazarlama"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 2 · 2023-24 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "Altta Donanım, ortada İşletim sistemi/VT/KKP, en tepede Kullanıcı bulunur.",
+      "mnemonic": "Piramidin zirvesinde sistemi kullanan İNSAN (Kullanıcı) vardır!"
+    },
+    {
+      "id": "K307-14",
+      "unit": 2,
+      "stem": "Bulut bilişim sıradüzeninde en üst düzeyde yer alan, kullanıcılara doğrudan internet üzerinden uygulama sunan model hangisidir?",
+      "options": {
+        "A": "Hizmet olarak altyapı (IaaS)",
+        "B": "Hizmet olarak platform (PaaS)",
+        "C": "Hizmet olarak yazılım (SaaS)",
+        "D": "Ana bilgisayar modeli",
+        "E": "İstemci/Sunucu modeli"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 2 · 2023-24 ve 2024-25 sınavlarında soruldu.",
+      "trapAnalysis": "IaaS en alt, PaaS orta, SaaS en üst düzeydir.",
+      "mnemonic": "Alttan üste: I → P → S (SaaS en tepe!)."
+    },
+    {
+      "id": "K307-15",
+      "unit": 3,
+      "stem": "'Şİ-BU-SA' kodlamasına göre piyasadaki 3 KKP türü arasında YER ALMAYAN sahte seçenek hangisidir?",
+      "options": {
+        "A": "Şirket içi KKP",
+        "B": "Bulut KKP",
+        "C": "Servis için yazılım (SaaS) KKP",
+        "D": "Şirket dışı KKP",
+        "E": "Tümü KKP türüdür"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 3 · 4 dönemin tamamında test edildi.",
+      "trapAnalysis": "'Şirket dışı KKP' veya 'Laas KKP' şıklarda sıkça tuzak olarak kullanılır.",
+      "mnemonic": "Şİ-BU-SA: Şirket içi – Bulut – SaaS. 'Şirket dışı' yok!"
+    },
+    {
+      "id": "K307-16",
+      "unit": 3,
+      "stem": "Mikro ERP'nin 'Ekonomik Seri' ve '9000 Serisi' arasındaki temel farklardan hangisi DOĞRUDUR?",
+      "options": {
+        "A": "Ekonomik Seri sınırsız kullanıcı, 9000 Serisi 5 kullanıcıdır",
+        "B": "Ekonomik Seri 5 kullanıcıyla sınırlıdır; 9000 Serisi sınırsız kullanıcı destekler ve Üretim Mrp1 içermez",
+        "C": "9000 Serisi yalnızca Üretim Mrp1 modülünü içerir",
+        "D": "Mikro ERP yalnızca büyük holdinglere özeldir",
+        "E": "Ekonomik Seri bulut dışı çalışamaz"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · 2022-23, 2024-25 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "9000 Serisinde Üretim Mrp2 vardır, 'Üretim Mrp1' yoktur!",
+      "mnemonic": "Ekonomik = 5 kişi | 9000 = Sınırsız + Mrp2 (Mrp1 YOK!)."
+    },
+    {
+      "id": "K307-17",
+      "unit": 3,
+      "stem": "Aşağıdaki ERP yazılımlarından hangisi Türk kökenli bir kurucuya sahip olmasına rağmen 1989'da Almanya'da kurulmuştur ve YERLİ değildir?",
+      "options": {
+        "A": "Logo KKP",
+        "B": "Dia ERP",
+        "C": "Canias ERP (IAS)",
+        "D": "Login ERP",
+        "E": "Model ERP"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 3 · 2024-25 sınavında yerli KKP değildir sorusu olarak soruldu.",
+      "trapAnalysis": "Yaşar Hakan Karabiber Karlsruhe/Almanya'da kurduğu için Canias ERP yabancıdır.",
+      "mnemonic": "Alman Üçlüsü: SAP (1972) – abA.Ş. (1980) – Canias/IAS (1989)."
+    },
+    {
+      "id": "K307-18",
+      "unit": 3,
+      "stem": "Logo Yazılım'ın 'büyük ölçekli işletmeler' için sunduğu çözümler arasında YER ALMAYIP 'mikro işletmeler' için geliştirilen ürünü hangisidir?",
+      "options": {
+        "A": "Logo Tiger 3",
+        "B": "Logo J-Platform",
+        "C": "Logo Tiger Wings Enterprise",
+        "D": "Logo Start 3",
+        "E": "Logo Netsis 3 Standart"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 3 · 2022-23 ve 2023-24 sınavlarında soruldu.",
+      "trapAnalysis": "Tiger/J-Platform/Netsis büyük ölçek; Logo Start 3 mikro işletmedir.",
+      "mnemonic": "Start = Başlangıç = Küçük/Mikro işletme (Logo Start 3)."
+    },
+    {
+      "id": "K307-19",
+      "unit": 3,
+      "stem": "Workcube Catalyst ERP-SD (Satış Dağıtım) çözümünde aşağıdaki modüllerden hangisi YER ALMAZ?",
+      "options": {
+        "A": "Sevkiyat ve Lojistik",
+        "B": "Promosyon ve Fatura",
+        "C": "Ürün ve stok",
+        "D": "Fiyat yönetimi",
+        "E": "Cari ve Maliyet muhasebesi"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 3 · 2023-24 ve 2024-25 sınavlarında soruldu.",
+      "trapAnalysis": "Cari ve Maliyet muhasebesi satış-dağıtım (SD) değil finans/muhasebe (FA) alanıdır.",
+      "mnemonic": "Workcube SD'de 'Cari' ve 'Maliyet muhasebesi' YOKTUR!"
+    },
+    {
+      "id": "K307-20",
+      "unit": 3,
+      "stem": "SAP R/3 yazılımının geliştirildiği yıl ve abA.Ş. ERP firmasının Almanya'da kurulduğu yıl sırasıyla hangi seçenekte doğru verilmiştir?",
+      "options": {
+        "A": "1972 – 1992",
+        "B": "1992 – 1980",
+        "C": "1980 – 1992",
+        "D": "2011 – 1989",
+        "E": "1979 – 2001"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · 2023-24 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "1972 SAP'nin kuruluş yılıdır; R/3 versiyonu 1992'dedir. abA.Ş. ise 1980 Almanya'dır.",
+      "mnemonic": "SAP R/3 = 1992 | abA.Ş. = 1980."
+    },
+    {
+      "id": "K307-21",
+      "unit": 3,
+      "stem": "Hem V-Era (Teknosol) hem de Atiker Sistem Entegratörü temel ERP modülleri sorulduğunda doğru çıkan ortak temel modül hangisidir?",
+      "options": {
+        "A": "Reklamcılık",
+        "B": "Ağır sanayi",
+        "C": "Danışmanlık",
+        "D": "Stok yönetimi",
+        "E": "Lojistik sektörü"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 3 · 3 dönemde (2022-23, 2023-24, 2025-26) soruldu.",
+      "trapAnalysis": "Danışmanlık, Ağır sanayi, Reklamcılık modül değil sektör ismidir.",
+      "mnemonic": "Sektörleri ele, temel modül = STOK YÖNETİMİ."
+    },
+    {
+      "id": "K307-22",
+      "unit": 4,
+      "stem": "'P-G-S-Y-D-S' yazılım seçimi sıralama şifresine göre 3. aşama ve 6. (son) aşama aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "3. Gereksinim analizi – 6. Danışman seçilmesi",
+        "B": "3. Satın alma seçeneğine karşılık yazılım geliştirme analizi – 6. Yazılım ve danışmanlık sözleşmesinin yapılması",
+        "C": "3. Yazılım seçimi – 6. Proje ekibinin oluşturulması",
+        "D": "3. Satıcı listesi – 6. Puanlama kartı",
+        "E": "3. Teklif talebi – 6. Gereksinim analizi"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · 4 dönemin tamamında bu sıralama soruldu.",
+      "trapAnalysis": "Seçim sürecinde önce ekip kurulur (1), sonra analiz yapılır (2), sonra yap-ya-da-al analizi gelir (3), en son sözleşme (6) imzalanır.",
+      "mnemonic": "P-G-S-Y-D-S → 3: Satın alma/Geliştirme, 6: Sözleşme."
+    },
+    {
+      "id": "K307-23",
+      "unit": 4,
+      "stem": "4. aşama olan 'Doğru Yazılımın Seçimi' alt adımları arasında YER ALMAYAN şıklar aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Satıcıların araştırılması ve RFI geliştirilmesi",
+        "B": "Satıcı listesinin oluşturulması ve Puanlama kartı",
+        "C": "RFP (Öneri istek formu) ve Satıcı sunumlarının değerlendirilmesi",
+        "D": "Gantt şemasının oluşturulması ve Stok devir hızının hesaplanması",
+        "E": "Hepsi doğru yazılım seçimi alt adımıdır"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 4 · 2022-23, 2023-24 ve 2024-25 sınavlarında soruldu.",
+      "trapAnalysis": "Danışman seçimi 5. ana aşamadır; Gantt şeması ve Stok devir hızı ise tamamen uydurma tuzaklardır.",
+      "mnemonic": "Doğru yazılım seçimi = Satıcı + RFI + Puan + RFP + Sunum (Gantt/Stok hızı YOK!)."
+    },
+    {
+      "id": "K307-24",
+      "unit": 4,
+      "stem": "RFI (Bilgi İstek Formu) ile RFP (Öneri/Talep Listesi) arasındaki farkla ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+      "options": {
+        "A": "RFI sözleşmeden sonra gönderilir, RFP en başta gönderilir",
+        "B": "RFI satıcı listesi öncesi bilgi toplamak için, RFP ise puanlama sonrası teklif almak için tedarikçilere gönderilir",
+        "C": "RFI sadece danışmana, RFP sadece müşteriye gönderilir",
+        "D": "İkisi aynı belgenin farklı kısaltmalarıdır",
+        "E": "RFP yalnızca maliyet bilgisi içerir"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · 2024-25 ve 2025-26 sınavlarında RFP soruldu.",
+      "trapAnalysis": "RFI (Information = Bilgi) önce gelir; RFP (Proposal = Teklif/Talep) puanlama kartından sonra gelir.",
+      "mnemonic": "Alfabede önce I (RFI = Bilgi), sonra P (RFP = Teklif)!"
+    },
+    {
+      "id": "K307-25",
+      "unit": 4,
+      "stem": "KKP sistemi seçim kriterleri toplam kaç faktörden oluşur ve işletmelerin ilk endişe duyduğu kriter hangisidir?",
+      "options": {
+        "A": "5 faktör – Vizyon",
+        "B": "6 faktör – Fonksiyonellik",
+        "C": "8 faktör – Maliyet",
+        "D": "9 faktör – Destek",
+        "E": "4 faktör – Özelleştirme"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 4 · 2022-23, 2023-24 ve 2024-25 sınavlarında soruldu.",
+      "trapAnalysis": "Bakım, eğitim, destek ve güncelleştirme unsurları da Maliyet kriterinin içindedir.",
+      "mnemonic": "'MALİYETİ' 8 harf → 8 faktör var ve ilk endişe Maliyet!"
+    },
+    {
+      "id": "K307-26",
+      "unit": 4,
+      "stem": "En kullanışlı KKP yazılımında olması gereken özellikler arasında YER ALMAYAN çeldirici özellik hangisidir?",
+      "options": {
+        "A": "Fiyat-performans dengesini iyi kurması",
+        "B": "Katı bir yazılım diline sahip olması",
+        "C": "Geniş bir iş ortağına sahip olması",
+        "D": "Yerel destek vermesi",
+        "E": "Teknik altyapısının güçlü olması"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · 2023-24 ve 2025-26 sınavlarında birebir soruldu.",
+      "trapAnalysis": "İyi KKP esnek ve özelleştirilebilir olmalıdır; katı yazılım dili olumsuzdur.",
+      "mnemonic": "KKP asla 'Katı' olmaz!"
+    },
+    {
+      "id": "K307-27",
+      "unit": 4,
+      "stem": "2022 yılı Top 10 KKP yazılım tedarikçisi listesinde YER ALMAYAN iki firma hangi seçenekte verilmiştir?",
+      "options": {
+        "A": "SAP S/4HANA ve Oracle NetSuite",
+        "B": "Microsoft D365 ve Sage X3",
+        "C": "Syspro ve Striven",
+        "D": "Odoo ve SAP S/4HANA",
+        "E": "Oracle NetSuite ve Sage X3"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 4 · 2022-23 (Syspro) ve 2024-25 (Striven) sınavlarında soruldu.",
+      "trapAnalysis": "İkisi de S harfiyle başladığı için SAP ve Sage X3 ile karıştırılır.",
+      "mnemonic": "S'lerden sadece SAP ve Sage Top 10'da; Syspro ve Striven YOK!"
+    },
+    {
+      "id": "K307-28",
+      "unit": 4,
+      "stem": "KKP yazılım ve danışmanlık sözleşmesinde yer alması gerekmeyen, sınavlarda tuzak olarak verilen madde hangisidir?",
+      "options": {
+        "A": "KKP sisteminin nasıl uygulanacağı",
+        "B": "Uygulama ve eğitim süresi",
+        "C": "Danışmanlık maliyeti",
+        "D": "Bakım ve onarım ücreti",
+        "E": "Akreditasyon"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 4 · 2023-24 sınavında soruldu.",
+      "trapAnalysis": "Sözleşme işin nasıl yapılacağını, süresini ve maliyetini düzenler; akreditasyon bunun dışındadır.",
+      "mnemonic": "Sözleşme = Yöntem + Süre + Maliyet (Akreditasyon YOK!)."
+    }
+  ]
+}

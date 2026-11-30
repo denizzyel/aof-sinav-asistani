@@ -1,0 +1,2477 @@
+{
+  "code": "YBS305U",
+  "name": "Sistem Analizi ve Tasarımı",
+  "shortName": "Sistem Analizi",
+  "units": [
+    {
+      "id": 1,
+      "title": "Ünite 1: Sistem Analizi ve Tasarımına Giriş"
+    },
+    {
+      "id": 2,
+      "title": "Ünite 2: Bilgi Sistemlerinin Geliştirilmesi"
+    },
+    {
+      "id": 3,
+      "title": "Ünite 3: Proje Yönetimi"
+    },
+    {
+      "id": 4,
+      "title": "Ünite 4: Sistem Gereksinimlerinin Belirlenmesi"
+    }
+  ],
+  "noteHtml": "notlar/YBS305U_Vize_Ders_Notu_ve_Tahmin_Ozeti.html",
+  "notePdf": "notlar/YBS305U_Vize_Ders_Notu_ve_Tahmin_Ozeti.pdf",
+  "cikmisSorular": [
+    {
+      "id": "YBS305U-C-1",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 1,
+      "stem": "Bir grubun verilen problemi çözmesine yardımcı olmak üzere geliştirilen ve problem çözümünde oylama, anket, beyin fırtınası ve senaryo geliştirme gibi yöntemlerin kullanıldığı bilgi sistemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yönetim Bilgi Sistemleri",
+        "B": "Grup Karar Destek Sistemleri",
+        "C": "Uzman Sistemler",
+        "D": "Karar Destek Sistemleri",
+        "E": "Ofis Otomasyon Sistemleri"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemlerinin sınıflandırılması (GKDS, YBS, KİS) 4 dönemde (2022, 2024-25 [2 kez], 2025-26 öncesi) soruldu!",
+      "trapAnalysis": "Oylama/anket/beyin fırtınası = Grup Karar Destek Sistemi (GKDS); işlem verilerinden yöneticilere rapor = Yönetim Bilgi Sistemi (YBS); muhasebe/envanter kaydı = Kayıt İşleme Sistemi (KİS).",
+      "mnemonic": "Oylama/Grup = GKDS | Yönetici Raporu = YBS | Muhasebe/Sipariş Kaydı = KİS."
+    },
+    {
+      "id": "YBS305U-C-2",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 2,
+      "stem": "Yeniden kullanılabilen ve web tabanlı programlar veya başka internet programları tarafından çağrılabilen program parçalarına ne ad verilir?",
+      "options": {
+        "A": "JSON",
+        "B": "Portal",
+        "C": "Web servis",
+        "D": "XML",
+        "E": "Extranet"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web Servis tanımı 3 dönemde (2022-23, 2023-24, 2024-25) birebir soruldu!",
+      "trapAnalysis": "Yeniden kullanılabilen ve web/internet programlarınca çağrılabilen program parçaları = Web servis. Tuzak: JSON, XML, Portal veya Extranet değildir.",
+      "mnemonic": "Web'den çağrılan program parçası = Web Servis."
+    },
+    {
+      "id": "YBS305U-C-3",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 3,
+      "stem": "Proje ekibinin kurulum ve dağıtım için çalışan fonksiyonel bir sistem ortaya koyduğu SGYD fazı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tasarım",
+        "B": "Gerçekleştirme ve Test",
+        "C": "Kurulum ve Dağıtım",
+        "D": "Kapsam ve Planlama",
+        "E": "Gereksinim Analizi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SGYD fazları ve Operasyon/Bakım amacı 4 dönemde (2021-22, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "İlk faz: Kapsam ve Planlama; Gereksinim analizi çıktısı: Alternatif çözüm önerisi; Fonksiyonel sistem kurulum/dağıtım öncesi: Gerçekleştirme ve Test; Bakım amacı: Hata düzeltmek ve kapasiteyi iyileştirmek.",
+      "mnemonic": "KaGeTa - GeKuO: Kapsam → Gereksinim (Çözüm önerisi) → Tasarım → Gerçekleştirme/Test → Kurulum → Operasyon/Bakım."
+    },
+    {
+      "id": "YBS305U-C-4",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 4,
+      "stem": "Bilgi sisteminde kullanılacak özel teknolojiler konusunda uzmanlığa sahip kişilere ne ad verilir?",
+      "options": {
+        "A": "Ağ mimarları",
+        "B": "Web mimarları",
+        "C": "Güvenlik uzmanları",
+        "D": "Veritabanı yöneticileri",
+        "E": "Teknolojik uzmanlar"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemi paydaşları (Ağ mimarı, Veritabanı yöneticisi, Teknolojik uzman, Sistem sahipleri, Büro/servis çalışanları) 4 dönemde soruldu!",
+      "trapAnalysis": "Mimar/Uzman/VT yöneticisi = Tasarımcı; Maliyet ve yarar = Sistem sahibi; Sipariş/fatura giren dahili kullanıcı = Büro ve servis çalışanları.",
+      "mnemonic": "Mimar/Uzman = Tasarımcı | Programcı/Yönetici = Kurucu | Para/Yarar = Sahip."
+    },
+    {
+      "id": "YBS305U-C-5",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 5,
+      "stem": "İlk uygulamanın oluşturularak kullanıcı görüşüne başvurulması ve istenilen son sistem geliştirilinceye kadar birçok sürüm oluşturulması fikrine dayanan bilgi sistemi geliştirme modeli aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bileşen Tabanlı Geliştirme Modeli",
+        "B": "Spiral Model",
+        "C": "Doğrusal Ardışık Model",
+        "D": "Artımlı Model",
+        "E": "Prototip Model"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Artımlı Model tanımı 2 dönemde (2023-24, 2024-25) kelimesi kelimesine soruldu.",
+      "trapAnalysis": "İlk uygulamanın oluşturularak kullanıcı görüşüne başvurulması ve son sistem geliştirilinceye kadar birçok sürüm oluşturulması = Artımlı Model.",
+      "mnemonic": "Birçok ara sürüm artarak eklenir = Artımlı Model."
+    },
+    {
+      "id": "YBS305U-C-6",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 6,
+      "stem": "İşletmenin ürünlerini ve hizmetlerini satın alan diğer tüm işletmeler ve kişilere ne ad verilir?",
+      "options": {
+        "A": "Taşeronlar",
+        "B": "Büro ve servis çalışanları",
+        "C": "Tedarikçiler",
+        "D": "Müşteriler",
+        "E": "Çalışanlar"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemi paydaşları (Ağ mimarı, Veritabanı yöneticisi, Teknolojik uzman, Sistem sahipleri, Büro/servis çalışanları) 4 dönemde soruldu!",
+      "trapAnalysis": "Mimar/Uzman/VT yöneticisi = Tasarımcı; Maliyet ve yarar = Sistem sahibi; Sipariş/fatura giren dahili kullanıcı = Büro ve servis çalışanları.",
+      "mnemonic": "Mimar/Uzman = Tasarımcı | Programcı/Yönetici = Kurucu | Para/Yarar = Sahip."
+    },
+    {
+      "id": "YBS305U-C-7",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 7,
+      "stem": "Bilgi sisteminin birden fazla tekrar ile geliştirilerek daha iyi hâle getirilmesi hedefleyen yönteme ne ad verilir?",
+      "options": {
+        "A": "Modüler geliştirme",
+        "B": "Gömülü geliştirme",
+        "C": "Öncelikli geliştirme",
+        "D": "Ayrıcalıklı geliştirme",
+        "E": "İteratif geliştirme"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem geliştirme modeli tanımı ve türleri 3 dönemde (2021-22, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Faaliyetler, teknikler, çıktılar ve otomatik araçları içeren = Sistem geliştirme modeli; Tekrar ile iyileştirme = İteratif geliştirme. Tuzak: 'Matematik Model' diye bir sistem geliştirme modeli yoktur.",
+      "mnemonic": "6 Model var; 'Matematik Model' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "YBS305U-C-8",
+      "unit": 1,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 8,
+      "stem": "İşletim sistemi düzeyinde yazılımlar ve hizmetler geliştiren, uygulama programcılarının kullanımına sunulan yeniden kullanılabilir yazılım bileşenlerini geliştiren kişilere ne ad verilir?",
+      "options": {
+        "A": "Sistem programcıları",
+        "B": "Yazılım birleştiricileri",
+        "C": "Veritabanı programcıları",
+        "D": "Ağ yöneticileri",
+        "E": "Güvenlik yöneticileri"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem Programcıları tanımı 3 dönemde (2023-24, 2024-25, 2025-26) üst üste soruldu!",
+      "trapAnalysis": "İşletim sistemi düzeyinde yazılım ve yeniden kullanılabilir bileşen geliştiren uzmanlar 'Sistem programcıları'dır. Tuzak: Uygulama veya Veritabanı programcısı ile karıştırma.",
+      "mnemonic": "İşletim sistemi (Sistem) + Program geliştiren = SİSTEM PROGRAMCISI."
+    },
+    {
+      "id": "YBS305U-C-9",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 9,
+      "stem": "Aşağıdakilerden hangisi Spiral Model'in bölümlerinden biri değildir?",
+      "options": {
+        "A": "Planlama",
+        "B": "Mühendislik",
+        "C": "Scrum",
+        "D": "Müşteri iletişimi",
+        "E": "Risk analizi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Spiral Model (bölümleri, Planlama bölümü ve evrimsel tanımı) 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Prototipin iteratif yapısını doğrusal ardışık modelle kontrol eden evrimsel model = Spiral Model. 6 Bölümü (3M+PRG): Müşteri iletişimi, Mühendislik, Müşteri değerlendirmesi + Planlama, Risk, Gerçekleştirme. Tuzak: 'Scrum' Spiral bölümünden değildir!",
+      "mnemonic": "Spiral = 3M + PRG (Scrum Spiral'de değil Çevik modeldedir!)."
+    },
+    {
+      "id": "YBS305U-C-10",
+      "unit": 2,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 10,
+      "stem": "Aşağıdakilerden hangisi sistem geliştirme modelindeki fazların yönetilip, belgelenmesi ve çıktıların yönetilmesi için kullanılır?",
+      "options": {
+        "A": "Süreç yönetim araçları",
+        "B": "Arayüz oluşturma araçları",
+        "C": "Yardım yazarlığı araçları",
+        "D": "Tasarım ve program üretici araçları",
+        "E": "Yazılım ayarlama araçları"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem geliştirme modeli tanımı ve türleri 3 dönemde (2021-22, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Faaliyetler, teknikler, çıktılar ve otomatik araçları içeren = Sistem geliştirme modeli; Tekrar ile iyileştirme = İteratif geliştirme. Tuzak: 'Matematik Model' diye bir sistem geliştirme modeli yoktur.",
+      "mnemonic": "6 Model var; 'Matematik Model' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "YBS305U-C-11",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 11,
+      "stem": "Aşağıdakilerden hangisi proje yaşam çevrimi faaliyetlerinden biri değildir?",
+      "options": {
+        "A": "Operasyon ve bakım",
+        "B": "Çizelgeleme",
+        "C": "Kapsam tanımlama",
+        "D": "Planlama",
+        "E": "Tahminleme"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Organize etme, kaynak atama ve Ekip Olgunlaşması 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Ekibin görevlerini belirleyip anladığından emin olma = Organize etme (Atanan 5 kaynak: İnsan, Hizmetler, Tesis, Malzeme, Para — Görevler kaynak değildir!). Ekip Olgunlaşması (BEN U): Biçimlendirme, Etkileşim, Norm oluşturma, Uygulama ('Geliştirme' YOK!). Operasyon ve bakım ise SGYD fazıdır, proje yaşam çevrimi faaliyeti değildir.",
+      "mnemonic": "Ekip görevleri = Organize etme | Ekip Olgunlaşması = BEN U (Geliştirme YOK!)."
+    },
+    {
+      "id": "YBS305U-C-12",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 12,
+      "stem": "Sistemin en az kayıp vererek çıktı üretebilme kabiliyeti aşağıdaki sistem gereksinimlerinden hangisini ifade eder?",
+      "options": {
+        "A": "Performans",
+        "B": "Bilgi",
+        "C": "Ekonomi",
+        "D": "Etkinlik",
+        "E": "Servis"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Etkinlik gereksinimi 3 dönemde (2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Sistemin en az kayıp vererek çıktı üretebilme kabiliyeti = Etkinlik gereksinimi.",
+      "mnemonic": "En az kayıp = En ETKİN sistem (Etkinlik)."
+    },
+    {
+      "id": "YBS305U-C-13",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 13,
+      "stem": "Proje görevlerini grafik çubukları ile bir takvim üzerinde göstermek için kullanılan araç aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "CPM",
+        "B": "GERT",
+        "C": "T-SQL",
+        "D": "PERT şeması",
+        "E": "Gantt şeması"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-14",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 14,
+      "stem": "Aşağıdakilerden hangisi ekip olgunlaşmasının aşamalarından biri değildir?",
+      "options": {
+        "A": "Biçimlendirme",
+        "B": "Geliştirme",
+        "C": "Uygulama",
+        "D": "Etkileşim",
+        "E": "Norm oluşturma"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Organize etme, kaynak atama ve Ekip Olgunlaşması 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Ekibin görevlerini belirleyip anladığından emin olma = Organize etme (Atanan 5 kaynak: İnsan, Hizmetler, Tesis, Malzeme, Para — Görevler kaynak değildir!). Ekip Olgunlaşması (BEN U): Biçimlendirme, Etkileşim, Norm oluşturma, Uygulama ('Geliştirme' YOK!). Operasyon ve bakım ise SGYD fazıdır, proje yaşam çevrimi faaliyeti değildir.",
+      "mnemonic": "Ekip görevleri = Organize etme | Ekip Olgunlaşması = BEN U (Geliştirme YOK!)."
+    },
+    {
+      "id": "YBS305U-C-15",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 15,
+      "stem": "Aşağıdakilerden hangisi anketlerin avantajlarından biridir?",
+      "options": {
+        "A": "Anketler genelde esnek değildir.",
+        "B": "Cevap veren kişi sayısı genelde düşüktür.",
+        "C": "Bir kişinin tüm sorulara cevap vermesi garanti edilemez.",
+        "D": "İyi anket hazırlamak zordur.",
+        "E": "Göreceli ucuz olarak çok sayıda kişiden veri toplanabilir."
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Anket avantaj/dezavantajları ve Derecelendirme soruları 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Avantaj: Göreceli ucuz çok kişiden veri toplama, hızlı cevaplanma, gizli kimlik, kolay tablo. Dezavantaj: Cevap veren sayısı düşüktür, esnek değildir. Görüş bildirme sorusu = Derecelendirme soruları.",
+      "mnemonic": "Olumlu = Anket Avantajı (Ucuz, Hızlı) | Düşük katılım = Dezavantaj | Görüş = Derecelendirme."
+    },
+    {
+      "id": "YBS305U-C-16",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 16,
+      "stem": "Bir sistem projesi için yapılan tüm toplantıları yönlendiren, iyi iletişim kurabilen, pazarlık yapabilen ve grup çatışmalarını çözebilen ortak gereksinim planlaması katılımcısına ne ad verilir?",
+      "options": {
+        "A": "Yazıcı",
+        "B": "Yönetici",
+        "C": "Kulanıcı",
+        "D": "Kolaylaştırıcı",
+        "E": "Sponsor"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ortak Gereksinim Planlaması (JAD) katılımcıları ve Kolaylaştırıcı 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Katılımcılar: Sponsor, Kolaylaştırıcı (çatışmaları çözer ve yönetir), Kullanıcı/Yönetici, Yazıcı, BT çalışanları. Tuzak: 'Müşteri' ve 'Harici Kullanıcılar' JAD katılımcısı değildir!",
+      "mnemonic": "JAD = Süper Kolay Kullanıcı Yönetimi Yazıcıya Bağlı (Müşteri dışarıda!)."
+    },
+    {
+      "id": "YBS305U-C-17",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 17,
+      "stem": "Aşağıdakilerden hangisi ortak gereksinim planlaması tekniğinin katılımcılarından biri değildir?",
+      "options": {
+        "A": "Harici Kullanıcılar",
+        "B": "Kullanıcı ve Yöneticiler",
+        "C": "Sponsor",
+        "D": "Bilgi Teknolojileri Çalışanları",
+        "E": "Kolaylaştırıcı"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ortak Gereksinim Planlaması (JAD) katılımcıları ve Kolaylaştırıcı 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Katılımcılar: Sponsor, Kolaylaştırıcı (çatışmaları çözer ve yönetir), Kullanıcı/Yönetici, Yazıcı, BT çalışanları. Tuzak: 'Müşteri' ve 'Harici Kullanıcılar' JAD katılımcısı değildir!",
+      "mnemonic": "JAD = Süper Kolay Kullanıcı Yönetimi Yazıcıya Bağlı (Müşteri dışarıda!)."
+    },
+    {
+      "id": "YBS305U-C-18",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 18,
+      "stem": "Genel olarak kapsamı, proje tanımını, projeye genel bakışı ve bilgi sistemi paydaşları arasında uzlaşmayı içeren ve projede yapılacak olan işlerin özet bir tanımı olan belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Proje uygulama belgesi",
+        "B": "Proje tasarım belgesi",
+        "C": "Proje kapsam belgesi",
+        "D": "Proje tanımlama belgesi",
+        "E": "Proje çizelgeleme belgesi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje Kapsam Belgesi 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Kapsamı, proje tanımını, genel bakışı ve paydaş uzlaşmasını içeren ve projede yapılacak işlerin özet tanımı olan belge = Proje kapsam belgesi.",
+      "mnemonic": "Yapılacak işlerin özet tanımı = Proje Kapsam Belgesi (5/5 Banko!)."
+    },
+    {
+      "id": "YBS305U-C-19",
+      "unit": 4,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 19,
+      "stem": "Mülakatlarda kısa ve doğrudan cevap alınması beklenen sorulura ne ad verilir?",
+      "options": {
+        "A": "Açık uçlu sorular",
+        "B": "Kapalı uçlu sorular",
+        "C": "İlksel sorular",
+        "D": "Serbest sorular",
+        "E": "Çoktan seçmeli sorular"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Gerçekleri belirleme teknikleri, ilk belge ve mülakat soruları 4 dönemde soruldu!",
+      "trapAnalysis": "İlk bakılacak belge = Organizasyon şeması; İlk süreç adımı = Problemi belirleme ve analiz (teknik değildir!); Mülakatta kısa/doğrudan cevap = Kapalı uçlu; Örnek/açıklama isteyen derinleştirme = Soruşturma sorusu.",
+      "mnemonic": "İlk Belge = Organizasyon Şeması | Kısa cevap = Kapalı uçlu | Örnek/Neden = Soruşturma."
+    },
+    {
+      "id": "YBS305U-C-20",
+      "unit": 3,
+      "term": "2024-2025 Güz Ara",
+      "qNum": 20,
+      "stem": "Projedeki kilometre taşları Gantt Şemasında hangi sembol ile gösterilir?",
+      "options": {
+        "A": "Çubuk",
+        "B": "Nokta",
+        "C": "Karo",
+        "D": "Ok",
+        "E": "Çizgi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-21",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 1,
+      "stem": "İşletim sistemi düzeyinde yazılımlar ve hizmetler geliştiren, uygulama programcılarının kullanımına sunulan yeniden kullanılabilir yazılım bileşenlerini geliştiren kişilere ne ad verilir?",
+      "options": {
+        "A": "Sistem programcıları",
+        "B": "Veritabanı programcıları",
+        "C": "Ağ yöneticileri",
+        "D": "Güvenlik yöneticileri",
+        "E": "Yazılım birleştiricileri"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem Programcıları tanımı 3 dönemde (2023-24, 2024-25, 2025-26) üst üste soruldu!",
+      "trapAnalysis": "İşletim sistemi düzeyinde yazılım ve yeniden kullanılabilir bileşen geliştiren uzmanlar 'Sistem programcıları'dır. Tuzak: Uygulama veya Veritabanı programcısı ile karıştırma.",
+      "mnemonic": "İşletim sistemi (Sistem) + Program geliştiren = SİSTEM PROGRAMCISI."
+    },
+    {
+      "id": "YBS305U-C-22",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 2,
+      "stem": "Aşağıdakilerden hangisi Spiral Model'in bölümlerinden biri değildir?",
+      "options": {
+        "A": "Planlama",
+        "B": "Müşteri iletişimi",
+        "C": "Mühendislik",
+        "D": "Scrum",
+        "E": "Risk analizi"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Spiral Model (bölümleri, Planlama bölümü ve evrimsel tanımı) 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Prototipin iteratif yapısını doğrusal ardışık modelle kontrol eden evrimsel model = Spiral Model. 6 Bölümü (3M+PRG): Müşteri iletişimi, Mühendislik, Müşteri değerlendirmesi + Planlama, Risk, Gerçekleştirme. Tuzak: 'Scrum' Spiral bölümünden değildir!",
+      "mnemonic": "Spiral = 3M + PRG (Scrum Spiral'de değil Çevik modeldedir!)."
+    },
+    {
+      "id": "YBS305U-C-23",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 3,
+      "stem": "Bilgi sistemlerinde bakımın amacı nedir?",
+      "options": {
+        "A": "İşletme ihtiyaçlarını göz ardı etmek",
+        "B": "Kullanıcıların bilgisayar kullanımını zorlaştırmak",
+        "C": "Yazılım ve donanım teknolojilerini değiştirmek",
+        "D": "İş süreçlerini karmaşıklaştırmak",
+        "E": "Yazılım kapasitesini iyileştirmek ve hataları düzeltmek"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SGYD fazları ve Operasyon/Bakım amacı 4 dönemde (2021-22, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "İlk faz: Kapsam ve Planlama; Gereksinim analizi çıktısı: Alternatif çözüm önerisi; Fonksiyonel sistem kurulum/dağıtım öncesi: Gerçekleştirme ve Test; Bakım amacı: Hata düzeltmek ve kapasiteyi iyileştirmek.",
+      "mnemonic": "KaGeTa - GeKuO: Kapsam → Gereksinim (Çözüm önerisi) → Tasarım → Gerçekleştirme/Test → Kurulum → Operasyon/Bakım."
+    },
+    {
+      "id": "YBS305U-C-24",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 4,
+      "stem": "Yeniden kullanılabilen ve web tabanlı programlar veya başka internet programları tarafından çağrılabilen program parçalarına ne ad verilir?",
+      "options": {
+        "A": "XML",
+        "B": "JSON",
+        "C": "Portal",
+        "D": "Web servis",
+        "E": "Extranet"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web Servis tanımı 3 dönemde (2022-23, 2023-24, 2024-25) birebir soruldu!",
+      "trapAnalysis": "Yeniden kullanılabilen ve web/internet programlarınca çağrılabilen program parçaları = Web servis. Tuzak: JSON, XML, Portal veya Extranet değildir.",
+      "mnemonic": "Web'den çağrılan program parçası = Web Servis."
+    },
+    {
+      "id": "YBS305U-C-25",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 5,
+      "stem": "Bilgi sistemi paydaşlarından olan sistem tasarımcılarından yerel ağ, internet ve diğer ağlara bağlantıyı tasarlayan, kuran, yapılandıran ve destekleyen ağ ve haberleşme uzmanları aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Güvenlik uzmanları",
+        "B": "Web mimarları",
+        "C": "Ağ mimarları",
+        "D": "Teknolojik uzmanlar",
+        "E": "Veritabanı yöneticileri"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemi paydaşları (Ağ mimarı, Veritabanı yöneticisi, Teknolojik uzman, Sistem sahipleri, Büro/servis çalışanları) 4 dönemde soruldu!",
+      "trapAnalysis": "Mimar/Uzman/VT yöneticisi = Tasarımcı; Maliyet ve yarar = Sistem sahibi; Sipariş/fatura giren dahili kullanıcı = Büro ve servis çalışanları.",
+      "mnemonic": "Mimar/Uzman = Tasarımcı | Programcı/Yönetici = Kurucu | Para/Yarar = Sahip."
+    },
+    {
+      "id": "YBS305U-C-26",
+      "unit": 1,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 6,
+      "stem": "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen bir sürecin sonucuna ne ad verilir?",
+      "options": {
+        "A": "Bilgi",
+        "B": "Sistem",
+        "C": "Kaynak",
+        "D": "Bilgi sistemi",
+        "E": "Bileşen"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Bilgi tanımı 3 dönemde (2022-23, 2023-24, 2025-26) kelimesi kelimesine soruldu!",
+      "trapAnalysis": "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen sürecin sonucu 'Bilgi'dir. Tuzak: Bilgi sistemi veya Bileşen ile karıştırma.",
+      "mnemonic": "Veri işlenir → Sürecin sonucu = BİLGİ."
+    },
+    {
+      "id": "YBS305U-C-27",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 7,
+      "stem": "Aşağıdakilerden hangisi sistem geliştirme modelindeki fazların yönetilip, belgelenmesi ve çıktıların yönetilmesi için kullanılır?",
+      "options": {
+        "A": "Yazılım ayarlama araçları",
+        "B": "Arayüz oluşturma araçları",
+        "C": "Yardım yazarlığı araçları",
+        "D": "Tasarım ve program üretici araçları",
+        "E": "Süreç yönetim araçları"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem geliştirme modeli tanımı ve türleri 3 dönemde (2021-22, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Faaliyetler, teknikler, çıktılar ve otomatik araçları içeren = Sistem geliştirme modeli; Tekrar ile iyileştirme = İteratif geliştirme. Tuzak: 'Matematik Model' diye bir sistem geliştirme modeli yoktur.",
+      "mnemonic": "6 Model var; 'Matematik Model' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "YBS305U-C-28",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 8,
+      "stem": "Programcıların geliştirdikleri yazılımı değişik veritabanlarına, bilgisayar ağlarına hızlı bir şekilde entegre etmesini sağlayan yazılımlara ne ad verilir?",
+      "options": {
+        "A": "Test araçları",
+        "B": "Ara katman yazılımları",
+        "C": "Sürüm kontrol",
+        "D": "Programlama dilleri ve derleyiciler",
+        "E": "Arayüz oluşturma araçları"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CASE ve geliştirme araçları (özellikle Süreç yönetim araçları 3 kez) 4 dönemde soruldu!",
+      "trapAnalysis": "Fazların belgelenmesi/çıktı yönetimi = Süreç yönetim araçları; Farklı versiyonlara erişim/saklama = Sürüm kontrol; VT ve ağlara hızlı entegrasyon = Ara katman (Middleware); Grafik gösterim = Diyagram araçları; Kurallara uygunluk = Kalite yönetim araçları.",
+      "mnemonic": "Faz/Belge = Süreç | Versiyon = Sürüm kontrol | Entegrasyon = Ara katman."
+    },
+    {
+      "id": "YBS305U-C-29",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 9,
+      "stem": "İçinde veri ve bu veriler üzerinde işlem yapacak olan metotları bulunduran, her uygulamada tekrar kullanılabilen ve yapısı, bir sınıf (class) içinde tanımlanan yazılım bileşenine ne ad verilir?",
+      "options": {
+        "A": "Nesne",
+        "B": "Fonksiyon",
+        "C": "Küme",
+        "D": "Model",
+        "E": "Kayıt"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Nesne (Object) tanımı 2 dönemde (2022-23, 2023-24) birebir soruldu.",
+      "trapAnalysis": "İçinde veri ve metotları bulunduran, her uygulamada tekrar kullanılabilen ve class içinde tanımlanan bileşen = Nesne.",
+      "mnemonic": "Veri + Metot + Class = Nesne (Object)."
+    },
+    {
+      "id": "YBS305U-C-30",
+      "unit": 2,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 10,
+      "stem": "İlk uygulamanın oluşturularak kullanıcı görüşüne başvurulması ve istenilen son sistem geliştirilinceye kadar birçok sürüm oluşturulması fikrine dayanan bilgi sistemi geliştirme modeli aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Doğrusal Ardışık Model",
+        "B": "Artımlı Model",
+        "C": "Bileşen Tabanlı Geliştirme Modeli",
+        "D": "Prototip Model",
+        "E": "Spiral Model"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Artımlı Model tanımı 2 dönemde (2023-24, 2024-25) kelimesi kelimesine soruldu.",
+      "trapAnalysis": "İlk uygulamanın oluşturularak kullanıcı görüşüne başvurulması ve son sistem geliştirilinceye kadar birçok sürüm oluşturulması = Artımlı Model.",
+      "mnemonic": "Birçok ara sürüm artarak eklenir = Artımlı Model."
+    },
+    {
+      "id": "YBS305U-C-31",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 11,
+      "stem": "Aşağıdakilerden hangisi proje yönetim yazılımlarından biri değildir?",
+      "options": {
+        "A": "MS Visio",
+        "B": "MS Project",
+        "C": "PowerSteering PPM",
+        "D": "Daptiv PPM",
+        "E": "Primavera P6"
+      },
+      "answer": "A",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Proje yönetim yazılımları 2 dönemde (2021-22, 2023-24) MS Visio çeldiricisiyle soruldu.",
+      "trapAnalysis": "MS Project, Primavera P6, Jira, Daptiv PPM, PowerSteering PPM proje yönetim yazılımıdır. Tuzak: 'MS Visio' diyagram çizim aracıdır!",
+      "mnemonic": "MS Visio diyagram çizer, proje yönetmez!"
+    },
+    {
+      "id": "YBS305U-C-32",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 12,
+      "stem": "Genel olarak kapsamı, proje tanımını, projeye genel bakışı ve bilgi sistemi paydaşları arasında uzlaşmayı içeren ve projede yapılacak olan işlerin özet bir tanımı olan belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Proje çizelgeleme belgesi",
+        "B": "Proje kapsam belgesi",
+        "C": "Proje tasarım belgesi",
+        "D": "Proje uygulama belgesi",
+        "E": "Proje tanımlama belgesi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje Kapsam Belgesi 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Kapsamı, proje tanımını, genel bakışı ve paydaş uzlaşmasını içeren ve projede yapılacak işlerin özet tanımı olan belge = Proje kapsam belgesi.",
+      "mnemonic": "Yapılacak işlerin özet tanımı = Proje Kapsam Belgesi (5/5 Banko!)."
+    },
+    {
+      "id": "YBS305U-C-33",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 13,
+      "stem": "Aşağıdakilerden hangisi ortak gereksinim planlaması tekniğinin katılımcılarından biri değildir?",
+      "options": {
+        "A": "Kulanıcı",
+        "B": "Sponsor",
+        "C": "Kolaylaştırıcı",
+        "D": "Müşteri",
+        "E": "Yönetici"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ortak Gereksinim Planlaması (JAD) katılımcıları ve Kolaylaştırıcı 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Katılımcılar: Sponsor, Kolaylaştırıcı (çatışmaları çözer ve yönetir), Kullanıcı/Yönetici, Yazıcı, BT çalışanları. Tuzak: 'Müşteri' ve 'Harici Kullanıcılar' JAD katılımcısı değildir!",
+      "mnemonic": "JAD = Süper Kolay Kullanıcı Yönetimi Yazıcıya Bağlı (Müşteri dışarıda!)."
+    },
+    {
+      "id": "YBS305U-C-34",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 14,
+      "stem": "Sistemin en az kayıp vererek çıktı üretebilme kabiliyeti aşağıdaki sistem gereksinimlerinden hangisini ifade eder?",
+      "options": {
+        "A": "Performans",
+        "B": "Bilgi",
+        "C": "Ekonomi",
+        "D": "Etkinlik",
+        "E": "Servis"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Etkinlik gereksinimi 3 dönemde (2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Sistemin en az kayıp vererek çıktı üretebilme kabiliyeti = Etkinlik gereksinimi.",
+      "mnemonic": "En az kayıp = En ETKİN sistem (Etkinlik)."
+    },
+    {
+      "id": "YBS305U-C-35",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 15,
+      "stem": "Aşağıdakilerden hangisi gereksinim tanımları belgesinin içerdiği özelliklerden biri değildir?",
+      "options": {
+        "A": "İşlevsel olmayan gereksinimler",
+        "B": "İşlevsel gereksinimler",
+        "C": "Lojistik gereksinimler",
+        "D": "Sistemin geliştirilmesini sınırlayan gereksinimler",
+        "E": "Sistemin bir arayüzle bağlanacağı diğer sistemler hakkında bilgileri tanımlayan gereksinimler"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Gereksinim Tanımları Belgesi 3 dönemde (2021-22, 2022-23, 2023-24) soruldu!",
+      "trapAnalysis": "Kontrat niteliğindeki belge Gereksinimlerin resmileştirilmesi aşamasında hazırlanır. İşlevsel, işlevsel olmayan, sınırlayan ve arayüz gereksinimlerini içerir; Tuzak: 'Lojistik gereksinimler' belgede yer almaz!",
+      "mnemonic": "Kontrat = Resmileştirme | Belgede 'Lojistik gereksinimler' YOKTUR!"
+    },
+    {
+      "id": "YBS305U-C-36",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 16,
+      "stem": "Aşağıdakilerden hangisi anketlerin avantajlarından biridir?",
+      "options": {
+        "A": "İyi anket hazırlamak zordur.",
+        "B": "Bir kişinin tüm sorulara cevap vermesi garanti edilemez.",
+        "C": "Göreceli ucuz olarak çok sayıda kişiden veri toplanabilir.",
+        "D": "Anketler genelde esnek değildir.",
+        "E": "Cevap veren kişi sayısı genelde düşüktür."
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Anket avantaj/dezavantajları ve Derecelendirme soruları 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Avantaj: Göreceli ucuz çok kişiden veri toplama, hızlı cevaplanma, gizli kimlik, kolay tablo. Dezavantaj: Cevap veren sayısı düşüktür, esnek değildir. Görüş bildirme sorusu = Derecelendirme soruları.",
+      "mnemonic": "Olumlu = Anket Avantajı (Ucuz, Hızlı) | Düşük katılım = Dezavantaj | Görüş = Derecelendirme."
+    },
+    {
+      "id": "YBS305U-C-37",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 17,
+      "stem": "Projenin bazı faz, faaliyet ya da görevleri tamamlandığında varılan önemli teslim zamanlarını, çıktıları gösteren olaylara ne ad verilir?",
+      "options": {
+        "A": "Proje kapsam belgesi",
+        "B": "Kilometre taşı",
+        "C": "Proje yaşam çevrimi",
+        "D": "Çalışma paketi",
+        "E": "İş kırılım yapısı"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-38",
+      "unit": 4,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 18,
+      "stem": "Ortak gereksinim planlama toplantılarında, toplantıyı planlayan, yöneten ve sonuçlarını takip eden; toplantı sırasında katılımcıların aktif olmasını teşvik eden; çıkan çatışmaları çözümleyen ve toplantının amaç ve hedeflerinin gerçekleşmesini garanti eden katılımcıya ne ad verilir?",
+      "options": {
+        "A": "Yazıcılar",
+        "B": "Bilgi Teknolojileri Çalışanları",
+        "C": "Sponsor",
+        "D": "Kullanıcı ve Yöneticiler",
+        "E": "Kolaylaştırıcı"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ortak Gereksinim Planlaması (JAD) katılımcıları ve Kolaylaştırıcı 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Katılımcılar: Sponsor, Kolaylaştırıcı (çatışmaları çözer ve yönetir), Kullanıcı/Yönetici, Yazıcı, BT çalışanları. Tuzak: 'Müşteri' ve 'Harici Kullanıcılar' JAD katılımcısı değildir!",
+      "mnemonic": "JAD = Süper Kolay Kullanıcı Yönetimi Yazıcıya Bağlı (Müşteri dışarıda!)."
+    },
+    {
+      "id": "YBS305U-C-39",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 19,
+      "stem": "Proje yöneticisinin proje ekibinin görevlerini belirlemesi ve ekibin görevlerini anladığından emin olması faaliyeti aşağıdaki başlıklardan hangisi altında toplanır?",
+      "options": {
+        "A": "İzleme",
+        "B": "Çizelgeleme",
+        "C": "Organize etme",
+        "D": "Planlama",
+        "E": "Tahminleme"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Organize etme, kaynak atama ve Ekip Olgunlaşması 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Ekibin görevlerini belirleyip anladığından emin olma = Organize etme (Atanan 5 kaynak: İnsan, Hizmetler, Tesis, Malzeme, Para — Görevler kaynak değildir!). Ekip Olgunlaşması (BEN U): Biçimlendirme, Etkileşim, Norm oluşturma, Uygulama ('Geliştirme' YOK!). Operasyon ve bakım ise SGYD fazıdır, proje yaşam çevrimi faaliyeti değildir.",
+      "mnemonic": "Ekip görevleri = Organize etme | Ekip Olgunlaşması = BEN U (Geliştirme YOK!)."
+    },
+    {
+      "id": "YBS305U-C-40",
+      "unit": 3,
+      "term": "2023-2024 Güz Ara",
+      "qNum": 20,
+      "stem": "Aşağıdakilerden hangisi ekip olgunlaşmasının aşamalarından biri değildir?",
+      "options": {
+        "A": "Norm oluşturma",
+        "B": "Uygulama",
+        "C": "Etkileşim",
+        "D": "Biçimlendirme",
+        "E": "Geliştirme"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Organize etme, kaynak atama ve Ekip Olgunlaşması 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Ekibin görevlerini belirleyip anladığından emin olma = Organize etme (Atanan 5 kaynak: İnsan, Hizmetler, Tesis, Malzeme, Para — Görevler kaynak değildir!). Ekip Olgunlaşması (BEN U): Biçimlendirme, Etkileşim, Norm oluşturma, Uygulama ('Geliştirme' YOK!). Operasyon ve bakım ise SGYD fazıdır, proje yaşam çevrimi faaliyeti değildir.",
+      "mnemonic": "Ekip görevleri = Organize etme | Ekip Olgunlaşması = BEN U (Geliştirme YOK!)."
+    },
+    {
+      "id": "YBS305U-C-41",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 1,
+      "stem": "Bilgi sistemi paydaşlarından olan sistem tasarımcılarından yerel ağ, internet ve diğer ağlara bağlantıyı tasarlayan, kuran, yapılandıran ve destekleyen ağ ve haberleşme uzmanları aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Veritabanı yöneticileri",
+        "B": "Teknolojik uzmanlar",
+        "C": "Web mimarları",
+        "D": "Güvenlik uzmanları",
+        "E": "Ağ mimarları"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemi paydaşları (Ağ mimarı, Veritabanı yöneticisi, Teknolojik uzman, Sistem sahipleri, Büro/servis çalışanları) 4 dönemde soruldu!",
+      "trapAnalysis": "Mimar/Uzman/VT yöneticisi = Tasarımcı; Maliyet ve yarar = Sistem sahibi; Sipariş/fatura giren dahili kullanıcı = Büro ve servis çalışanları.",
+      "mnemonic": "Mimar/Uzman = Tasarımcı | Programcı/Yönetici = Kurucu | Para/Yarar = Sahip."
+    },
+    {
+      "id": "YBS305U-C-42",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 2,
+      "stem": "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen bir sürecin sonucuna ne ad verilir?",
+      "options": {
+        "A": "Bilgi sistemi",
+        "B": "Kaynak",
+        "C": "Bilgi",
+        "D": "Bileşen",
+        "E": "Sistem"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Bilgi tanımı 3 dönemde (2022-23, 2023-24, 2025-26) kelimesi kelimesine soruldu!",
+      "trapAnalysis": "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen sürecin sonucu 'Bilgi'dir. Tuzak: Bilgi sistemi veya Bileşen ile karıştırma.",
+      "mnemonic": "Veri işlenir → Sürecin sonucu = BİLGİ."
+    },
+    {
+      "id": "YBS305U-C-43",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 3,
+      "stem": "İçinde veri ve bu veriler üzerinde işlem yapacak olan metotları bulunduran, her uygulamada tekrar kullanılabilen ve yapısı, bir sınıf (class) içinde tanımlanan yazılım bileşenine ne ad verilir?",
+      "options": {
+        "A": "Model",
+        "B": "Fonksiyon",
+        "C": "Küme",
+        "D": "Nesne",
+        "E": "Kayıt"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Nesne (Object) tanımı 2 dönemde (2022-23, 2023-24) birebir soruldu.",
+      "trapAnalysis": "İçinde veri ve metotları bulunduran, her uygulamada tekrar kullanılabilen ve class içinde tanımlanan bileşen = Nesne.",
+      "mnemonic": "Veri + Metot + Class = Nesne (Object)."
+    },
+    {
+      "id": "YBS305U-C-44",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 4,
+      "stem": "Sistem süreç, veri ve kontrol yapılarının grafiksel gösteriminde kullanılan CASE kaynağı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Belgeleme araçları",
+        "B": "Bilgisayar gösterim ve raporlama üreticileri",
+        "C": "Analist araçları",
+        "D": "Test araçları",
+        "E": "Diyagram araçları"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CASE ve geliştirme araçları (özellikle Süreç yönetim araçları 3 kez) 4 dönemde soruldu!",
+      "trapAnalysis": "Fazların belgelenmesi/çıktı yönetimi = Süreç yönetim araçları; Farklı versiyonlara erişim/saklama = Sürüm kontrol; VT ve ağlara hızlı entegrasyon = Ara katman (Middleware); Grafik gösterim = Diyagram araçları; Kurallara uygunluk = Kalite yönetim araçları.",
+      "mnemonic": "Faz/Belge = Süreç | Versiyon = Sürüm kontrol | Entegrasyon = Ara katman."
+    },
+    {
+      "id": "YBS305U-C-45",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 5,
+      "stem": "Kaynakların, zaman çizelgelerinin ve proje ile ilgili diğer bilgilerin tanımlanması görevlerini içeren spiral model aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Müşteri İletişimi",
+        "B": "Müşteri Değerlendirmesi",
+        "C": "Planlama",
+        "D": "Mühendislik",
+        "E": "Risk Analizi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Spiral Model (bölümleri, Planlama bölümü ve evrimsel tanımı) 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Prototipin iteratif yapısını doğrusal ardışık modelle kontrol eden evrimsel model = Spiral Model. 6 Bölümü (3M+PRG): Müşteri iletişimi, Mühendislik, Müşteri değerlendirmesi + Planlama, Risk, Gerçekleştirme. Tuzak: 'Scrum' Spiral bölümünden değildir!",
+      "mnemonic": "Spiral = 3M + PRG (Scrum Spiral'de değil Çevik modeldedir!)."
+    },
+    {
+      "id": "YBS305U-C-46",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 6,
+      "stem": "Aşağıdaki uygulama geliştirme ortamlarından hangisi, ekip olarak çalışan programcıların geliştirilen ve geliştirme sonrası kurulmuş ve çalışmakta olan yazılımların farklı versiyonlarına erişmesini ve bunları yönetmesini ve saklanmasını sağlar?",
+      "options": {
+        "A": "Sürüm kontrol",
+        "B": "Test araçları",
+        "C": "Arayüz oluşturma araçları",
+        "D": "Programlama dilleri ve derleyiciler",
+        "E": "Ara katman yazılımları"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CASE ve geliştirme araçları (özellikle Süreç yönetim araçları 3 kez) 4 dönemde soruldu!",
+      "trapAnalysis": "Fazların belgelenmesi/çıktı yönetimi = Süreç yönetim araçları; Farklı versiyonlara erişim/saklama = Sürüm kontrol; VT ve ağlara hızlı entegrasyon = Ara katman (Middleware); Grafik gösterim = Diyagram araçları; Kurallara uygunluk = Kalite yönetim araçları.",
+      "mnemonic": "Faz/Belge = Süreç | Versiyon = Sürüm kontrol | Entegrasyon = Ara katman."
+    },
+    {
+      "id": "YBS305U-C-47",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 7,
+      "stem": "Yeniden kullanılabilen ve web tabanlı programlar veya başka internet programları tarafından çağrılabilen program parçalarına ne ad verilir?",
+      "options": {
+        "A": "Portal",
+        "B": "Extranet",
+        "C": "JSON",
+        "D": "Web servis",
+        "E": "XML"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Web Servis tanımı 3 dönemde (2022-23, 2023-24, 2024-25) birebir soruldu!",
+      "trapAnalysis": "Yeniden kullanılabilen ve web/internet programlarınca çağrılabilen program parçaları = Web servis. Tuzak: JSON, XML, Portal veya Extranet değildir.",
+      "mnemonic": "Web'den çağrılan program parçası = Web Servis."
+    },
+    {
+      "id": "YBS305U-C-48",
+      "unit": 2,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 8,
+      "stem": "Aşağıdakilerden hangisi sistem geliştirme modelindeki fazların yönetilip, belgelenmesi ve çıktıların yönetilmesi için kullanılır?",
+      "options": {
+        "A": "Yazılım ayarlama araçları",
+        "B": "Arayüz oluşturma araçları",
+        "C": "Yardım yazarlığı araçları",
+        "D": "Tasarım ve program üretici araçları",
+        "E": "Süreç yönetim araçları"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem geliştirme modeli tanımı ve türleri 3 dönemde (2021-22, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Faaliyetler, teknikler, çıktılar ve otomatik araçları içeren = Sistem geliştirme modeli; Tekrar ile iyileştirme = İteratif geliştirme. Tuzak: 'Matematik Model' diye bir sistem geliştirme modeli yoktur.",
+      "mnemonic": "6 Model var; 'Matematik Model' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "YBS305U-C-49",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 9,
+      "stem": "Bir üretim veya hizmet işletmesinde görevli sistem analistinin, bilgi sistemi projesini yönetmek yerine projeyi yöneten kişilere kaynak olarak hizmet vermesi, aşağıdaki sistem analisti rollerinden hangisinin kapsamına girer?",
+      "options": {
+        "A": "Danışman",
+        "B": "Değişim ajanı",
+        "C": "Destekleyici uzman",
+        "D": "Çözümleyici",
+        "E": "İşveren"
+      },
+      "answer": "C",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Sistem analisti rolleri ve yetenekleri 2022-23 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Analist projeye kaynak olursa 'Destekleyici uzman' rolündedir. İleri seviyede matematik/istatistik bilgisi sistem analisti için şart değildir.",
+      "mnemonic": "Analist iş süreçleri ve BT bilir; ileri matematik şart değildir."
+    },
+    {
+      "id": "YBS305U-C-50",
+      "unit": 1,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 10,
+      "stem": "Aşağıdakilerden hangisi sistem analistinin sahip olması gereken yeteneklerden biri değildir?",
+      "options": {
+        "A": "İş süreçleri ve terminolojisi konusunda genel bilgi",
+        "B": "İleri seviyede matematik ve istatistik bilgisi",
+        "C": "Karakter ve etik",
+        "D": "Programlama deneyimi ve uzmanlığı",
+        "E": "Bilgi teknolojileri bilgisi"
+      },
+      "answer": "B",
+      "freq": "az",
+      "freqCount": 1,
+      "historyNote": "Sistem analisti rolleri ve yetenekleri 2022-23 Güz Ara sınavında soruldu.",
+      "trapAnalysis": "Analist projeye kaynak olursa 'Destekleyici uzman' rolündedir. İleri seviyede matematik/istatistik bilgisi sistem analisti için şart değildir.",
+      "mnemonic": "Analist iş süreçleri ve BT bilir; ileri matematik şart değildir."
+    },
+    {
+      "id": "YBS305U-C-51",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 11,
+      "stem": "Aşağıdakilerden hangisi gereksinim tanımları belgesinin içerdiği özelliklerden biri değildir?",
+      "options": {
+        "A": "Lojistik gereksinimler",
+        "B": "İşlevsel gereksinimler",
+        "C": "İşlevsel olmayan gereksinimler",
+        "D": "Sistemin geliştirilmesini sınırlayan gereksinimler",
+        "E": "Sistemin bir arayüzle bağlanacağı diğer sistemler hakkında bilgileri tanımlayan gereksinimler"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Gereksinim Tanımları Belgesi 3 dönemde (2021-22, 2022-23, 2023-24) soruldu!",
+      "trapAnalysis": "Kontrat niteliğindeki belge Gereksinimlerin resmileştirilmesi aşamasında hazırlanır. İşlevsel, işlevsel olmayan, sınırlayan ve arayüz gereksinimlerini içerir; Tuzak: 'Lojistik gereksinimler' belgede yer almaz!",
+      "mnemonic": "Kontrat = Resmileştirme | Belgede 'Lojistik gereksinimler' YOKTUR!"
+    },
+    {
+      "id": "YBS305U-C-52",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 12,
+      "stem": "Projedeki kilometre taşları Gantt Şemasında hangi sembol ile gösterilir?",
+      "options": {
+        "A": "Çubuk",
+        "B": "Karo",
+        "C": "Ok",
+        "D": "Çizgi",
+        "E": "Nokta"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-53",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 13,
+      "stem": "Proje yöneticisinin proje ekibinin görevlerini belirlemesi ve ekibin görevlerini anladığından emin olması faaliyeti aşağıdaki başlıklardan hangisi altında toplanır?",
+      "options": {
+        "A": "Çizelgeleme",
+        "B": "Planlama",
+        "C": "Organize etme",
+        "D": "İzleme",
+        "E": "Tahminleme"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Organize etme, kaynak atama ve Ekip Olgunlaşması 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Ekibin görevlerini belirleyip anladığından emin olma = Organize etme (Atanan 5 kaynak: İnsan, Hizmetler, Tesis, Malzeme, Para — Görevler kaynak değildir!). Ekip Olgunlaşması (BEN U): Biçimlendirme, Etkileşim, Norm oluşturma, Uygulama ('Geliştirme' YOK!). Operasyon ve bakım ise SGYD fazıdır, proje yaşam çevrimi faaliyeti değildir.",
+      "mnemonic": "Ekip görevleri = Organize etme | Ekip Olgunlaşması = BEN U (Geliştirme YOK!)."
+    },
+    {
+      "id": "YBS305U-C-54",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 14,
+      "stem": "Aşağıdakilerden hangisi anketlerin avantajlarından biri değildir?",
+      "options": {
+        "A": "Hızlı bir şekilde cevaplanabilir.",
+        "B": "Göreceli ucuz olarak çok sayıda kişiden veri toplanabilir.",
+        "C": "Cevaplayan kişilerin kimliklerinin gizli kalmasına izin verir.",
+        "D": "Cevap veren kişi sayısı genelde düşüktür.",
+        "E": "Cevaplar hızlı bir şekilde tablo hâline getirilip analiz edilebilir."
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Anket avantaj/dezavantajları ve Derecelendirme soruları 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Avantaj: Göreceli ucuz çok kişiden veri toplama, hızlı cevaplanma, gizli kimlik, kolay tablo. Dezavantaj: Cevap veren sayısı düşüktür, esnek değildir. Görüş bildirme sorusu = Derecelendirme soruları.",
+      "mnemonic": "Olumlu = Anket Avantajı (Ucuz, Hızlı) | Düşük katılım = Dezavantaj | Görüş = Derecelendirme."
+    },
+    {
+      "id": "YBS305U-C-55",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 15,
+      "stem": "Zaman ekseninde başı ve sonu olan, bir hedefe ulaşmak için planlı bir dizi faaliyetin verilen zaman ve bütçede uygulanması sonucunda çeşitli ürünlerin elde edildiği çalışmalara ne ad verilir?",
+      "options": {
+        "A": "Sürekli faaliyet",
+        "B": "Proje",
+        "C": "İş dökümü",
+        "D": "Organize etme",
+        "E": "Üretim"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Proje tanımı, 4 ana unsur ve Proje Yöneticisi tanımı 3 dönemde (2021-22, 2022-23, 2025-26) soruldu.",
+      "trapAnalysis": "Başı sonu olan çalışma = Proje; 4 ana unsur = İnsan, Ürün, Süreç, Proje ('Satış' yoktur!); tecrübeli sistem analisti = Proje yöneticisi.",
+      "mnemonic": "4 Ana Unsur: İ-Ü-S-P (İnsan, Ürün, Süreç, Proje — Satış yok!)."
+    },
+    {
+      "id": "YBS305U-C-56",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 16,
+      "stem": "------- projede yapılacak olan işlerin özet bir tanımıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Gantt şeması",
+        "B": "PERT şeması",
+        "C": "Kilometre taşı",
+        "D": "Proje kapsam belgesi",
+        "E": "İş kırılım yapısı"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje Kapsam Belgesi 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Kapsamı, proje tanımını, genel bakışı ve paydaş uzlaşmasını içeren ve projede yapılacak işlerin özet tanımı olan belge = Proje kapsam belgesi.",
+      "mnemonic": "Yapılacak işlerin özet tanımı = Proje Kapsam Belgesi (5/5 Banko!)."
+    },
+    {
+      "id": "YBS305U-C-57",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 17,
+      "stem": "Gereksinimleri belirleme sürecinin ilk adımı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gereksinimlerin yönetimi",
+        "B": "Gereksinimlerin tanımlanması",
+        "C": "Gereksinimlerin analizi",
+        "D": "Gereksinimlerin belgelendirilmesi",
+        "E": "Problemi belirleme ve analiz"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Gerçekleri belirleme teknikleri, ilk belge ve mülakat soruları 4 dönemde soruldu!",
+      "trapAnalysis": "İlk bakılacak belge = Organizasyon şeması; İlk süreç adımı = Problemi belirleme ve analiz (teknik değildir!); Mülakatta kısa/doğrudan cevap = Kapalı uçlu; Örnek/açıklama isteyen derinleştirme = Soruşturma sorusu.",
+      "mnemonic": "İlk Belge = Organizasyon Şeması | Kısa cevap = Kapalı uçlu | Örnek/Neden = Soruşturma."
+    },
+    {
+      "id": "YBS305U-C-58",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 18,
+      "stem": "Aşağıdakilerden hangisi ortak gereksinim planlaması tekniğinin katılımcılarından biri değildir?",
+      "options": {
+        "A": "Müşteri",
+        "B": "Sponsor",
+        "C": "Kolaylaştırıcı",
+        "D": "Kulanıcı",
+        "E": "Yönetici"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Ortak Gereksinim Planlaması (JAD) katılımcıları ve Kolaylaştırıcı 3 dönemde (2022-23, 2023-24, 2024-25) soruldu!",
+      "trapAnalysis": "Katılımcılar: Sponsor, Kolaylaştırıcı (çatışmaları çözer ve yönetir), Kullanıcı/Yönetici, Yazıcı, BT çalışanları. Tuzak: 'Müşteri' ve 'Harici Kullanıcılar' JAD katılımcısı değildir!",
+      "mnemonic": "JAD = Süper Kolay Kullanıcı Yönetimi Yazıcıya Bağlı (Müşteri dışarıda!)."
+    },
+    {
+      "id": "YBS305U-C-59",
+      "unit": 4,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 19,
+      "stem": "Cevaplayana, verilen bir cümle hakkındaki görüşünü belirteceği seçeneklerin sunulduğu sabit formatlı anket sorusu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Çoktan seçmeli sorular",
+        "B": "Derecelendirme soruları",
+        "C": "Sıralama soruları",
+        "D": "Açık uçlu sorular",
+        "E": "Önceliklendirme soruları"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Anket avantaj/dezavantajları ve Derecelendirme soruları 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Avantaj: Göreceli ucuz çok kişiden veri toplama, hızlı cevaplanma, gizli kimlik, kolay tablo. Dezavantaj: Cevap veren sayısı düşüktür, esnek değildir. Görüş bildirme sorusu = Derecelendirme soruları.",
+      "mnemonic": "Olumlu = Anket Avantajı (Ucuz, Hızlı) | Düşük katılım = Dezavantaj | Görüş = Derecelendirme."
+    },
+    {
+      "id": "YBS305U-C-60",
+      "unit": 3,
+      "term": "2022-2023 Güz Ara",
+      "qNum": 20,
+      "stem": "Aşağıdakilerden hangisi proje yaşam çevrimi faaliyetlerinden, organize etme faaliyetinde ataması yapılacak kaynaklardan biri değildir?",
+      "options": {
+        "A": "Görevler",
+        "B": "Para",
+        "C": "Tesisler ve cihazlar",
+        "D": "İnsan",
+        "E": "Hizmetler"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Organize etme, kaynak atama ve Ekip Olgunlaşması 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Ekibin görevlerini belirleyip anladığından emin olma = Organize etme (Atanan 5 kaynak: İnsan, Hizmetler, Tesis, Malzeme, Para — Görevler kaynak değildir!). Ekip Olgunlaşması (BEN U): Biçimlendirme, Etkileşim, Norm oluşturma, Uygulama ('Geliştirme' YOK!). Operasyon ve bakım ise SGYD fazıdır, proje yaşam çevrimi faaliyeti değildir.",
+      "mnemonic": "Ekip görevleri = Organize etme | Ekip Olgunlaşması = BEN U (Geliştirme YOK!)."
+    },
+    {
+      "id": "YBS305U-C-61",
+      "unit": 1,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 1,
+      "stem": "İşlem verilerini kullanarak yöneticilerin ihtiyaç duydukları bilgileri üreten ve rapor hâlinde sunan bilgi sistemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Karar Destek Sistemi",
+        "B": "Yönetim Bilgi Sistemi",
+        "C": "Grup Karar Destek Sistemi",
+        "D": "Uzman Sistem",
+        "E": "Ofis Otomasyon Sistemi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemlerinin sınıflandırılması (GKDS, YBS, KİS) 4 dönemde (2022, 2024-25 [2 kez], 2025-26 öncesi) soruldu!",
+      "trapAnalysis": "Oylama/anket/beyin fırtınası = Grup Karar Destek Sistemi (GKDS); işlem verilerinden yöneticilere rapor = Yönetim Bilgi Sistemi (YBS); muhasebe/envanter kaydı = Kayıt İşleme Sistemi (KİS).",
+      "mnemonic": "Oylama/Grup = GKDS | Yönetici Raporu = YBS | Muhasebe/Sipariş Kaydı = KİS."
+    },
+    {
+      "id": "YBS305U-C-62",
+      "unit": 1,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 2,
+      "stem": "Sistem Geliştirme Yaşam Döngüsünün ilk fazı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kapsam ve Planlama",
+        "B": "Gereksinim Analizi",
+        "C": "Tasarım",
+        "D": "Gerçekleştirme ve Test",
+        "E": "Kurulum ve Dağıtım"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SGYD fazları ve Operasyon/Bakım amacı 4 dönemde (2021-22, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "İlk faz: Kapsam ve Planlama; Gereksinim analizi çıktısı: Alternatif çözüm önerisi; Fonksiyonel sistem kurulum/dağıtım öncesi: Gerçekleştirme ve Test; Bakım amacı: Hata düzeltmek ve kapasiteyi iyileştirmek.",
+      "mnemonic": "KaGeTa - GeKuO: Kapsam → Gereksinim (Çözüm önerisi) → Tasarım → Gerçekleştirme/Test → Kurulum → Operasyon/Bakım."
+    },
+    {
+      "id": "YBS305U-C-63",
+      "unit": 1,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 3,
+      "stem": "İşletmenin muhasebe ve envanter gibi operasyonel düzeydeki işlemlerini kaydeden bilgisayar tabanlı sistem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Karar Destek Sistemleri",
+        "B": "Ofis Otomasyon Sistemleri",
+        "C": "Kayıt İşleme Sistemleri",
+        "D": "Uzman Sistemler",
+        "E": "Yönetim Bilgi Sistemleri"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemlerinin sınıflandırılması (GKDS, YBS, KİS) 4 dönemde (2022, 2024-25 [2 kez], 2025-26 öncesi) soruldu!",
+      "trapAnalysis": "Oylama/anket/beyin fırtınası = Grup Karar Destek Sistemi (GKDS); işlem verilerinden yöneticilere rapor = Yönetim Bilgi Sistemi (YBS); muhasebe/envanter kaydı = Kayıt İşleme Sistemi (KİS).",
+      "mnemonic": "Oylama/Grup = GKDS | Yönetici Raporu = YBS | Muhasebe/Sipariş Kaydı = KİS."
+    },
+    {
+      "id": "YBS305U-C-64",
+      "unit": 2,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 4,
+      "stem": "Aşağıdakilerden hangisi sistem geliştirme yazılım modellerinden biri değildir?",
+      "options": {
+        "A": "Matematik Model",
+        "B": "Prototip Model",
+        "C": "Artımlı Model",
+        "D": "Spiral Model",
+        "E": "Çevik Model"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem geliştirme modeli tanımı ve türleri 3 dönemde (2021-22, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Faaliyetler, teknikler, çıktılar ve otomatik araçları içeren = Sistem geliştirme modeli; Tekrar ile iyileştirme = İteratif geliştirme. Tuzak: 'Matematik Model' diye bir sistem geliştirme modeli yoktur.",
+      "mnemonic": "6 Model var; 'Matematik Model' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "YBS305U-C-65",
+      "unit": 3,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 5,
+      "stem": "Çözümün kullanıcı gereksinimlerini ne ölçüde karşıladığının, kullanıcıların çalışma ortamını nasıl değiştirdiğinin, kullanıcıları memnun edip etmeyeceğinin incelendiği fizibilite türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ekonomik fizibilite",
+        "B": "Teknik fizibilite",
+        "C": "Operasyonel fizibilite",
+        "D": "Risk fizibilitesi",
+        "E": "Zamanlama fizibilitesi"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Operasyonel Fizibilite tanımı 2 dönemde (2021-22, 2025-26) birebir soruldu.",
+      "trapAnalysis": "Çözümün kullanıcı gereksinimlerini karşılaması, çalışma ortamını nasıl değiştirdiği ve kullanıcı memnuniyeti = Operasyonel fizibilite.",
+      "mnemonic": "Kullanıcı memnuniyeti & çalışma ortamı = Operasyonel Fizibilite."
+    },
+    {
+      "id": "YBS305U-C-66",
+      "unit": 1,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 6,
+      "stem": "Aşağıdakilerden hangisi sistem tasarımcıları grubunda yer alır?",
+      "options": {
+        "A": "Ağ yöneticisi",
+        "B": "Veritabanı yöneticisi",
+        "C": "Webmaster",
+        "D": "Güvenlik yöneticisi",
+        "E": "Yazılım birleştiricisi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemi paydaşları (Ağ mimarı, Veritabanı yöneticisi, Teknolojik uzman, Sistem sahipleri, Büro/servis çalışanları) 4 dönemde soruldu!",
+      "trapAnalysis": "Mimar/Uzman/VT yöneticisi = Tasarımcı; Maliyet ve yarar = Sistem sahibi; Sipariş/fatura giren dahili kullanıcı = Büro ve servis çalışanları.",
+      "mnemonic": "Mimar/Uzman = Tasarımcı | Programcı/Yönetici = Kurucu | Para/Yarar = Sahip."
+    },
+    {
+      "id": "YBS305U-C-67",
+      "unit": 1,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 7,
+      "stem": "İşletme içinde ve işletme dışındaki farklı birimlerin aynı bilgi sistemini kullanması durumunda bunların birbiriyle bağlanmasını sağlayan yapı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İnsan kaynakları",
+        "B": "Donanım kaynakları",
+        "C": "Veri kaynakları",
+        "D": "Yazılım kaynakları",
+        "E": "Ağ kaynakları"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Bilgi sisteminin 5 temel bileşeni 2 dönemde (2021-22 Ağ kaynakları, 2025-26 Elektrik altyapısı değildir) soruldu.",
+      "trapAnalysis": "5 temel bileşen (DİVAY): Donanım, İnsan, Veri, Ağ, Yazılım. Tuzak: 'Elektrik altyapısı' temel bileşenlerden biri değildir.",
+      "mnemonic": "5 Bileşen = DİVAY (Donanım – İnsan – Veri – Ağ – Yazılım). Elektrik yok!"
+    },
+    {
+      "id": "YBS305U-C-68",
+      "unit": 2,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 8,
+      "stem": "Sadece gereksinim oluşturma aşamasında kullanıldığından diğer sistem geliştirme modellerine alternatif olmayan sistem geliştirme modeli aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Çevik Model",
+        "B": "Spiral Model",
+        "C": "Scrum",
+        "D": "Prototip Model",
+        "E": "Artımlı Model"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem geliştirme modeli tanımı ve türleri 3 dönemde (2021-22, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Faaliyetler, teknikler, çıktılar ve otomatik araçları içeren = Sistem geliştirme modeli; Tekrar ile iyileştirme = İteratif geliştirme. Tuzak: 'Matematik Model' diye bir sistem geliştirme modeli yoktur.",
+      "mnemonic": "6 Model var; 'Matematik Model' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "YBS305U-C-69",
+      "unit": 2,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 9,
+      "stem": "Sistem modellerinin, tanımlamalarının, özelliklerinin, tasarımın bütünlüğünün, tutarlılığının uygulanılan geliştirme süreci kural ve tanımlamalarına uygunluğunu analiz ve kontrol eden bilgisayar destekli yazılım mühendisliği araçları aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Test araçları",
+        "B": "Analist araçları",
+        "C": "Belgeleme araçları",
+        "D": "Proje yönetim araçları",
+        "E": "Kalite yönetim araçları"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "CASE ve geliştirme araçları (özellikle Süreç yönetim araçları 3 kez) 4 dönemde soruldu!",
+      "trapAnalysis": "Fazların belgelenmesi/çıktı yönetimi = Süreç yönetim araçları; Farklı versiyonlara erişim/saklama = Sürüm kontrol; VT ve ağlara hızlı entegrasyon = Ara katman (Middleware); Grafik gösterim = Diyagram araçları; Kurallara uygunluk = Kalite yönetim araçları.",
+      "mnemonic": "Faz/Belge = Süreç | Versiyon = Sürüm kontrol | Entegrasyon = Ara katman."
+    },
+    {
+      "id": "YBS305U-C-70",
+      "unit": 1,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 10,
+      "stem": "Problem çözümünde oylama, anket, beyin fırtınası ve senaryo geliştirme gibi yöntemler kullanılan sistem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kayıt işleme sistemleri",
+        "B": "Grup karar destek sistemleri",
+        "C": "Karar destek sistemleri",
+        "D": "Yönetim bilgi sistemleri",
+        "E": "Ofis otomasyon sistemleri"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemlerinin sınıflandırılması (GKDS, YBS, KİS) 4 dönemde (2022, 2024-25 [2 kez], 2025-26 öncesi) soruldu!",
+      "trapAnalysis": "Oylama/anket/beyin fırtınası = Grup Karar Destek Sistemi (GKDS); işlem verilerinden yöneticilere rapor = Yönetim Bilgi Sistemi (YBS); muhasebe/envanter kaydı = Kayıt İşleme Sistemi (KİS).",
+      "mnemonic": "Oylama/Grup = GKDS | Yönetici Raporu = YBS | Muhasebe/Sipariş Kaydı = KİS."
+    },
+    {
+      "id": "YBS305U-C-71",
+      "unit": 3,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 11,
+      "stem": "I. GERT II. PERT III. CPM Yukarıdakilerden hangileri proje yöneticilerini destekleyen araç ve tekniklerdendir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-72",
+      "unit": 4,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 12,
+      "stem": "Aşağıdakilerden hangisi anketlerin dezavantajlarından biri değildir?",
+      "options": {
+        "A": "Anketlerin genelde esnek olmaması",
+        "B": "Cevaplayan kişi sayısının genelde düşük olması",
+        "C": "İyi anket hazırlamanın zor olması",
+        "D": "Gözlem sırasında sessiz kalınması",
+        "E": "Bir kişinin tüm sorulara cevap vermesinin garanti edilememesi"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Anket avantaj/dezavantajları ve Derecelendirme soruları 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Avantaj: Göreceli ucuz çok kişiden veri toplama, hızlı cevaplanma, gizli kimlik, kolay tablo. Dezavantaj: Cevap veren sayısı düşüktür, esnek değildir. Görüş bildirme sorusu = Derecelendirme soruları.",
+      "mnemonic": "Olumlu = Anket Avantajı (Ucuz, Hızlı) | Düşük katılım = Dezavantaj | Görüş = Derecelendirme."
+    },
+    {
+      "id": "YBS305U-C-73",
+      "unit": 4,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 13,
+      "stem": "Aşağıdakilerden hangisi bir soruşturma sorusu örneğidir?",
+      "options": {
+        "A": "Çevrimiçi fatura ödeme sisteminizde karşılaştığınız güvenlik problemlerini örnekler vererek açıklar mısınız?",
+        "B": "Toplanamayan alacaklar raporunu zamanında alabiliyor musun?",
+        "C": "Toplanamayan alacaklar raporu doğru bilgiler içeriyor mu?",
+        "D": "Raporda sütunların her ikisini de bulundurmak zorunda mıyız?",
+        "E": "Bu operatör kodunu kullanmayacaksın, değil mi?"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Gerçekleri belirleme teknikleri, ilk belge ve mülakat soruları 4 dönemde soruldu!",
+      "trapAnalysis": "İlk bakılacak belge = Organizasyon şeması; İlk süreç adımı = Problemi belirleme ve analiz (teknik değildir!); Mülakatta kısa/doğrudan cevap = Kapalı uçlu; Örnek/açıklama isteyen derinleştirme = Soruşturma sorusu.",
+      "mnemonic": "İlk Belge = Organizasyon Şeması | Kısa cevap = Kapalı uçlu | Örnek/Neden = Soruşturma."
+    },
+    {
+      "id": "YBS305U-C-74",
+      "unit": 4,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 14,
+      "stem": "Aşağıdakilerden hangisi gerçekleri belirleme tekniklerinden biri değildir?",
+      "options": {
+        "A": "Araştırma ve yerinde ziyaret",
+        "B": "Anket",
+        "C": "Mülakat",
+        "D": "Problemi belirleme ve analiz",
+        "E": "İş ortamının gözlemlenmesi"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Gerçekleri belirleme teknikleri, ilk belge ve mülakat soruları 4 dönemde soruldu!",
+      "trapAnalysis": "İlk bakılacak belge = Organizasyon şeması; İlk süreç adımı = Problemi belirleme ve analiz (teknik değildir!); Mülakatta kısa/doğrudan cevap = Kapalı uçlu; Örnek/açıklama isteyen derinleştirme = Soruşturma sorusu.",
+      "mnemonic": "İlk Belge = Organizasyon Şeması | Kısa cevap = Kapalı uçlu | Örnek/Neden = Soruşturma."
+    },
+    {
+      "id": "YBS305U-C-75",
+      "unit": 3,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 15,
+      "stem": "Projenin fazlara, faaliyetlere ve görevlere hiyerarşik olarak ayrıştırılmasını ifade etmek için kullanılan grafiksel gösterime ne ad verilir?",
+      "options": {
+        "A": "PERT şeması",
+        "B": "Kilometre taşı",
+        "C": "Gantt şeması",
+        "D": "İş kırılım yapısı",
+        "E": "Proje kapsam belgesi"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-76",
+      "unit": 4,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 16,
+      "stem": "Sistem projesi için bir kontrat niteliğinde olan gereksinim tanımları belgesinin hazırlandığı aşama aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gereksinimlerin tanımlanması",
+        "B": "Gereksinimlerin resmileştirilmesi",
+        "C": "Gereksinimlerin yönetimi",
+        "D": "Taslak gereksinimlerin belgelendirilmesi",
+        "E": "Gereksinimlerin analizi"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Gereksinim Tanımları Belgesi 3 dönemde (2021-22, 2022-23, 2023-24) soruldu!",
+      "trapAnalysis": "Kontrat niteliğindeki belge Gereksinimlerin resmileştirilmesi aşamasında hazırlanır. İşlevsel, işlevsel olmayan, sınırlayan ve arayüz gereksinimlerini içerir; Tuzak: 'Lojistik gereksinimler' belgede yer almaz!",
+      "mnemonic": "Kontrat = Resmileştirme | Belgede 'Lojistik gereksinimler' YOKTUR!"
+    },
+    {
+      "id": "YBS305U-C-77",
+      "unit": 3,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 17,
+      "stem": "Aşağıdakilerden hangisi proje yönetim yazılımlarından biri değildir?",
+      "options": {
+        "A": "MS Project",
+        "B": "Daptiv PPM",
+        "C": "Primavera P6",
+        "D": "PowerSteering PPM",
+        "E": "MS Visio"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Proje yönetim yazılımları 2 dönemde (2021-22, 2023-24) MS Visio çeldiricisiyle soruldu.",
+      "trapAnalysis": "MS Project, Primavera P6, Jira, Daptiv PPM, PowerSteering PPM proje yönetim yazılımıdır. Tuzak: 'MS Visio' diyagram çizim aracıdır!",
+      "mnemonic": "MS Visio diyagram çizer, proje yönetmez!"
+    },
+    {
+      "id": "YBS305U-C-78",
+      "unit": 3,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 18,
+      "stem": "------- projede yapılacak olan işlerin özet bir tanımıdır. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Gantt şeması",
+        "B": "PERT şeması",
+        "C": "Proje kapsam belgesi",
+        "D": "Kilometre taşı",
+        "E": "İş kırılım yapısı"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje Kapsam Belgesi 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Kapsamı, proje tanımını, genel bakışı ve paydaş uzlaşmasını içeren ve projede yapılacak işlerin özet tanımı olan belge = Proje kapsam belgesi.",
+      "mnemonic": "Yapılacak işlerin özet tanımı = Proje Kapsam Belgesi (5/5 Banko!)."
+    },
+    {
+      "id": "YBS305U-C-79",
+      "unit": 3,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 19,
+      "stem": "Aşağıdakilerden hangisi etkin bir proje yönetiminin odaklanması gereken temel unsurlardan biri değildir?",
+      "options": {
+        "A": "Satış",
+        "B": "Proje",
+        "C": "Ürün",
+        "D": "İnsan",
+        "E": "Süreç"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Proje tanımı, 4 ana unsur ve Proje Yöneticisi tanımı 3 dönemde (2021-22, 2022-23, 2025-26) soruldu.",
+      "trapAnalysis": "Başı sonu olan çalışma = Proje; 4 ana unsur = İnsan, Ürün, Süreç, Proje ('Satış' yoktur!); tecrübeli sistem analisti = Proje yöneticisi.",
+      "mnemonic": "4 Ana Unsur: İ-Ü-S-P (İnsan, Ürün, Süreç, Proje — Satış yok!)."
+    },
+    {
+      "id": "YBS305U-C-80",
+      "unit": 4,
+      "term": "2021-2022 Güz Ara",
+      "qNum": 20,
+      "stem": "“Gereksinimler testler sırasında gözlemlenebilir olmalıdır.” ifadesi sistem gereksinimlerinin uygun olması gereken aşağıdaki ölçütlerden hangisini açıklar?",
+      "options": {
+        "A": "Takip edilebilirlik",
+        "B": "Tamlık",
+        "C": "Onaylanabilirlik",
+        "D": "Gerçeklenebilirlik",
+        "E": "Gereklilik"
+      },
+      "answer": "C",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Sistem gereksinimleri 7 ölçütü 2 dönemde (2021-22 Onaylanabilirlik, 2025-26 Genişletilebilirlik değildir) soruldu.",
+      "trapAnalysis": "7 Ölçüt (3T-2G-DO): Tutarlılık, Tamlık, Takip edilebilirlik, Gerçeklenebilirlik, Gereklilik, Doğruluk, Onaylanabilirlik (testlerde gözlemlenebilir). Tuzak: 'Genişletilebilirlik' bu 7 ölçütte yoktur!",
+      "mnemonic": "3T-2G-DO: Genişletilebilirlik YOK! Testte gözlemlenebilir = Onaylanabilirlik."
+    },
+    {
+      "id": "YBS305U-C-81",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 1,
+      "stem": "Faaliyetler, teknikler, uygulamalar, çıktılar ve sistem paydaşlarının kullandığı otomatik araçlar ile bilgi sistemlerinin geliştirilmesini ve sürekli iyileştirilmesini içeren model aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sistem geliştirme modeli",
+        "B": "Teknoloji modeli",
+        "C": "Ayrıcalıklı model",
+        "D": "Harici model",
+        "E": "Dahili model"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem geliştirme modeli tanımı ve türleri 3 dönemde (2021-22, 2024-25, 2025-26) soruldu.",
+      "trapAnalysis": "Faaliyetler, teknikler, çıktılar ve otomatik araçları içeren = Sistem geliştirme modeli; Tekrar ile iyileştirme = İteratif geliştirme. Tuzak: 'Matematik Model' diye bir sistem geliştirme modeli yoktur.",
+      "mnemonic": "6 Model var; 'Matematik Model' şıkkını görünce direkt ele!"
+    },
+    {
+      "id": "YBS305U-C-82",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 2,
+      "stem": "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen bir sürecin sonucuna ne ad verilir?",
+      "options": {
+        "A": "Bilgi sistemi",
+        "B": "Kaynak",
+        "C": "Bilgi",
+        "D": "Bileşen",
+        "E": "Sistem"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Bilgi tanımı 3 dönemde (2022-23, 2023-24, 2025-26) kelimesi kelimesine soruldu!",
+      "trapAnalysis": "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen sürecin sonucu 'Bilgi'dir. Tuzak: Bilgi sistemi veya Bileşen ile karıştırma.",
+      "mnemonic": "Veri işlenir → Sürecin sonucu = BİLGİ."
+    },
+    {
+      "id": "YBS305U-C-83",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 3,
+      "stem": "Aşağıdakilerden hangisi bilgi sisteminin temel bileşenlerinden biri değildir?",
+      "options": {
+        "A": "Yazılım",
+        "B": "Donanım",
+        "C": "Veri",
+        "D": "Ağ",
+        "E": "Elektrik altyapısı"
+      },
+      "answer": "E",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Bilgi sisteminin 5 temel bileşeni 2 dönemde (2021-22 Ağ kaynakları, 2025-26 Elektrik altyapısı değildir) soruldu.",
+      "trapAnalysis": "5 temel bileşen (DİVAY): Donanım, İnsan, Veri, Ağ, Yazılım. Tuzak: 'Elektrik altyapısı' temel bileşenlerden biri değildir.",
+      "mnemonic": "5 Bileşen = DİVAY (Donanım – İnsan – Veri – Ağ – Yazılım). Elektrik yok!"
+    },
+    {
+      "id": "YBS305U-C-84",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 4,
+      "stem": "Sistem geliştirme yaşam döngüsü fazlarından gereksinim analizi fazının çıktısı nedir?",
+      "options": {
+        "A": "Alternatif bir çözüm önerisi",
+        "B": "İş beyanı",
+        "C": "Fiziksel tasarım",
+        "D": "Risk fizibilitesi",
+        "E": "Veritabanı"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "SGYD fazları ve Operasyon/Bakım amacı 4 dönemde (2021-22, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "İlk faz: Kapsam ve Planlama; Gereksinim analizi çıktısı: Alternatif çözüm önerisi; Fonksiyonel sistem kurulum/dağıtım öncesi: Gerçekleştirme ve Test; Bakım amacı: Hata düzeltmek ve kapasiteyi iyileştirmek.",
+      "mnemonic": "KaGeTa - GeKuO: Kapsam → Gereksinim (Çözüm önerisi) → Tasarım → Gerçekleştirme/Test → Kurulum → Operasyon/Bakım."
+    },
+    {
+      "id": "YBS305U-C-85",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 5,
+      "stem": "Kaynakların, zaman çizelgelerinin ve proje ile ilgili diğer bilgilerin tanımlanması görevlerini içeren spiral model aşaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Müşteri İletişimi",
+        "B": "Müşteri Değerlendirmesi",
+        "C": "Planlama",
+        "D": "Mühendislik",
+        "E": "Risk Analizi"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Spiral Model (bölümleri, Planlama bölümü ve evrimsel tanımı) 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Prototipin iteratif yapısını doğrusal ardışık modelle kontrol eden evrimsel model = Spiral Model. 6 Bölümü (3M+PRG): Müşteri iletişimi, Mühendislik, Müşteri değerlendirmesi + Planlama, Risk, Gerçekleştirme. Tuzak: 'Scrum' Spiral bölümünden değildir!",
+      "mnemonic": "Spiral = 3M + PRG (Scrum Spiral'de değil Çevik modeldedir!)."
+    },
+    {
+      "id": "YBS305U-C-86",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 6,
+      "stem": "Önerilen çözümün kullanıcı gereksinimlerini karşılaması, kullanıcıların çalışma ortamını nasıl değiştirdiği, kullanıcıları memnun edip etmeyeceği hangi fizibilite türü ile tespit edilir?",
+      "options": {
+        "A": "Teknik fizibilite",
+        "B": "Operasyonel fizibilite",
+        "C": "Ekonomik fizibilite",
+        "D": "Zamanlama fizibilitesi",
+        "E": "Risk fizibilitesi"
+      },
+      "answer": "B",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Operasyonel Fizibilite tanımı 2 dönemde (2021-22, 2025-26) birebir soruldu.",
+      "trapAnalysis": "Çözümün kullanıcı gereksinimlerini karşılaması, çalışma ortamını nasıl değiştirdiği ve kullanıcı memnuniyeti = Operasyonel fizibilite.",
+      "mnemonic": "Kullanıcı memnuniyeti & çalışma ortamı = Operasyonel Fizibilite."
+    },
+    {
+      "id": "YBS305U-C-87",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 7,
+      "stem": "Sipariş, fatura, ödemeler ve benzeri işlemleri gerçekleştiren, yazışmaları yapan ve dosyalayan, siparişleri ve hizmet bilgilerini bilgi sistemine giren dahili sistem kullanıcıları aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yöneticiler",
+        "B": "Tedarikçiler",
+        "C": "Teknik ve profesyonel personel",
+        "D": "Büro ve servis çalışanları",
+        "E": "Taşeronlar"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemi paydaşları (Ağ mimarı, Veritabanı yöneticisi, Teknolojik uzman, Sistem sahipleri, Büro/servis çalışanları) 4 dönemde soruldu!",
+      "trapAnalysis": "Mimar/Uzman/VT yöneticisi = Tasarımcı; Maliyet ve yarar = Sistem sahibi; Sipariş/fatura giren dahili kullanıcı = Büro ve servis çalışanları.",
+      "mnemonic": "Mimar/Uzman = Tasarımcı | Programcı/Yönetici = Kurucu | Para/Yarar = Sahip."
+    },
+    {
+      "id": "YBS305U-C-88",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 8,
+      "stem": "Bilgi sisteminin paydaşlarından olan sistem kurucularından hangisi işletim sistemi düzeyinde yazılımları ve hizmetleri geliştiren, test eden ve uygulayan uzman kişilerdir?",
+      "options": {
+        "A": "Uygulama programcıları",
+        "B": "Sistem programcıları",
+        "C": "Ağ yöneticileri",
+        "D": "Veritabanı programcıları",
+        "E": "Güvenlik yöneticileri"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Sistem Programcıları tanımı 3 dönemde (2023-24, 2024-25, 2025-26) üst üste soruldu!",
+      "trapAnalysis": "İşletim sistemi düzeyinde yazılım ve yeniden kullanılabilir bileşen geliştiren uzmanlar 'Sistem programcıları'dır. Tuzak: Uygulama veya Veritabanı programcısı ile karıştırma.",
+      "mnemonic": "İşletim sistemi (Sistem) + Program geliştiren = SİSTEM PROGRAMCISI."
+    },
+    {
+      "id": "YBS305U-C-89",
+      "unit": 1,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 9,
+      "stem": "Bilgi sisteminin temel paydaşlarından biri olan ve sistemin teknik detaylarıyla değil, sistemin maliyeti ve getireceği yararlarla ilgilenen paydaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sistem kullanıcıları",
+        "B": "Sistem tasarımcıları",
+        "C": "Sistem kurucuları",
+        "D": "Sistem sahipleri",
+        "E": "Sistem analistleri"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Bilgi sistemi paydaşları (Ağ mimarı, Veritabanı yöneticisi, Teknolojik uzman, Sistem sahipleri, Büro/servis çalışanları) 4 dönemde soruldu!",
+      "trapAnalysis": "Mimar/Uzman/VT yöneticisi = Tasarımcı; Maliyet ve yarar = Sistem sahibi; Sipariş/fatura giren dahili kullanıcı = Büro ve servis çalışanları.",
+      "mnemonic": "Mimar/Uzman = Tasarımcı | Programcı/Yönetici = Kurucu | Para/Yarar = Sahip."
+    },
+    {
+      "id": "YBS305U-C-90",
+      "unit": 2,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 10,
+      "stem": "Prototip modelin iteratif yapısının, doğrusal ardışık modelin sistematik yaklaşımıyla kontrol edilmesini sağlayan evrimsel bir model olan bilgi sistemi geliştirme modeli aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Spiral Model",
+        "B": "Doğrusal Ardışık Model",
+        "C": "Artımlı Model",
+        "D": "Çevik Model",
+        "E": "Prototip Model"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Spiral Model (bölümleri, Planlama bölümü ve evrimsel tanımı) 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Prototipin iteratif yapısını doğrusal ardışık modelle kontrol eden evrimsel model = Spiral Model. 6 Bölümü (3M+PRG): Müşteri iletişimi, Mühendislik, Müşteri değerlendirmesi + Planlama, Risk, Gerçekleştirme. Tuzak: 'Scrum' Spiral bölümünden değildir!",
+      "mnemonic": "Spiral = 3M + PRG (Scrum Spiral'de değil Çevik modeldedir!)."
+    },
+    {
+      "id": "YBS305U-C-91",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 11,
+      "stem": "Aşağıdakilerden hangisi anketlerin avantajlarından biridir?",
+      "options": {
+        "A": "Cevap veren kişi sayısı genelde düşüktür.",
+        "B": "Anketler hızlı bir şekilde cevaplanabilir.",
+        "C": "İyi anket hazırlamak zordur.",
+        "D": "Bir kişinin tüm sorulara cevap vermesi garanti edilemez.",
+        "E": "Anketler genelde esnek değildir."
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Anket avantaj/dezavantajları ve Derecelendirme soruları 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Avantaj: Göreceli ucuz çok kişiden veri toplama, hızlı cevaplanma, gizli kimlik, kolay tablo. Dezavantaj: Cevap veren sayısı düşüktür, esnek değildir. Görüş bildirme sorusu = Derecelendirme soruları.",
+      "mnemonic": "Olumlu = Anket Avantajı (Ucuz, Hızlı) | Düşük katılım = Dezavantaj | Görüş = Derecelendirme."
+    },
+    {
+      "id": "YBS305U-C-92",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 12,
+      "stem": "Bilgi sisteminin kullanılacağı işletme hakkında bilgi edinmek için bakılabilecek ilk belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Organizasyon şeması",
+        "B": "Ofis içi yazışmalar",
+        "C": "Muhasebe kayıtları",
+        "D": "Stratejik plan",
+        "E": "İş taslakları"
+      },
+      "answer": "A",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Gerçekleri belirleme teknikleri, ilk belge ve mülakat soruları 4 dönemde soruldu!",
+      "trapAnalysis": "İlk bakılacak belge = Organizasyon şeması; İlk süreç adımı = Problemi belirleme ve analiz (teknik değildir!); Mülakatta kısa/doğrudan cevap = Kapalı uçlu; Örnek/açıklama isteyen derinleştirme = Soruşturma sorusu.",
+      "mnemonic": "İlk Belge = Organizasyon Şeması | Kısa cevap = Kapalı uçlu | Örnek/Neden = Soruşturma."
+    },
+    {
+      "id": "YBS305U-C-93",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 13,
+      "stem": "Sistemin en az kayıp vererek çıktı üretebilme kabiliyeti aşağıdaki sistem gereksinimlerinden hangisini ifade eder?",
+      "options": {
+        "A": "Performans",
+        "B": "Bilgi",
+        "C": "Ekonomi",
+        "D": "Etkinlik",
+        "E": "Servis"
+      },
+      "answer": "D",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Etkinlik gereksinimi 3 dönemde (2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Sistemin en az kayıp vererek çıktı üretebilme kabiliyeti = Etkinlik gereksinimi.",
+      "mnemonic": "En az kayıp = En ETKİN sistem (Etkinlik)."
+    },
+    {
+      "id": "YBS305U-C-94",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 14,
+      "stem": "Proje görevleri arasındaki bağımlılıkları göstermek için kullanılan grafiksel ağ modeli aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kritik yol",
+        "B": "PERT",
+        "C": "Gantt",
+        "D": "GERT",
+        "E": "CPM"
+      },
+      "answer": "B",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-95",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 15,
+      "stem": "Genel olarak kapsamı, proje tanımını, projeye genel bakışı ve bilgi sistemi paydaşları arasında uzlaşmayı içeren ve projede yapılacak olan işlerin özet bir tanımı olan belge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Proje tasarım belgesi",
+        "B": "Proje uygulama belgesi",
+        "C": "Proje tanımlama belgesi",
+        "D": "Proje çizelgeleme belgesi",
+        "E": "Proje kapsam belgesi"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje Kapsam Belgesi 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Kapsamı, proje tanımını, genel bakışı ve paydaş uzlaşmasını içeren ve projede yapılacak işlerin özet tanımı olan belge = Proje kapsam belgesi.",
+      "mnemonic": "Yapılacak işlerin özet tanımı = Proje Kapsam Belgesi (5/5 Banko!)."
+    },
+    {
+      "id": "YBS305U-C-96",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 16,
+      "stem": "Aşağıdakilerden hangisi yüksek maliyetlere katlanmamak için sistem gereksinimlerinin uyması gereken ölçütlerden biri değildir?",
+      "options": {
+        "A": "Tutarlılık",
+        "B": "Tamlık",
+        "C": "Gerçeklenebilirlik",
+        "D": "Genişletilebilirlik",
+        "E": "Gereklilik"
+      },
+      "answer": "D",
+      "freq": "orta",
+      "freqCount": 2,
+      "historyNote": "Sistem gereksinimleri 7 ölçütü 2 dönemde (2021-22 Onaylanabilirlik, 2025-26 Genişletilebilirlik değildir) soruldu.",
+      "trapAnalysis": "7 Ölçüt (3T-2G-DO): Tutarlılık, Tamlık, Takip edilebilirlik, Gerçeklenebilirlik, Gereklilik, Doğruluk, Onaylanabilirlik (testlerde gözlemlenebilir). Tuzak: 'Genişletilebilirlik' bu 7 ölçütte yoktur!",
+      "mnemonic": "3T-2G-DO: Genişletilebilirlik YOK! Testte gözlemlenebilir = Onaylanabilirlik."
+    },
+    {
+      "id": "YBS305U-C-97",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 17,
+      "stem": "Proje yöneticisinin proje ekibinin görevlerini belirlemesi ve ekibin görevlerini anladığından emin olması faaliyeti aşağıdaki başlıklardan hangisi altında toplanır?",
+      "options": {
+        "A": "Çizelgeleme",
+        "B": "Tahminleme",
+        "C": "Organize etme",
+        "D": "İzleme",
+        "E": "Planlama"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 4,
+      "historyNote": "Organize etme, kaynak atama ve Ekip Olgunlaşması 4 dönemde (2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Ekibin görevlerini belirleyip anladığından emin olma = Organize etme (Atanan 5 kaynak: İnsan, Hizmetler, Tesis, Malzeme, Para — Görevler kaynak değildir!). Ekip Olgunlaşması (BEN U): Biçimlendirme, Etkileşim, Norm oluşturma, Uygulama ('Geliştirme' YOK!). Operasyon ve bakım ise SGYD fazıdır, proje yaşam çevrimi faaliyeti değildir.",
+      "mnemonic": "Ekip görevleri = Organize etme | Ekip Olgunlaşması = BEN U (Geliştirme YOK!)."
+    },
+    {
+      "id": "YBS305U-C-98",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 18,
+      "stem": "Projenin fazlara, faaliyetlere ve görevlere hiyerarşik olarak ayrıştırılmasını ifade etmek için kullanılan grafiksel gösterime ne ad verilir?",
+      "options": {
+        "A": "PERT şeması",
+        "B": "Kilometre taşı",
+        "C": "Gantt şeması",
+        "D": "Proje kapsam belgesi",
+        "E": "İş kırılım yapısı"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Proje planlama araçları (Gantt, Karo sembolü, PERT, İKY) 5 dönemin TAMAMINDA soruldu!",
+      "trapAnalysis": "Gantt = takvim üzerinde yatay çubuklar (bağımlılık göstermez), Kilometre taşı = Karo sembolü; PERT = görevler arası bağımlılıkları gösteren ağ modeli; İKY = hiyerarşik ayrıştırma.",
+      "mnemonic": "Gantt = Çubuk + Karo (Kilometre taşı) | PERT = Bağımlılık Ağı | İKY = Hiyerarşi."
+    },
+    {
+      "id": "YBS305U-C-99",
+      "unit": 3,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 19,
+      "stem": "Yönetim, liderlik, teknik ve müşteri ilişkilerini iyi yönetme vasıflarına sahip tecrübeli sistem analistine ne ad verilir?",
+      "options": {
+        "A": "Ağ uzmanı",
+        "B": "Sistem yöneticisi",
+        "C": "Yazılım uzmanı",
+        "D": "Veritabanı yöneticisi",
+        "E": "Proje yöneticisi"
+      },
+      "answer": "E",
+      "freq": "cok",
+      "freqCount": 3,
+      "historyNote": "Proje tanımı, 4 ana unsur ve Proje Yöneticisi tanımı 3 dönemde (2021-22, 2022-23, 2025-26) soruldu.",
+      "trapAnalysis": "Başı sonu olan çalışma = Proje; 4 ana unsur = İnsan, Ürün, Süreç, Proje ('Satış' yoktur!); tecrübeli sistem analisti = Proje yöneticisi.",
+      "mnemonic": "4 Ana Unsur: İ-Ü-S-P (İnsan, Ürün, Süreç, Proje — Satış yok!)."
+    },
+    {
+      "id": "YBS305U-C-100",
+      "unit": 4,
+      "term": "2025-2026 Güz Ara",
+      "qNum": 20,
+      "stem": "Cevaplayana, verilen bir cümle hakkındaki görüşünü belirteceği seçeneklerin sunulduğu sabit formatlı anket sorusu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Önceliklendirme soruları",
+        "B": "Sıralama soruları",
+        "C": "Derecelendirme soruları",
+        "D": "Çoktan seçmeli sorular",
+        "E": "Açık uçlu sorular"
+      },
+      "answer": "C",
+      "freq": "cok",
+      "freqCount": 5,
+      "historyNote": "Anket avantaj/dezavantajları ve Derecelendirme soruları 5 dönemin TAMAMINDA (2021-22, 2022-23, 2023-24, 2024-25, 2025-26) soruldu!",
+      "trapAnalysis": "Avantaj: Göreceli ucuz çok kişiden veri toplama, hızlı cevaplanma, gizli kimlik, kolay tablo. Dezavantaj: Cevap veren sayısı düşüktür, esnek değildir. Görüş bildirme sorusu = Derecelendirme soruları.",
+      "mnemonic": "Olumlu = Anket Avantajı (Ucuz, Hızlı) | Düşük katılım = Dezavantaj | Görüş = Derecelendirme."
+    }
+  ],
+  "kodlamaSorular": [
+    {
+      "id": "K305-1",
+      "unit": 1,
+      "stem": "'DİVAY' kodlamasına göre bilgi sisteminin 5 temel bileşeni arasında YER ALMAYAN uydurma seçenek hangisidir?",
+      "options": {
+        "A": "Donanım kaynakları",
+        "B": "İnsan kaynakları",
+        "C": "Veri kaynakları",
+        "D": "Ağ kaynakları",
+        "E": "Elektrik altyapısı"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 1 · 2021-22 ve 2025-26 sınavlarında test edildi.",
+      "trapAnalysis": "Donanım, İnsan, Veri, Ağ ve Yazılım temel bileşendir; elektrik veya bina değildir.",
+      "mnemonic": "DİVAY = Donanım – İnsan – Veri – Ağ – Yazılım."
+    },
+    {
+      "id": "K305-2",
+      "unit": 1,
+      "stem": "Bir grubun verilen problemi çözmesine oylama, anket, beyin fırtınası ve senaryo geliştirme yöntemleriyle yardımcı olan sistem hangisidir?",
+      "options": {
+        "A": "Kayıt İşleme Sistemleri (KİS)",
+        "B": "Ofis Otomasyon Sistemleri (OOS)",
+        "C": "Yönetim Bilgi Sistemleri (YBS)",
+        "D": "Grup Karar Destek Sistemleri (GKDS)",
+        "E": "Uzman Sistemler (US)"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 1 · 2021-22 ve 2024-25 sınavlarında soruldu.",
+      "trapAnalysis": "YBS yöneticilere rapor sunar; US son kararı karar vericiye bırakmaz; OOS yeni bilgi üretmez.",
+      "mnemonic": "Grup + Oylama + Beyin fırtınası = GKDS."
+    },
+    {
+      "id": "K305-3",
+      "unit": 1,
+      "stem": "Paydaş unvanı şifresine göre aşağıdakilerden hangisi 'Sistem Tasarımcısı' DEĞİL, 'Sistem Kurucusu' grubunda yer alır?",
+      "options": {
+        "A": "Ağ mimarı",
+        "B": "Web mimarı",
+        "C": "Güvenlik uzmanı",
+        "D": "Veritabanı yöneticisi",
+        "E": "Sistem programcısı (İşletim sistemi düzeyi)"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 1 · Sistem programcıları 3 dönem üst üste soruldu.",
+      "trapAnalysis": "Sonunda 'Mimar' veya 'Uzman' + istisna Veritabanı yöneticisi = Tasarımcı; sonunda 'Programcı' veya 'Yönetici' = Kurucu.",
+      "mnemonic": "İşletim sistemi düzeyinde yazılım geliştiren = Sistem Programcısı (Kurucu!)."
+    },
+    {
+      "id": "K305-4",
+      "unit": 1,
+      "stem": "Ham verilerin işlenerek faydalı enformasyona dönüştürülmesi ile elde edilen sürecin sonucuna ne ad verilir?",
+      "options": {
+        "A": "Sistem",
+        "B": "Bilgi",
+        "C": "Bilgi sistemi",
+        "D": "Kaynak",
+        "E": "Veritabanı"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · 3 dönemde (2022-23, 2023-24, 2025-26) birebir soruldu.",
+      "trapAnalysis": "'Faydalı enformasyona dönüştürülmesi sonucu' cümlesi her zaman Bilgi'yi tanımlar.",
+      "mnemonic": "Ham veri işlendi → Çıktı = BİLGİ."
+    },
+    {
+      "id": "K305-5",
+      "unit": 1,
+      "stem": "'KaGeTa - GeKuO' şifresine göre SGYD'nin 1. fazı, Gereksinim Analizi fazının çıktısı ve Operasyon/Bakım fazının amacı sırasıyla hangileridir?",
+      "options": {
+        "A": "Kapsam ve Planlama – Alternatif bir çözüm önerisi – Hataları düzeltme ve yazılım kapasitesini iyileştirme",
+        "B": "Tasarım – Veritabanı – Teknolojiyi tamamen değiştirme",
+        "C": "Gereksinim Analizi – İş beyanı – Maliyeti sıfırlama",
+        "D": "Kurulum ve Dağıtım – Fiziksel tasarım – Kullanıcıları azaltma",
+        "E": "Gerçekleştirme ve Test – Risk fizibilitesi – Arayüz çizme"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 1 · 2021-22, 2023-24 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "Bakım harcanan zamanın %60'ına ulaşır ve iki amacı vardır: hata düzeltme + kapasite iyileştirme.",
+      "mnemonic": "KaGeTa-GeKuO: 1. Kapsam, 2. Gereksinim (Çözüm önerisi), 6. Bakım (Hata+Kapasite)."
+    },
+    {
+      "id": "K305-6",
+      "unit": 1,
+      "stem": "Sistemin teknik detaylarıyla değil maliyeti ve getireceği yararlarla ilgilenen paydaş ile fatura/sipariş giren dahili kullanıcılar sırasıyla hangileridir?",
+      "options": {
+        "A": "Sistem analisti – Tedarikçiler",
+        "B": "Sistem sahipleri – Büro ve servis çalışanları",
+        "C": "Sistem kurucuları – Müşteriler",
+        "D": "Sistem tasarımcıları – Taşeronlar",
+        "E": "Ağ mimarları – Yöneticiler"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 1 · 2024-25 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "Müşteriler ve tedarikçiler 'harici' kullanıcıdır; fatura/sipariş girenler dahili 'büro ve servis çalışanları'dır.",
+      "mnemonic": "Para/Yarar = Sistem Sahibi | Fatura/Sipariş giren = Büro/Servis Çalışanı."
+    },
+    {
+      "id": "K305-7",
+      "unit": 1,
+      "stem": "Sistem analistinin sahip olması gereken özellikler arasında ZORUNLU OLMAYAN, sınavda çeldirici olarak sorulan madde hangisidir?",
+      "options": {
+        "A": "İş süreçleri ve terminolojisi konusunda genel bilgi",
+        "B": "Bilgi teknolojileri bilgisi",
+        "C": "Programlama deneyimi ve uzmanlığı",
+        "D": "İleri seviyede matematik ve istatistik bilgisi",
+        "E": "Karakter, etik ve iyi iletişim becerileri"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 1 · 2022-23 sınavında soruldu.",
+      "trapAnalysis": "Analist iş ve BT köprüsü kurar; ileri düzey matematik/istatistik şart değildir.",
+      "mnemonic": "Analist = İş + BT + İletişim + Programlama (İleri matematik şart değil!)."
+    },
+    {
+      "id": "K305-8",
+      "unit": 2,
+      "stem": "'3M + PRG' şifresine göre Spiral Model'in 6 bölümü arasında YER ALMAYIP Çevik (Agile) yaklaşımda bulunan kavram hangisidir?",
+      "options": {
+        "A": "Planlama",
+        "B": "Risk analizi",
+        "C": "Mühendislik",
+        "D": "Müşteri iletişimi",
+        "E": "Scrum"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 2 · 2023-24 ve 2024-25 sınavlarında birebir soruldu.",
+      "trapAnalysis": "Spiral Model 6 bölüm: Müşteri iletişimi, Mühendislik, Müşteri değerlendirmesi, Planlama, Risk analizi, Gerçekleştirme/kurulum.",
+      "mnemonic": "3M + PRG içinde SCRUM yoktur!"
+    },
+    {
+      "id": "K305-9",
+      "unit": 2,
+      "stem": "İlk uygulamanın oluşturularak kullanıcı görüşüne başvurulması ve son sistem geliştirilinceye kadar birçok sürüm oluşturulması fikrine dayanan model hangisidir?",
+      "options": {
+        "A": "Doğrusal Ardışık Model",
+        "B": "Prototip Model",
+        "C": "Artımlı Model",
+        "D": "Spiral Model",
+        "E": "Bileşen Tabanlı Model"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 2 · 2023-24 ve 2024-25 sınavlarında soruldu.",
+      "trapAnalysis": "Prototip diğer modellere alternatif değildir (sadece gereksinim için); birçok ara sürüm ise Artımlı Model'dir.",
+      "mnemonic": "Artan ara sürümler = Artımlı Model."
+    },
+    {
+      "id": "K305-10",
+      "unit": 2,
+      "stem": "Prototip modelin iteratif yapısının, doğrusal ardışık modelin sistematik yaklaşımıyla kontrol edilmesini sağlayan evrimsel model hangisidir?",
+      "options": {
+        "A": "Spiral Model",
+        "B": "Doğrusal Ardışık Model",
+        "C": "Çevik Model",
+        "D": "Artımlı Model",
+        "E": "Scrum"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 2 · 2025-26 sınavında birebir soruldu.",
+      "trapAnalysis": "Evrimsel model + Prototip + Doğrusal birleşimi denince tek cevap Spiral Model'dir.",
+      "mnemonic": "Prototip + Doğrusal = Evrimsel SPİRAL."
+    },
+    {
+      "id": "K305-11",
+      "unit": 2,
+      "stem": "Yeniden kullanılabilen ve web tabanlı programlar veya başka internet programları tarafından çağrılabilen program parçalarına ne ad verilir?",
+      "options": {
+        "A": "JSON",
+        "B": "XML",
+        "C": "Portal",
+        "D": "Web servis",
+        "E": "Extranet"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 2 · 3 dönemde (2022-23, 2023-24, 2024-25) soruldu.",
+      "trapAnalysis": "JSON ve XML veri formatlarıdır; internet programlarınca çağrılan program parçası Web servis'tir.",
+      "mnemonic": "Web'den çağrılan parça = Web Servis."
+    },
+    {
+      "id": "K305-12",
+      "unit": 2,
+      "stem": "Sistem geliştirme modelindeki fazların yönetilip belgelenmesi ve çıktıların yönetilmesi için kullanılan araç hangisidir?",
+      "options": {
+        "A": "Arayüz oluşturma araçları",
+        "B": "Süreç yönetim araçları",
+        "C": "Yardım yazarlığı araçları",
+        "D": "Sürüm kontrol",
+        "E": "Ara katman yazılımları"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 2 · 3 dönemde (2022-23, 2023-24, 2024-25) birebir soruldu.",
+      "trapAnalysis": "Versiyon saklayan = Sürüm kontrol; VT ve ağa bağlayan = Ara katman; faz belgeleyen = Süreç yönetim araçları.",
+      "mnemonic": "Faz + Belge + Çıktı = SÜREÇ YÖNETİM araçları."
+    },
+    {
+      "id": "K305-13",
+      "unit": 2,
+      "stem": "İçinde veri ve metotları bulunduran, yapısı bir sınıf (class) içinde tanımlanan yeniden kullanılabilir bileşen ile yazılımları farklı VT/ağlara entegre eden araç sırasıyla hangileridir?",
+      "options": {
+        "A": "Nesne – Ara katman yazılımları",
+        "B": "Fonksiyon – Test araçları",
+        "C": "Kayıt – Sürüm kontrol",
+        "D": "Model – Diyagram araçları",
+        "E": "Küme – Kalite yönetim araçları"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 2 · Nesne 2 kez, Ara katman 2023-24'te soruldu.",
+      "trapAnalysis": "Class içinde veri+metot = Nesne; farklı VT ve ağlara hızlı entegrasyon = Ara katman (Middleware).",
+      "mnemonic": "Class içi = Nesne | Ortadaki bağlayıcı = Ara katman."
+    },
+    {
+      "id": "K305-14",
+      "unit": 2,
+      "stem": "Sadece gereksinim oluşturma aşamasında kullanıldığı için diğer modellere alternatif olmayan model ile sistem geliştirme modeli OLMAYAN uydurma şık sırasıyla hangileridir?",
+      "options": {
+        "A": "Spiral – Çevik",
+        "B": "Prototip Model – Matematik Model",
+        "C": "Artımlı – Şelale",
+        "D": "Bileşen Tabanlı – Scrum",
+        "E": "Doğrusal Ardışık – Prototip"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 2 · 2021-22 sınavında her ikisi de soruldu.",
+      "trapAnalysis": "6 model içinde 'Matematik Model' yoktur; 'Prototip Model' ise sadece gereksinim için olup alternatif değildir.",
+      "mnemonic": "Alternatif değil = Prototip | Hiç yok = Matematik Model."
+    },
+    {
+      "id": "K305-15",
+      "unit": 3,
+      "stem": "5 sınavın tamamında sorulan 'kapsamı, proje tanımını, genel bakışı, paydaş uzlaşmasını içeren ve projede yapılacak işlerin özet tanımı' olan belge hangisidir?",
+      "options": {
+        "A": "İş kırılım yapısı (İKY)",
+        "B": "Proje kapsam belgesi",
+        "C": "Gantt şeması",
+        "D": "PERT şeması",
+        "E": "Kilometre taşı"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · 5 dönemin TAMAMINDA soruldu (5/5).",
+      "trapAnalysis": "Sorunun kökünde 'yapılacak olan işlerin özet bir tanımı' geçerse kesinlikle Proje kapsam belgesidir.",
+      "mnemonic": "Özet tanım + Uzlaşma = Proje Kapsam Belgesi."
+    },
+    {
+      "id": "K305-16",
+      "unit": 3,
+      "stem": "Proje görevlerini takvim üzerinde yatay çubuklarla gösteren araç ile kilometre taşlarının bu şemadaki sembolü sırasıyla hangisidir?",
+      "options": {
+        "A": "PERT şeması – Ok",
+        "B": "Gantt şeması – Karo",
+        "C": "İKY – Nokta",
+        "D": "CPM – Çizgi",
+        "E": "GERT – Çubuk"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · Gantt ve Karo sembolü 3 dönemde soruldu.",
+      "trapAnalysis": "Görevler arası bağımlılıkları gösteren PERT'tir; Gantt bağımlılık göstermez ve kilometre taşı Karo (baklava) ile gösterilir.",
+      "mnemonic": "Gantt = Çubuk + Karo (baklava) | PERT = Bağımlılık ağı."
+    },
+    {
+      "id": "K305-17",
+      "unit": 3,
+      "stem": "McLeod ve Smith'in ekip olgunlaşması aşamalarını özetleyen 'BEN U' şifresine göre aşağıdakilerden hangisi bu aşamalardan biri DEĞİLDİR?",
+      "options": {
+        "A": "Biçimlendirme",
+        "B": "Etkileşim",
+        "C": "Norm oluşturma",
+        "D": "Uygulama",
+        "E": "Geliştirme"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 3 · 2023-24 ve 2024-25 sınavlarında birebir soruldu.",
+      "trapAnalysis": "Ekip olgunlaşmasında 'Geliştirme' veya 'Planlama' diye bir aşama yoktur.",
+      "mnemonic": "BEN U = Biçimlendirme → Etkileşim → Norm → Uygulama."
+    },
+    {
+      "id": "K305-18",
+      "unit": 3,
+      "stem": "Proje yöneticisinin proje ekibinin görevlerini belirlemesi ve ekibin görevlerini anladığından emin olması faaliyeti ile bu faaliyette atanan kaynaklardan OLMAYAN şık sırasıyla hangisidir?",
+      "options": {
+        "A": "Planlama – Para",
+        "B": "Organize etme – Görevler",
+        "C": "Çizelgeleme – İnsan",
+        "D": "İzleme – Hizmetler",
+        "E": "Tahminleme – Tesisler ve cihazlar"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · Organize etme 3 kez, atanan kaynak olmayan (Görevler) 2022-23'te soruldu.",
+      "trapAnalysis": "Atanan 5 kaynak: İnsan, Hizmetler, Tesis/Cihaz, Malzeme, Para. 'Görevler' kaynak değildir!",
+      "mnemonic": "Görev belirleme = Organize etme | Görevler kaynak değildir!"
+    },
+    {
+      "id": "K305-19",
+      "unit": 3,
+      "stem": "Proje yaşam çevrimi faaliyetleri (8 faaliyet) arasında YER ALMAYIP SGYD fazı olan seçenek ile proje yönetim yazılımı OLMAYAN araç sırasıyla hangileridir?",
+      "options": {
+        "A": "Planlama – MS Project",
+        "B": "Operasyon ve bakım – MS Visio",
+        "C": "Kapatma – Primavera P6",
+        "D": "Tahminleme – Jira",
+        "E": "Çizelgeleme – Daptiv PPM"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 3 · Operasyon ve bakım (2024-25), MS Visio (2021-22, 2023-24) soruldu.",
+      "trapAnalysis": "Operasyon ve bakım SGYD'nin son fazıdır; MS Visio ise diyagram çizim aracıdır.",
+      "mnemonic": "Yaşam çevriminde yok = Operasyon/Bakım | Yazılım değil = MS Visio."
+    },
+    {
+      "id": "K305-20",
+      "unit": 3,
+      "stem": "Önerilen çözümün kullanıcı gereksinimlerini karşılaması, çalışma ortamını nasıl değiştirdiği ve kullanıcı memnuniyetini inceleyen fizibilite türü hangisidir?",
+      "options": {
+        "A": "Teknik fizibilite",
+        "B": "Ekonomik fizibilite",
+        "C": "Operasyonel fizibilite",
+        "D": "Zamanlama fizibilitesi",
+        "E": "Risk fizibilitesi"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 3 · 2021-22 ve 2025-26 sınavlarında birebir soruldu.",
+      "trapAnalysis": "Maliyet = Ekonomik; ekip/donanım yeterliliği = Teknik; kullanıcı memnuniyeti = Operasyonel fizibilite.",
+      "mnemonic": "Kullanıcı memnuniyeti & işleyiş = OPERASYONEL fizibilite."
+    },
+    {
+      "id": "K305-21",
+      "unit": 3,
+      "stem": "Etkin bir proje yönetiminin odaklandığı 4 ana unsur ('İ-Ü-S-P') arasında YER ALMAYAN kavram ile projenin faz/görevlere hiyerarşik ayrıştırılması sırasıyla hangisidir?",
+      "options": {
+        "A": "Satış – İş kırılım yapısı (İKY)",
+        "B": "İnsan – PERT şeması",
+        "C": "Ürün – Gantt şeması",
+        "D": "Süreç – Kilometre taşı",
+        "E": "Proje – Kapsam belgesi"
+      },
+      "answer": "A",
+      "historyNote": "Ünite 3 · 2021-22 ve 2025-26 sınavlarında soruldu.",
+      "trapAnalysis": "4 ana unsur İnsan, Ürün, Süreç ve Proje'dir ('Satış' yoktur). Hiyerarşik ayrıştırma = İKY.",
+      "mnemonic": "İ-Ü-S-P (Satış yok!) | Hiyerarşik ayrıştırma = İKY."
+    },
+    {
+      "id": "K305-22",
+      "unit": 4,
+      "stem": "5 sınavın tamamında sorulan Anket tekniğinin AVANTAJI olup DEZAVANTAJI olmayan özellik hangisidir?",
+      "options": {
+        "A": "Anketlerin genelde esnek olmaması",
+        "B": "Cevap veren kişi sayısının genelde düşük olması",
+        "C": "Göreceli ucuz olarak çok sayıda kişiden hızlı veri toplanabilmesi",
+        "D": "İyi anket hazırlamanın zor olması",
+        "E": "Tüm sorulara cevap verilmesinin garanti edilememesi"
+      },
+      "answer": "C",
+      "historyNote": "Ünite 4 · 5 dönemin TAMAMINDA anket soruldu (5/5).",
+      "trapAnalysis": "Olumlu ifadeler (ucuz, hızlı, çok kişi, gizli kimlik) avantaj; diğer olumsuz ifadeler dezavantajdır.",
+      "mnemonic": "Anket = Ucuz + Hızlı + Çok Kişi (Avantaj) | Düşük katılım (Dezavantaj)."
+    },
+    {
+      "id": "K305-23",
+      "unit": 4,
+      "stem": "Sistemin 'en az kayıp vererek çıktı üretebilme kabiliyeti' hangi sistem gereksinimi çeşidini ifade eder?",
+      "options": {
+        "A": "Performans gereksinimi",
+        "B": "Bilgi gereksinimi",
+        "C": "Ekonomi gereksinimi",
+        "D": "Etkinlik gereksinimi",
+        "E": "Servis gereksinimi"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 4 · 3 dönem üst üste (2023-24, 2024-25, 2025-26) birebir soruldu!",
+      "trapAnalysis": "Performans hızla/kapasiteyle, Ekonomi maliyetle, Etkinlik ise 'en az kayıp' ile ilgilidir.",
+      "mnemonic": "En az kayıp = En ETKİN (Etkinlik)."
+    },
+    {
+      "id": "K305-24",
+      "unit": 4,
+      "stem": "Ortak Gereksinim Planlaması (JAD) toplantılarında grup çatışmalarını çözen lider rolü ve JAD katılımcısı OLMAYAN grup sırasıyla hangileridir?",
+      "options": {
+        "A": "Sponsor – Yazıcı",
+        "B": "Kolaylaştırıcı – Müşteri / Harici Kullanıcılar",
+        "C": "Yönetici – BT Çalışanları",
+        "D": "Yazıcı – Kullanıcı",
+        "E": "BT Çalışanı – Sponsor"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · JAD katılımcıları 2022-23, 2023-24 ve 2024-25'te soruldu.",
+      "trapAnalysis": "JAD iç paydaşlarla yapılır; dışarıdaki 'Müşteri' ve 'Harici Kullanıcılar' katılımcı değildir!",
+      "mnemonic": "Çatışma çözen = Kolaylaştırıcı | JAD'da Müşteri/Harici YOK!"
+    },
+    {
+      "id": "K305-25",
+      "unit": 4,
+      "stem": "'3T - 2G - DO' kodlamasına göre yüksek maliyetlere katlanmamak için uyulması gereken 7 ölçüt arasında YER ALMAYAN şık hangisidir?",
+      "options": {
+        "A": "Tutarlılık ve Tamlık",
+        "B": "Gerçeklenebilirlik ve Gereklilik",
+        "C": "Doğruluk ve Onaylanabilirlik",
+        "D": "Takip edilebilirlik",
+        "E": "Genişletilebilirlik"
+      },
+      "answer": "E",
+      "historyNote": "Ünite 4 · 2025-26 sınavında soruldu.",
+      "trapAnalysis": "7 ölçütte 2 tane G vardır (Gerçeklenebilirlik, Gereklilik); 'Genişletilebilirlik' yoktur!",
+      "mnemonic": "3T-2G-DO: Genişletilebilirlik YOK!"
+    },
+    {
+      "id": "K305-26",
+      "unit": 4,
+      "stem": "Kontrat niteliğindeki 'Gereksinim Tanımları Belgesi'nde YER ALMAYAN özellik ile işletme hakkında bakılacak İLK belge sırasıyla hangileridir?",
+      "options": {
+        "A": "İşlevsel gereksinimler – Muhasebe kayıtları",
+        "B": "Lojistik gereksinimler – Organizasyon şeması",
+        "C": "Arayüz gereksinimleri – Stratejik plan",
+        "D": "Sınırlayan gereksinimler – Ofis içi yazışmalar",
+        "E": "İşlevsel olmayan gereksinimler – İş taslakları"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · Lojistik (2022-23, 2023-24), İlk belge Organizasyon şeması (2025-26) soruldu.",
+      "trapAnalysis": "Gereksinim tanımları belgesinde 'Lojistik gereksinimler' yoktur; ilk belge ise Organizasyon şemasıdır.",
+      "mnemonic": "Belgede 'Lojistik' YOK | İlk belge = Organizasyon Şeması."
+    },
+    {
+      "id": "K305-27",
+      "unit": 4,
+      "stem": "Sabit formatlı anketlerde verilen cümle hakkındaki görüşün belirtildiği sorular ile mülakatta kısa/doğrudan cevap beklenen sorular sırasıyla hangileridir?",
+      "options": {
+        "A": "Sıralama – Açık uçlu",
+        "B": "Derecelendirme – Kapalı uçlu",
+        "C": "Çoktan seçmeli – Soruşturma",
+        "D": "Önceliklendirme – Serbest",
+        "E": "Açık uçlu – Piramit"
+      },
+      "answer": "B",
+      "historyNote": "Ünite 4 · Derecelendirme (2022-23, 2025-26), Kapalı uçlu (2024-25) soruldu.",
+      "trapAnalysis": "Görüş belirten = Derecelendirme; Kısa/doğrudan = Kapalı uçlu; 'Neden?' / örnek isteyen = Soruşturma.",
+      "mnemonic": "Görüş = Derecelendirme | Kısa/Doğrudan = Kapalı uçlu."
+    },
+    {
+      "id": "K305-28",
+      "unit": 4,
+      "stem": "Gereksinim belirleme sürecinin ilk adımı olup 7 'gerçekleri belirleme tekniği' arasında yer almayan kavram hangisidir?",
+      "options": {
+        "A": "Anket",
+        "B": "Mülakat",
+        "C": "İş ortamının gözlemlenmesi",
+        "D": "Problemi belirleme ve analiz",
+        "E": "Araştırma ve yerinde ziyaret"
+      },
+      "answer": "D",
+      "historyNote": "Ünite 4 · 2021-22 ve 2022-23 sınavlarında her iki açıdan da soruldu.",
+      "trapAnalysis": "Problemi belirleme ve analiz sürecin 1. adımıdır (Ishikawa), bilgi toplama/gerçekleri belirleme tekniklerinden biri değildir.",
+      "mnemonic": "İlk adım = Problemi belirleme ve analiz (Teknik değildir!)."
+    }
+  ]
+}
