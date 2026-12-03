@@ -533,45 +533,48 @@ function renderSonuclarTab() {
       `;
     }).join("");
 
+    const freqClass = currentQ.freq ? `freq-${currentQ.freq}` : "freq-az";
     ankiHtml = `
-      <div class="anki-card">
-        <div class="q-meta" style="margin-bottom:10px;">
-          <span class="q-num">Kart ${state.ankiIndex + 1} / ${poolIds.length}</span>
-          <span class="badge badge-unit">Ünite ${currentQ.unit}</span>
-          ${currentQ.term ? `<span class="badge badge-term">${escapeHtml(currentQ.term)}</span>` : `<span class="badge badge-term">Kodlama Havuzu</span>`}
-          <span class="badge badge-term">Tekrar: ${cardMeta.reps}</span>
+      <article class="q-card ${freqClass}" style="margin-bottom:0;">
+        <div class="q-head">
+          <div class="q-meta">
+            <span class="q-num">Kart ${state.ankiIndex + 1} / ${poolIds.length}</span>
+            <span class="badge badge-unit">Ünite ${currentQ.unit}</span>
+            ${currentQ.term ? `<span class="badge badge-term">${escapeHtml(currentQ.term)} · S${currentQ.qNum}</span>` : `<span class="badge badge-term">Kodlama Havuzu</span>`}
+            ${currentQ.freq ? `<span class="badge badge-${currentQ.freq}">${freqLabel(currentQ.freq, currentQ.freqCount)}</span>` : ""}
+            <span class="badge badge-term">Tekrar: ${cardMeta.reps}</span>
+          </div>
+          <button class="btn" id="removeAnkiBtn" style="padding:4px 10px; font-size:12px;">🗑️ Kuyruktan Kaldır</button>
         </div>
-        <div class="q-stem">${escapeHtml(currentQ.stem)}</div>
-        <div class="options-list" style="margin-bottom:12px;">
-          ${optButtonsHtml}
+        <div class="q-body">
+          <div class="q-stem">${escapeHtml(currentQ.stem)}</div>
+          <div class="options-list" style="margin-bottom:12px;">
+            ${optButtonsHtml}
+          </div>
+          ${!isAnswered ? `
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-primary" id="revealAnkiBtn">👁️ Şık Seçmeden Cevabı Göster</button>
+            </div>
+          ` : `
+            <div style="background:${state.ankiSelectedOpt === currentQ.answer ? "#dcfce7" : "#fef2f2"}; border:1px solid ${state.ankiSelectedOpt === currentQ.answer ? "#16a34a" : "#fca5a5"}; border-radius:8px; padding:9px 12px; font-weight:700; color:${state.ankiSelectedOpt === currentQ.answer ? "#14532d" : "#7f1d1d"}; margin-bottom:10px;">
+              ${state.ankiSelectedOpt
+                ? (state.ankiSelectedOpt === currentQ.answer ? "✅ Doğru! " : `❌ Yanlış (Seçiminiz: ${state.ankiSelectedOpt}). `)
+                : ""}Doğru Cevap: ${currentQ.answer}) ${escapeHtml(currentQ.options[currentQ.answer])}
+            </div>
+            <div class="explain-grid">
+              <div class="exp-box exp-hist"><h4>📌 Tekrar Durumu ve Geçmişi</h4><div>${escapeHtml(currentQ.historyNote)}</div></div>
+              <div class="exp-box exp-trap"><h4>🧠 Sınav Mantığı ve Tuzak Analizi</h4><div>${escapeHtml(currentQ.trapAnalysis)}</div></div>
+              <div class="exp-box exp-mnem"><h4>🔑 Pratik Kodlama / Hafıza Şifresi</h4><div>${escapeHtml(currentQ.mnemonic)}</div></div>
+            </div>
+            <div class="anki-actions">
+              <button class="anki-rate-btn rate-again" data-rate="again">Tekrar<span>1 dakika</span></button>
+              <button class="anki-rate-btn rate-hard" data-rate="hard">Zor<span>~12 saat</span></button>
+              <button class="anki-rate-btn rate-good" data-rate="good">İyi<span>1+ gün</span></button>
+              <button class="anki-rate-btn rate-easy" data-rate="easy">Kolay<span>4+ gün</span></button>
+            </div>
+          `}
         </div>
-        ${!isAnswered ? `
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="btn btn-primary" id="revealAnkiBtn">👁️ Şık Seçmeden Cevabı Göster</button>
-            <button class="btn" id="removeAnkiBtn">🗑️ Kuyruktan Kaldır</button>
-          </div>
-        ` : `
-          <div style="background:${state.ankiSelectedOpt === currentQ.answer ? "#dcfce7" : "#fef2f2"}; border:1px solid ${state.ankiSelectedOpt === currentQ.answer ? "#16a34a" : "#fca5a5"}; border-radius:8px; padding:9px 12px; font-weight:700; color:${state.ankiSelectedOpt === currentQ.answer ? "#14532d" : "#7f1d1d"}; margin-bottom:10px;">
-            ${state.ankiSelectedOpt
-              ? (state.ankiSelectedOpt === currentQ.answer ? "✅ Doğru! " : `❌ Yanlış (Seçiminiz: ${state.ankiSelectedOpt}). `)
-              : ""}Doğru Cevap: ${currentQ.answer}) ${escapeHtml(currentQ.options[currentQ.answer])}
-          </div>
-          <div class="explain-grid">
-            <div class="exp-box exp-hist"><h4>📌 Tekrar Durumu ve Geçmişi</h4><div>${escapeHtml(currentQ.historyNote)}</div></div>
-            <div class="exp-box exp-trap"><h4>🧠 Sınav Mantığı ve Tuzak Analizi</h4><div>${escapeHtml(currentQ.trapAnalysis)}</div></div>
-            <div class="exp-box exp-mnem"><h4>🔑 Pratik Kodlama / Hafıza Şifresi</h4><div>${escapeHtml(currentQ.mnemonic)}</div></div>
-          </div>
-          <div class="anki-actions">
-            <button class="anki-rate-btn rate-again" data-rate="again">Tekrar<span>1 dakika</span></button>
-            <button class="anki-rate-btn rate-hard" data-rate="hard">Zor<span>~12 saat</span></button>
-            <button class="anki-rate-btn rate-good" data-rate="good">İyi<span>1+ gün</span></button>
-            <button class="anki-rate-btn rate-easy" data-rate="easy">Kolay<span>4+ gün</span></button>
-          </div>
-          <div style="margin-top:10px; display:flex; justify-content:flex-end;">
-            <button class="btn" id="removeAnkiBtn">🗑️ Kuyruktan Kaldır</button>
-          </div>
-        `}
-      </div>
+      </article>
     `;
   } else {
     ankiHtml = `
