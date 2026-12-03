@@ -13,6 +13,10 @@ const state = {
   kodlamaAnswers: {},
   kodlamaSubmitted: false,
   ankiRevealed: false,
+  ankiSelectedOpt: null,
+  ankiFilterMode: "due", // due | all
+  ankiUnitFilter: "all", // all | 1 | 2 | 3 | 4
+  ankiIndex: 0,
   persisted: loadPersisted()
 };
 
@@ -133,6 +137,8 @@ async function selectCourse(code) {
   state.kodlamaAnswers = {};
   state.kodlamaSubmitted = false;
   state.ankiRevealed = false;
+  state.ankiSelectedOpt = null;
+  state.ankiIndex = 0;
 
   renderTopbar();
   render();
@@ -417,6 +423,8 @@ function rateAnkiCard(qId, rating) {
   }
   card.lastRating = rating;
   state.ankiRevealed = false;
+  state.ankiSelectedOpt = null;
+  state.ankiIndex = 0;
   savePersisted();
   render();
 }
@@ -426,6 +434,7 @@ function removeFromAnki(qId) {
   delete store.anki[qId];
   delete store.starred[qId];
   state.ankiRevealed = false;
+  state.ankiSelectedOpt = null;
   savePersisted();
   render();
 }
@@ -449,7 +458,16 @@ function renderSonuclarTab() {
   const now = Date.now();
   const allAnkiIds = Object.keys(store.anki).filter(id => qMap[id]);
   const dueIds = allAnkiIds.filter(id => store.anki[id].dueAt <= now).sort((a, b) => store.anki[a].dueAt - store.anki[b].dueAt);
-  const currentId = dueIds[0] || null;
+
+  let poolIds = state.ankiFilterMode === "all" ? [...allAnkiIds] : [...dueIds];
+  if (state.ankiUnitFilter !== "all") {
+    const uNum = Number(state.ankiUnitFilter);
+    poolIds = poolIds.filter(id => qMap[id].unit === uNum);
+  }
+  if (state.ankiIndex >= poolIds.length) state.ankiIndex = 0;
+  if (state.ankiIndex < 0) state.ankiIndex = Math.max(0, poolIds.length - 1);
+
+  const currentId = poolIds[state.ankiIndex] || null;
   const currentQ = currentId ? qMap[currentId] : null;
 
   const unitRows = data.units.map(u => {
@@ -476,29 +494,67 @@ function renderSonuclarTab() {
       `).join("")
     : `<tr><td colspan="4" style="color:var(--muted)">Henüz kaydedilmiş test sonucu yok. Test çözdükten sonra "Testi Bitir &amp; Neti Kaydet" butonuna basın.</td></tr>`;
 
+  const ankiFilterBar = `
+    <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px;">
+      <select class="select-input" id="ankiModeSelect">
+        <option value="due" ${state.ankiFilterMode === "due" ? "selected" : ""}>Bekleyen Kartlar (${dueIds.length})</option>
+        <option value="all" ${state.ankiFilterMode === "all" ? "selected" : ""}>Tüm Anki Kartları (${allAnkiIds.length})</option>
+      </select>
+      <select class="select-input" id="ankiUnitSelect">
+        <option value="all" ${state.ankiUnitFilter === "all" ? "selected" : ""}>Tüm Üniteler</option>
+        <option value="1" ${state.ankiUnitFilter === "1" ? "selected" : ""}>Ünite 1</option>
+        <option value="2" ${state.ankiUnitFilter === "2" ? "selected" : ""}>Ünite 2</option>
+        <option value="3" ${state.ankiUnitFilter === "3" ? "selected" : ""}>Ünite 3</option>
+        <option value="4" ${state.ankiUnitFilter === "4" ? "selected" : ""}>Ünite 4</option>
+      </select>
+      ${poolIds.length > 1 ? `
+        <button class="btn" id="prevAnkiBtn">⬅️ Önceki</button>
+        <span style="font-size:12.5px; font-weight:700; color:var(--muted);">${state.ankiIndex + 1} / ${poolIds.length}</span>
+        <button class="btn" id="nextAnkiBtn">Sonraki ➡️</button>
+      ` : ""}
+    </div>
+  `;
+
   let ankiHtml = "";
   if (currentQ) {
     const cardMeta = store.anki[currentQ.id];
+    const isAnswered = state.ankiRevealed;
+    const optButtonsHtml = ["A", "B", "C", "D", "E"].map(k => {
+      let cls = "opt-btn";
+      if (isAnswered) {
+        if (k === currentQ.answer) cls += " correct";
+        else if (k === state.ankiSelectedOpt && state.ankiSelectedOpt !== currentQ.answer) cls += " wrong";
+      }
+      return `
+        <button class="${cls}" ${isAnswered ? "disabled" : ""} data-anki-opt="${k}">
+          <span class="opt-key">${k}</span>
+          <span>${escapeHtml(currentQ.options[k])}</span>
+        </button>
+      `;
+    }).join("");
+
     ankiHtml = `
       <div class="anki-card">
         <div class="q-meta" style="margin-bottom:10px;">
-          <span class="q-num">Anki Tekrar (${dueIds.length} kart bekliyor)</span>
+          <span class="q-num">Kart ${state.ankiIndex + 1} / ${poolIds.length}</span>
           <span class="badge badge-unit">Ünite ${currentQ.unit}</span>
-          ${currentQ.term ? `<span class="badge badge-term">${escapeHtml(currentQ.term)}</span>` : ""}
+          ${currentQ.term ? `<span class="badge badge-term">${escapeHtml(currentQ.term)}</span>` : `<span class="badge badge-term">Kodlama Havuzu</span>`}
           <span class="badge badge-term">Tekrar: ${cardMeta.reps}</span>
         </div>
         <div class="q-stem">${escapeHtml(currentQ.stem)}</div>
-        <div style="font-size:13px; color:var(--muted); margin-bottom:12px;">
-          ${["A","B","C","D","E"].map(k => `<div><strong>${k})</strong> ${escapeHtml(currentQ.options[k])}</div>`).join("")}
+        <div class="options-list" style="margin-bottom:12px;">
+          ${optButtonsHtml}
         </div>
-        ${!state.ankiRevealed ? `
+        ${!isAnswered ? `
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="btn btn-primary" id="revealAnkiBtn">👁️ Cevabı &amp; 3 Kutuyu Göster</button>
+            <button class="btn btn-primary" id="revealAnkiBtn">👁️ Şık Seçmeden Cevabı Göster</button>
             <button class="btn" id="removeAnkiBtn">🗑️ Kuyruktan Kaldır</button>
           </div>
         ` : `
-          <div style="background:#dcfce7; border:1px solid #16a34a; border-radius:8px; padding:9px 12px; font-weight:700; color:#14532d; margin-bottom:10px;">
-            Doğru Cevap: ${currentQ.answer}) ${escapeHtml(currentQ.options[currentQ.answer])}
+          <div style="background:${state.ankiSelectedOpt === currentQ.answer ? "#dcfce7" : "#fef2f2"}; border:1px solid ${state.ankiSelectedOpt === currentQ.answer ? "#16a34a" : "#fca5a5"}; border-radius:8px; padding:9px 12px; font-weight:700; color:${state.ankiSelectedOpt === currentQ.answer ? "#14532d" : "#7f1d1d"}; margin-bottom:10px;">
+            ${state.ankiSelectedOpt
+              ? (state.ankiSelectedOpt === currentQ.answer ? "✅ Doğru! " : `❌ Yanlış (Seçiminiz: ${state.ankiSelectedOpt}). `)
+              : ""}Doğru Cevap: ${currentQ.answer}) ${escapeHtml(currentQ.options[currentQ.answer])}
           </div>
           <div class="explain-grid">
             <div class="exp-box exp-hist"><h4>📌 Tekrar Durumu ve Geçmişi</h4><div>${escapeHtml(currentQ.historyNote)}</div></div>
@@ -511,15 +567,23 @@ function renderSonuclarTab() {
             <button class="anki-rate-btn rate-good" data-rate="good">İyi<span>1+ gün</span></button>
             <button class="anki-rate-btn rate-easy" data-rate="easy">Kolay<span>4+ gün</span></button>
           </div>
+          <div style="margin-top:10px; display:flex; justify-content:flex-end;">
+            <button class="btn" id="removeAnkiBtn">🗑️ Kuyruktan Kaldır</button>
+          </div>
         `}
       </div>
     `;
   } else {
     ankiHtml = `
-      <div style="padding:14px; background:#f8fafc; border:1px dashed #cbd5e1; border-radius:10px; color:var(--muted); font-size:13.5px;">
-        ${allAnkiIds.length === 0
-          ? "Anki kuyruğunuz şu an boş. Testlerde yanlış yaptığınız veya ⭐ ile işaretlediğiniz sorular otomatik buraya eklenir."
-          : `Harika! Toplam ${allAnkiIds.length} Anki kartınızın bugünkü tüm tekrarları tamamlandı.`}
+      <div style="padding:14px; background:#f8fafc; border:1px dashed #cbd5e1; border-radius:10px; color:var(--muted); font-size:13.5px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+        <span>
+          ${allAnkiIds.length === 0
+            ? "Anki kuyruğunuz şu an boş. Testlerde yanlış yaptığınız veya ⭐ ile işaretlediğiniz sorular otomatik buraya eklenir."
+            : (state.ankiUnitFilter !== "all"
+                ? `Ünite ${state.ankiUnitFilter} için ${state.ankiFilterMode === "due" ? "bekleyen" : "kayıtlı"} Anki kartı bulunmuyor.`
+                : `Harika! Toplam ${allAnkiIds.length} Anki kartınızın bugünkü tüm tekrarları tamamlandı.`)}
+        </span>
+        ${allAnkiIds.length > 0 ? `<button class="btn btn-primary" id="switchAnkiAllBtn">🔄 Tüm Kartları Erken Tekrar Et (${allAnkiIds.length})</button>` : ""}
       </div>
     `;
   }
@@ -544,6 +608,7 @@ function renderSonuclarTab() {
 
     <div class="panel">
       <h3>🧠 Anki Aralıklı Tekrar (Yanlış &amp; İşaretli Sorular)</h3>
+      ${ankiFilterBar}
       ${ankiHtml}
     </div>
 
@@ -564,14 +629,75 @@ function renderSonuclarTab() {
   document.getElementById("resetCourseStatsBtn").addEventListener("click", () => {
     if (confirm(`${data.code} için tüm istatistik ve Anki geçmişini sıfırlamak istiyor musunuz?`)) {
       delete state.persisted.byCourse[data.code];
+      state.ankiRevealed = false;
+      state.ankiSelectedOpt = null;
+      state.ankiIndex = 0;
       savePersisted();
       render();
     }
   });
 
+  const modeSel = document.getElementById("ankiModeSelect");
+  if (modeSel) {
+    modeSel.addEventListener("change", e => {
+      state.ankiFilterMode = e.target.value;
+      state.ankiIndex = 0;
+      state.ankiRevealed = false;
+      state.ankiSelectedOpt = null;
+      render();
+    });
+  }
+  const unitSel = document.getElementById("ankiUnitSelect");
+  if (unitSel) {
+    unitSel.addEventListener("change", e => {
+      state.ankiUnitFilter = e.target.value;
+      state.ankiIndex = 0;
+      state.ankiRevealed = false;
+      state.ankiSelectedOpt = null;
+      render();
+    });
+  }
+  const prevBtn = document.getElementById("prevAnkiBtn");
+  if (prevBtn) {
+    prevBtn.addEventListener("click", () => {
+      state.ankiIndex = (state.ankiIndex - 1 + poolIds.length) % poolIds.length;
+      state.ankiRevealed = false;
+      state.ankiSelectedOpt = null;
+      render();
+    });
+  }
+  const nextBtn = document.getElementById("nextAnkiBtn");
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => {
+      state.ankiIndex = (state.ankiIndex + 1) % poolIds.length;
+      state.ankiRevealed = false;
+      state.ankiSelectedOpt = null;
+      render();
+    });
+  }
+  const switchAll = document.getElementById("switchAnkiAllBtn");
+  if (switchAll) {
+    switchAll.addEventListener("click", () => {
+      state.ankiFilterMode = "all";
+      state.ankiUnitFilter = "all";
+      state.ankiIndex = 0;
+      state.ankiRevealed = false;
+      state.ankiSelectedOpt = null;
+      render();
+    });
+  }
+
   if (currentQ) {
+    root.querySelectorAll(".opt-btn[data-anki-opt]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (state.ankiRevealed) return;
+        state.ankiSelectedOpt = btn.dataset.ankiOpt;
+        state.ankiRevealed = true;
+        render();
+      });
+    });
     const rev = document.getElementById("revealAnkiBtn");
-    if (rev) rev.addEventListener("click", () => { state.ankiRevealed = true; render(); });
+    if (rev) rev.addEventListener("click", () => { state.ankiSelectedOpt = null; state.ankiRevealed = true; render(); });
     const rem = document.getElementById("removeAnkiBtn");
     if (rem) rem.addEventListener("click", () => removeFromAnki(currentQ.id));
     root.querySelectorAll(".anki-rate-btn[data-rate]").forEach(b => {
